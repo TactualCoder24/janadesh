@@ -1,148 +1,148 @@
 election_id,kind,state,year,label,status,seat_no,seat_name,category,region,total_votes,winner_party,winner_name,winner_votes,runner_up_party,runner_up_name,runner_up_votes,margin,margin_pct
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,1,Padmapur,GEN,Bargarh,177283,BJP,Pradip Purohit,78916,BJD,Bijaya Ranjan Sing Bariha,53536,25380,14.32
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,2,Bijepur,GEN,Bargarh,162935,INC,Subal Sahu,108655,BJD,Prasanna Acharya,30294,78361,48.09
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,3,Bargarh,GEN,Bargarh,142052,BJD,Debesh Acharya,59754,INC,Sadhu Nepak,31727,28027,19.73
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,4,Attabira,SC,Bargarh,150973,BJD,Snehangini Chhuria,84411,INC,Nihar Ranjan Mahananda,28649,55762,36.94
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,5,Bhatli,GEN,Bargarh,164091,BJD,Susanta Singh,69279,IND,Sushant Mishra,34893,34386,20.96
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,6,Brajarajnagar,GEN,Jharsuguda,144992,BJP,Radharani Panda,57038,BJD,Anup Kumar Sai,55715,1323,0.91
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,7,Jharsuguda,GEN,Jharsuguda,155291,INC,Naba Kishore Das,80786,BJD,Kishore Kumar Mohanty,31629,49157,31.65
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,8,Talsara,ST,Sundargarh,134929,INC,Prafulla Majhi,51411,BJD,Binaya Toppo,49690,1721,1.28
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,9,Sundargarh,ST,Sundargarh,153186,INC,Jogesh Kumar Singh,78816,BJD,Kusum Tete,44519,34297,22.39
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,10,Biramitrapur,ST,Sundargarh,154644,SKD,George Tirkey,58793,BJP,Shankar Oram,57199,1594,1.03
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,11,Raghunathapali,SC,Sundargarh,96303,BJD,Subrat Tarai,42718,BJP,Jagabandhu Behera,27788,14930,15.5
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,12,Rourkela,GEN,Sundargarh,113594,BJP,Dilip Ray,56609,BJD,Sarada Prasad Nayak,26051,30558,26.9
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,13,Rajgangpur,ST,Sundargarh,153769,BJD,Mangala Kisan,86012,INC,Gregory Minz,44029,41983,27.3
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,14,Bonai,ST,Sundargarh,151253,CPI(M),Laxman Munda,43676,BJD,Dayanidhi Kishan,42774,902,0.6
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,15,Kuchinda,ST,Sambalpur,152190,BJP,Rabi Narayan Naik,53960,BJD,Bhubaneswar Kisan,41419,12541,8.24
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,16,Rengali,SC,Sambalpur,136189,BJD,Ramesh Patua,64025,BJP,Nauri Nayak,43022,21003,15.42
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,17,Sambalpur,GEN,Sambalpur,113329,BJD,Raseswari Panigrahi,40442,BJP,Jayanarayan Mishra,37533,2909,2.57
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,18,Rairakhol,GEN,Sambalpur,132232,BJD,Rohit Pujari,56517,INC,Assaf Ali Khan,52338,4179,3.16
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,19,Debagarh,GEN,Deogarh,157098,BJP,Nitesh Gangadeb,65018,BJD,Anita Pradhan,46105,18913,12.04
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,20,Telkoi,ST,Keonjhar,153131,BJD,Bedabyasa Nayak,77520,INC,Dhanurjaya Sidu,36759,40761,26.62
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,21,Ghasipura,GEN,Keonjhar,152966,BJD,Badri Narayan Patra,71486,BJP,Satyabrata Panda,69933,1553,1.02
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,22,Anandapur,SC,Keonjhar,150539,BJD,Mayadhar Jena,77051,INC,Jayadev Jena,59136,17915,11.9
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,23,Patna,ST,Keonjhar,141421,BJD,Hrushikesh Naik,78394,BJP,Bhabani Sankar Nayak,27417,50977,36.05
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,24,Keonjhar,ST,Keonjhar,151658,BJD,Abhiram Naik,70399,BJP,Mohan Charan Majhi,37795,32604,21.5
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,25,Champua,GEN,Keonjhar,79030,IND,Sanatan Mahakud,27034,BJD,Kusha Apat,5637,21397,27.07
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,26,Jashipur,ST,Mayurbhanj,140474,BJD,Mangal Singh Mudi,41713,OTH,Shambhu Nath Naik,40532,1181,0.84
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,27,Saraskana,ST,Mayurbhanj,135945,BJD,Bhadav Hansdah,41488,JMM,Ramachandra Murmu,39558,1930,1.42
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,28,Rairangpur,ST,Mayurbhanj,143184,BJD,Sushil Kumar Hansdah,52797,BJP,Droupadi Murmu,44773,8024,5.6
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,29,Bangiriposi,ST,Mayurbhanj,147417,BJD,Sudam Marndi,60814,BJP,Purusotam Naik,60767,47,0.03
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,30,Karanjia,ST,Mayurbhanj,123381,BJD,Bijay Kumar Naik,43820,BJP,Jyotsna Bhansingh,23939,19881,16.11
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,31,Udala,ST,Mayurbhanj,134220,BJD,Golakabihari Naik,68185,BJP,Bhaskar Madhei,36403,31782,23.68
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,32,Betanoti,SC,Mayurbhanj,128961,BJD,Ganeswar Patra,62329,INC,Jaminikanta Naik,30774,31555,24.47
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,33,Baripada,ST,Mayurbhanj,140322,BJD,Sananda Marndi,53000,BJP,Nisamani Baske,41095,11905,8.48
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,34,Moroda,GEN,Mayurbhanj,157348,BJD,Prabin Chandra Bhanjdeo,62966,BJP,Rajkisore Das,31498,31468,20.0
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,35,Jaleswar,GEN,Balasore,156103,BJD,Aswini Kumar Patra,73336,INC,Debiprasanna Chand,52818,20518,13.14
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,36,Bhogorai,GEN,Balasore,145410,BJD,Ananta Das,70897,INC,Satya Shiba Das,59194,11703,8.05
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,37,Basta,GEN,Balasore,151531,BJD,Nityananda Sahoo,68370,INC,Jay Narayan Mohanty,64506,3864,2.55
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,38,Baleswar,GEN,Balasore,140093,BJD,Jiban Pratap Dash,43536,BJP,Madanmohan Dutta,30037,13499,9.64
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,39,Remuna,SC,Balasore,147067,BJP,Gobinda Chandra Das,83956,BJD,Sudrasana Jena,37485,46471,31.6
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,40,Nilagiri,GEN,Balasore,138255,BJD,,47492,BJP,,27631,19861,14.37
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,41,Soro,SC,Balasore,135833,BJD,Parshu Ram Dhada,55094,INC,Mrutyunjaya Jena,51926,3168,2.33
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,42,Simulia,GEN,Balasore,155185,BJD,Jyoti Prakash Panigrahi,70987,INC,Padma Lochan Panda,40786,30201,19.46
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,43,Bhandaripokhari,GEN,Bhadrak,153564,BJD,Prafulla Samal,83208,INC,Subrata Das,49530,33678,21.93
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,44,Bhadrak,GEN,Bhadrak,159116,BJD,Jugal Kishore Patnaik,83152,INC,Naren Palei,35879,47273,29.71
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,45,Basudebapur,GEN,Bhadrak,164945,BJD,Bijayashree Routray,78913,INC,Madhabananda Mallick,74889,4024,2.44
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,46,Dhamanagar,SC,Bhadrak,146326,BJD,Muktikanta Mandal,68823,BJP,Bishnucharan Sethi,34548,34275,23.42
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,47,Chandabali,GEN,Bhadrak,158907,BJD,Byomakesh Ray,54380,INC,Amiya Mahapatra,41573,12807,8.06
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,48,Binjharpur,SC,Jajpur,126557,BJD,Pramila Mallik,76921,INC,Babita Mallick,34379,42542,33.61
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,49,Bari,GEN,Jajpur,133158,BJD,Debasis Nayak,58524,IND,Biswa Ranjan Mallick,41488,17036,12.79
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,50,Barchana,GEN,Jajpur,121693,BJD,Amar Prasad Satpathy,52188,INC,Janmejoy Lenka,30827,21361,17.55
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,51,Dharmasala,GEN,Jajpur,153026,BJD,Pranab Kumar Balabantaray,88024,INC,Srinath Mishra,26594,61430,40.14
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,52,Jajapur,GEN,Jajpur,146368,BJD,Pranab Prakash Das,88596,INC,Santosh Nanda,36715,51881,35.45
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,53,Korei,GEN,Jajpur,130862,BJD,Akash Dasnayak,53065,INC,Biswajeet Nayak,42070,10995,8.4
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,54,Sukinda,GEN,Jajpur,142080,BJD,Pritiranjan Gharai,62546,INC,Sarat Raut,31646,30900,21.75
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,55,Dhenkanal,GEN,Dhenkanal,168441,BJD,Sudhira Samal,80373,BJP,Krushna Chandra Patra,44654,35719,21.21
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,56,Hindol,SC,Dhenkanal,162116,BJD,Simarani Nayak,78876,BJP,Laxmidhar Behara,38388,40488,24.97
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,57,Kamakhyanagar,GEN,Dhenkanal,139454,BJD,Prafulla Kumar Mallik,66388,INC,Bhabani Sankar Mohapatra,27473,38915,27.91
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,58,Parjanga,GEN,Dhenkanal,147770,BJD,Nrusingha Charan Sahu,81489,BJP,Bibhuti Bhusan Pradhan,33999,47490,32.14
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,59,Pallahara,GEN,Angul,121219,BJD,Mahesh Sahoo,57461,BJP,Ashok Mohanty,30934,26527,21.88
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,60,Talcher,GEN,Angul,112704,BJD,Braja Kishore Pradhan,49547,BJP,Kalindicharan Samal,25422,24125,21.41
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,61,Angul,GEN,Angul,139576,BJD,Rajanikant Singh,57039,INC,Pratap Chandra Pradhan,50593,6446,4.62
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,62,Chhendipada,SC,Angul,145428,BJD,Susanta Behera,67805,INC,Agasti Behera,30393,37412,25.73
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,63,Athamallik,GEN,Angul,141562,BJD,Sanjib Sahoo,61981,INC,Surendra Pradhan,45983,15998,11.3
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,64,Birmaharajpur,SC,Subarnapur,147348,BJD,Padmanabha Behera,61648,BJP,Ananda Barik,60187,1461,0.99
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,65,Subarnapur,GEN,Subarnapur,179070,BJD,Niranjan Pujari,72545,BJP,Pramod Mohapatra,45486,27059,15.11
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,66,Loisinga,SC,Balangir,157681,BJD,Jogendra Behera,59944,INC,Pandaba Chandra Kumbhar,56712,3232,2.05
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,67,Patanagarh,GEN,Balangir,177270,BJP,Kanak Vardhan Singh Deo,86766,BJD,Prakruti Debi Singh Deo,54761,32005,18.05
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,68,Bolangir,GEN,Balangir,152770,INC,Narasingha Mishra,70845,BJD,Anaga Udaya Singh Deo,69195,1650,1.08
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,69,Titilagarh,GEN,Balangir,161606,BJD,Tukuni Sahu,70928,INC,Surendra Singh Bhoi,69320,1608,1.0
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,70,Kantabanji,GEN,Balangir,167762,BJD,Ayyub Khan,66531,INC,Santosh Singh Saluja,62745,3786,2.26
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,71,Nuapada,GEN,Nuapada,145431,BJP,Basanta Panda,58404,BJD,Rajendra Dholakia,51832,6572,4.52
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,72,Khariar,GEN,Nuapada,156026,BJP,Durjyodhan Majhi,60757,INC,Adhiraj Mohan Panigrahi,59369,1388,0.89
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,73,Umarkote,ST,Nabarangpur,132328,BJD,Subhash Gond,52653,INC,Jathindra Gond,42921,9732,7.35
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,74,Jharigam,ST,Nabarangpur,150190,BJD,Prakash Chandra Majhi,67121,INC,Uldhar Majhi,62569,4552,3.03
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,75,Nabarangpur,ST,Nabarangpur,163381,BJD,Manohar Randhari,54379,INC,Sadan Nayak,52468,1911,1.17
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,76,Dabugam,ST,Nabarangpur,143151,INC,Bhujabal Majhi,89724,BJD,Motiram Nayak,44768,44956,31.4
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,77,Lanjigarh,ST,Kalahandi,142082,BJD,Balabhadra Majhi,69749,INC,Pradip Kumar Dishari,56653,13096,9.22
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,78,Junagarh,GEN,Kalahandi,160446,BJD,Dibya Sankar Mishra,82625,BJP,Anil Singh Deo,51222,31403,19.57
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,79,Dharmagarh,GEN,Kalahandi,172692,BJD,Puspendra Singh Deo,64309,BJP,Rabindra Patajosi,54528,9781,5.66
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,80,Bhabanipatana,SC,Kalahandi,144734,BJD,Anam Naik,52041,INC,Dusmanta Naik,50337,1704,1.18
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,81,Narla,GEN,Kalahandi,150986,BJD,Dhaneswar Majhi,52574,INC,Jagannath Pattnayak,47788,4786,3.17
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,82,Baliguda,ST,Kandhamal,96494,BJD,Rajib Patra,57000,INC,Kiesa Pradhan,25654,31346,32.48
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,83,Ghumusur Udayagiri,ST,Kandhamal,121690,INC,Jacob Pradhan,69434,BJD,Pradeep Kumar Pradhan,33314,36120,29.68
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,84,Phulbani,ST,Kandhamal,120157,BJD,Duguni Kanhar,47654,BJP,Debanarayan Pradhan,42329,5325,4.43
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,85,Kantamal,GEN,Boudh,114969,BJD,Mahidhar Rana,41326,INC,Harinarayana Pradhan,35042,6284,5.47
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,86,Boudh,GEN,Boudh,108941,BJD,Pradip Kumar Amat,58869,INC,Susanta Kumar Pradhan,26612,32257,29.61
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,87,Baramba,GEN,Cuttack,153536,BJD,Debiprasad Mishra,73733,INC,Laxmi Debi,38520,35213,22.93
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,88,Banki,GEN,Cuttack,141886,BJD,Pravat Tripathy,63123,INC,Rabindra Mallick,61593,1530,1.08
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,89,Athagarh,GEN,Cuttack,143589,BJD,Ranendra Pratap Swain,90249,INC,Bichitrananda Muduli,20211,70038,48.78
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,90,Cuttack City,GEN,Cuttack,117676,BJD,Debashish Samantaray,73808,INC,Mohammed Moquim,28817,44991,38.23
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,91,Choudwar,GEN,Cuttack,117421,BJD,Pravat Ranjan Biswal,65380,INC,Suresh Mohapatra,23057,42323,36.04
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,92,Niali,SC,Cuttack,155094,BJD,Pramod Kumar Mallick,94173,INC,Chhabi Malik,25336,68837,44.38
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,93,Cuttack Sadar,SC,Cuttack,137432,BJD,Chandra Sarathi Behera,63665,BJP,Dilip Mallick,27305,36360,26.46
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,94,Salipur,GEN,Cuttack,163833,INC,Prakash Chandra Behera,96644,BJD,Prasanta Behera,40215,56429,34.44
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,95,Mahanga,GEN,Cuttack,176898,BJD,Pratap Jena,93353,IND,Sarada Prasad Padhan,31988,61365,34.69
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,96,Patkura,GEN,Kendrapara,157970,BJD,Bed Prakash Agrawal,104008,INC,Jayanta Mohanty,36286,67722,42.87
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,97,Kendrapara,SC,Kendrapara,129634,BJD,Kishore Chandra Tarai,58370,INC,Ganeswar Behera,56686,1684,1.3
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,98,Aul,GEN,Kendrapara,152746,INC,Debendra Sarma,69098,BJD,Pratap Keshari Deb,62174,6924,4.53
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,99,Rajanagar,GEN,Kendrapara,152067,INC,Ansuman Mohanty,72516,BJD,Dhruba Charan Sahoo,67034,5482,3.6
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,100,Mahakalapada,GEN,Kendrapara,160977,BJD,Atanu Sabyasachi Nayak,101583,BJP,Bijaya Mohapatra,34041,67542,41.96
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,101,Paradeep,GEN,Jagatsinghpur,138376,BJD,Damodar Rout,75191,INC,Arindam Sarkhel,45084,30107,21.76
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,102,Tirtol,SC,Jagatsinghpur,153098,BJD,Rajashree Mallick,76750,INC,Rajakisor Behara,33236,43514,28.42
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,103,Balikuda-Erasama,GEN,Jagatsinghpur,170699,BJD,Prasanta Muduli,81215,INC,Lalatendu Mohapatra,60269,20946,12.27
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,104,Jagatsingpur,GEN,Jagatsinghpur,143072,INC,Chiranjib Biswal,66082,BJD,Bishnu Charan Das,60963,5119,3.58
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,105,Kakatapur,SC,Puri,151467,BJD,Surendra Sethy,71247,INC,Biswa Bhusan Das,65963,5284,3.49
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,106,Nimapara,GEN,Puri,164859,BJD,Samir Ranjan Dash,75014,BJP,Pravati Parida,50944,24070,14.6
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,107,Puri,GEN,Puri,137246,BJD,Maheswar Mohanty,72583,INC,Uma Ballav Rath,32180,40403,29.44
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,108,Bramhagiri,GEN,Puri,158062,BJD,Sanjaya Kumar Das Burma,75718,INC,Lalitendu Bidyadhar Mohapatra,36937,38781,24.54
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,109,Satyabadi,GEN,Puri,138518,IND,Umakanta Samantaray,79970,BJD,Rama Ranjan Baliarsingh,26769,53201,38.41
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,110,Pipili,GEN,Puri,154510,BJD,Pradeep Maharathy,65609,INC,Judhistira Samantaray,33866,31743,20.54
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,111,Jayadeb,SC,Khurda,124330,BJD,Sasi Bhusan Behera,49936,INC,Naba Kishor Mallick,35580,14356,11.55
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,112,Bhubaneswar Central,GEN,Khurda,89242,BJD,Bijaya Mohanty,42689,BJP,Jagannath Pradhan,18813,23876,26.75
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,113,Bhubaneswar North,GEN,Khurda,114058,BJD,Priyadarsi Mishra,62511,BJP,Dilip Mohanty,24743,37768,33.11
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,114,Ekamra Bhubaneswar,GEN,Khurda,115914,BJD,Ashok Chandra Panda,70392,BJP,Amiya Dash,26653,43739,37.73
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,115,Jatani,GEN,Khurda,141323,BJD,Bhagirathi Bhadajena,81292,INC,Suresh Kumar Routray,44911,36381,25.74
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,116,Begunia,GEN,Khurda,137389,BJD,Prasanta Kumar Jagadev,64564,OTH,Pradeep Sahoo,62249,2315,1.68
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,117,Khorda,GEN,Khurda,152630,BJD,Rajendra Kumar Sahoo,60363,BJP,Jyotirindra Nath Mitra,38583,21780,14.27
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,118,Chilika,GEN,Khurda,140816,BJP,Bibhutibhusan Harichandran,73631,BJD,Raghunath Sahu,38833,34798,24.71
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,119,Ranpur,GEN,Nayagarh,132491,BJD,Rabinarayan Mohapatra,66746,BJP,Surama Padhy,32806,33940,25.62
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,120,Khandapada,GEN,Nayagarh,118676,BJD,Anubhav Patnaik,75366,OTH,Soumya Ranjan Patnaik,27967,47399,39.94
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,121,Daspalla,SC,Nayagarh,112985,BJD,Purna Chandra Nayak,59179,INC,Indumati Nayak,17536,41643,36.86
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,122,Nayagarh,GEN,Nayagarh,137540,BJD,Arun Kumar Sahoo,81655,INC,Manoj Ray,28141,53514,38.91
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,123,Bhanjanagar,GEN,Ganjam,139396,BJD,Bikram Keshari Arukha,77354,INC,Binayak Tripathy,34502,42852,30.74
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,124,Polosara,GEN,Ganjam,140518,BJD,Srikanta Sahu,56038,INC,Gokula Nanda Mallik,35713,20325,14.46
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,125,Kabisurjyanagar,GEN,Ganjam,128163,BJD,Suguna Kumari Deo,69433,IND,Hara Prasad Sahu,19648,49785,38.85
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,126,Khalikote,SC,Ganjam,125583,BJD,Purnachandra Sethy,91212,INC,Pandaba Jalli,17284,73928,58.87
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,127,Chhatrapur,SC,Ganjam,130506,BJD,Priyansu Pradhan,56221,CPI,Krushna Chandra Nayak,28757,27464,21.04
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,128,Asika,GEN,Ganjam,105432,BJD,Debaraj Mohanty,57754,INC,Debaraj Mohanty,19222,38532,36.55
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,129,Surada,GEN,Ganjam,132630,BJD,Purna Chandra Swain,79493,INC,Basanta Bisoyi,24639,54854,41.36
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,130,Sanakhemundi,GEN,Ganjam,128927,BJD,Nandini Devi,89085,INC,Ramesh Chandra Jena,32956,56129,43.54
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,131,Hinjili,GEN,Ganjam,124705,BJD,Naveen Patnaik,91022,INC,Sibaram Patra,19459,71563,57.39
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,132,Gopalpur,GEN,Ganjam,118721,BJD,Pradeep Kumar Panigrahy,59159,BJP,Bibhuti Bhusan Jena,23295,35864,30.21
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,133,Berhampur,GEN,Ganjam,104698,BJD,Ramesh Chandra Chyau Patnaik,67837,INC,Bikram Kumar Panda,12897,54940,52.47
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,134,Digapahandi,GEN,Ganjam,120011,BJD,Surjya Narayana Patra,53271,INC,S. Sujith Kumar,32894,20377,16.98
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,135,Chikiti,GEN,Ganjam,117739,BJD,Usha Devi,75214,INC,Manoranjan Dyan Samantara,29771,45443,38.6
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,136,Mohana,ST,Gajapati,143139,BJD,Basanti Mallick,79197,INC,Dasarathi Gomango,39534,39663,27.71
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,137,Paralakhemundi,GEN,Gajapati,127952,INC,K. Surya Rao,38097,BJD,K. Narayana Rao,36479,1618,1.26
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,138,Gunupur,ST,Rayagada,127814,BJD,Trinatha Gomango,46687,INC,Purusottam Gomango,46229,458,0.36
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,139,Bissam Cuttack,ST,Rayagada,148765,BJD,Jagannath Saraka,67929,INC,Dambarudhar Ulaka,66016,1913,1.29
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,140,Rayagada,ST,Rayagada,150163,BJD,Lal Bihari Himirika,70923,INC,Makaranda Muduli,41459,29464,19.62
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,141,Lakhmipur,ST,Koraput,111840,INC,Kailash Chandra Kulesika,61065,BJD,Hema Gamang,32733,28332,25.33
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,142,Kotpad,ST,Koraput,145938,INC,Chandra Sekhar Majhi,84050,BJD,Ashok Pangi,43248,40802,27.96
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,143,Jeypore,GEN,Koraput,138156,INC,Tara Prasad Bahinipati,80219,BJD,Rabi Narayan Nanda,40232,39987,28.94
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,144,Koraput,SC,Koraput,118787,INC,Krushna Chandra Sagaria,57475,BJD,Raghuram Machha,48787,8688,7.31
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,145,Pottangi,ST,Koraput,124499,BJD,Prafulla Pangi,64001,INC,Rama Chandra Kadam,36882,27119,21.78
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,146,Malkangiri,ST,Malkangiri,147167,BJD,Manasa Madkami,76879,INC,Mala Madhi,34660,42219,28.69
-ae-odisha-2014,AE,Odisha,2014,2014,official_winners_only,147,Chitrakonda,ST,Malkangiri,110925,BJD,Dambaru Sisa,63815,INC,Sunadhar Kakari,26087,37728,34.01
+ae-odisha-2014,AE,Odisha,2014,2014,official,1,Padmapur,GEN,Bargarh,176581,BJP,Pradip Purohit,68942,BJD,Bijaya Ranjan Sing Bariha,64429,4513,2.56
+ae-odisha-2014,AE,Odisha,2014,2014,official,2,Bijepur,GEN,Bargarh,164462,INC,Subal Sahu,53290,BJD,Prasanna Acharya,52832,458,0.28
+ae-odisha-2014,AE,Odisha,2014,2014,official,3,Bargarh,GEN,Bargarh,144165,BJD,Debesh Acharya,59350,INC,Sadhu Nepak,46146,13204,9.16
+ae-odisha-2014,AE,Odisha,2014,2014,official,4,Attabira,SC,Bargarh,153434,BJD,Snehangini Chhuria,69602,INC,Nihar Ranjan Mahananda,44128,25474,16.6
+ae-odisha-2014,AE,Odisha,2014,2014,official,5,Bhatli,GEN,Bargarh,167205,BJD,Susanta Singh,75077,IND,Sushant Mishra,37496,37581,22.48
+ae-odisha-2014,AE,Odisha,2014,2014,official,6,Brajarajnagar,GEN,Jharsuguda,144216,BJP,Radharani Panda,50736,BJD,Anup Kumar Sai,43946,6790,4.71
+ae-odisha-2014,AE,Odisha,2014,2014,official,7,Jharsuguda,GEN,Jharsuguda,163734,INC,Naba Kishore Das,74499,BJD,Kishore Kumar Mohanty,62936,11563,7.06
+ae-odisha-2014,AE,Odisha,2014,2014,official,8,Talsara,ST,Sundargarh,136319,INC,Prafulla Majhi,45689,BJD,Binaya Toppo,44251,1438,1.05
+ae-odisha-2014,AE,Odisha,2014,2014,official,9,Sundargarh,ST,Sundargarh,155998,INC,Jogesh Kumar Singh,66138,BJD,Kusum Tete,53554,12584,8.07
+ae-odisha-2014,AE,Odisha,2014,2014,official,10,Biramitrapur,ST,Sundargarh,160819,SKD,George Tirkey,46114,BJP,Shankar Oram,34167,11947,7.43
+ae-odisha-2014,AE,Odisha,2014,2014,official,11,Raghunathapali,SC,Sundargarh,104117,BJD,Subrat Tarai,49074,BJP,Jagabandhu Behera,33033,16041,15.41
+ae-odisha-2014,AE,Odisha,2014,2014,official,12,Rourkela,GEN,Sundargarh,122229,BJP,Dilip Ray,59653,BJD,Sarada Prasad Nayak,48724,10929,8.94
+ae-odisha-2014,AE,Odisha,2014,2014,official,13,Rajgangpur,ST,Sundargarh,158570,BJD,Mangala Kisan,54596,INC,Gregory Minz,44560,10036,6.33
+ae-odisha-2014,AE,Odisha,2014,2014,official,14,Bonai,ST,Sundargarh,159385,CPI(M),Laxman Munda,39125,BJD,Dayanidhi Kishan,37307,1818,1.14
+ae-odisha-2014,AE,Odisha,2014,2014,official,15,Kuchinda,ST,Sambalpur,154609,BJP,Rabi Narayan Naik,68409,BJD,Bhubaneswar Kisan,46345,22064,14.27
+ae-odisha-2014,AE,Odisha,2014,2014,official,16,Rengali,SC,Sambalpur,129744,BJD,Ramesh Patua,47210,BJP,Nauri Nayak,45380,1830,1.41
+ae-odisha-2014,AE,Odisha,2014,2014,official,17,Sambalpur,GEN,Sambalpur,111769,BJD,Raseswari Panigrahi,48362,BJP,Jayanarayan Mishra,38404,9958,8.91
+ae-odisha-2014,AE,Odisha,2014,2014,official,18,Rairakhol,GEN,Sambalpur,133466,BJD,Rohit Pujari,53849,INC,Assaf Ali Khan,41940,11909,8.92
+ae-odisha-2014,AE,Odisha,2014,2014,official,19,Debagarh,GEN,Deogarh,164383,BJP,Nitesh Gangadeb,89636,BJD,Anita Pradhan,50897,38739,23.57
+ae-odisha-2014,AE,Odisha,2014,2014,official,20,Telkoi,ST,Keonjhar,164197,BJD,Bedabyasa Nayak,66675,INC,Dhanurjaya Sidu,52721,13954,8.5
+ae-odisha-2014,AE,Odisha,2014,2014,official,21,Ghasipura,GEN,Keonjhar,163075,BJD,Badri Narayan Patra,108900,BJP,Satyabrata Panda,20298,88602,54.33
+ae-odisha-2014,AE,Odisha,2014,2014,official,22,Anandapur,SC,Keonjhar,158428,BJD,Mayadhar Jena,82520,INC,Jayadev Jena,60296,22224,14.03
+ae-odisha-2014,AE,Odisha,2014,2014,official,23,Patna,ST,Keonjhar,146832,BJD,Hrushikesh Naik,44584,BJP,Bhabani Sankar Nayak,35741,8843,6.02
+ae-odisha-2014,AE,Odisha,2014,2014,official,24,Keonjhar,ST,Keonjhar,152316,BJD,Abhiram Naik,55959,BJP,Mohan Charan Majhi,47283,8676,5.7
+ae-odisha-2014,AE,Odisha,2014,2014,official,25,Champua,GEN,Keonjhar,153183,IND,Sanatan Mahakud,69635,BJD,Kusha Apat,10233,59402,38.78
+ae-odisha-2014,AE,Odisha,2014,2014,official,26,Jashipur,ST,Mayurbhanj,151343,BJD,Mangal Singh Mudi,39440,SUCI,Shambhu Nath Naik,33646,5794,3.83
+ae-odisha-2014,AE,Odisha,2014,2014,official,27,Saraskana,ST,Mayurbhanj,143946,BJD,Bhadav Hansdah,46867,JMM,Ramachandra Murmu,43028,3839,2.67
+ae-odisha-2014,AE,Odisha,2014,2014,official,28,Rairangpur,ST,Mayurbhanj,154939,BJD,Sushil Kumar Hansdah,51062,BJP,Droupadi Murmu,35506,15556,10.04
+ae-odisha-2014,AE,Odisha,2014,2014,official,29,Bangiriposi,ST,Mayurbhanj,151036,BJD,Sudam Marndi,62406,BJP,Purusotam Naik,30877,31529,20.88
+ae-odisha-2014,AE,Odisha,2014,2014,official,30,Karanjia,ST,Mayurbhanj,126913,BJD,Bijay Kumar Naik,38609,BJP,Jyotsna Bhansingh,25058,13551,10.68
+ae-odisha-2014,AE,Odisha,2014,2014,official,31,Udala,ST,Mayurbhanj,135928,BJD,Golakabihari Naik,49628,BJP,Bhaskar Madhei,41099,8529,6.27
+ae-odisha-2014,AE,Odisha,2014,2014,official,32,Betanoti,SC,Mayurbhanj,134291,BJD,Ganeswar Patra,52694,INC,Jaminikanta Naik,35860,16834,12.54
+ae-odisha-2014,AE,Odisha,2014,2014,official,33,Baripada,ST,Mayurbhanj,142189,BJD,Sananda Marndi,54131,BJP,Nisamani Baske,37017,17114,12.04
+ae-odisha-2014,AE,Odisha,2014,2014,official,34,Moroda,GEN,Mayurbhanj,161839,BJD,Prabin Chandra Bhanjdeo,52207,BJP,Rajkisore Das,45251,6956,4.3
+ae-odisha-2014,AE,Odisha,2014,2014,official,35,Jaleswar,GEN,Balasore,164082,BJD,Aswini Kumar Patra,86084,INC,Debiprasanna Chand,52224,33860,20.64
+ae-odisha-2014,AE,Odisha,2014,2014,official,36,Bhogorai,GEN,Balasore,152646,BJD,Ananta Das,76761,INC,Satya Shiba Das,57249,19512,12.78
+ae-odisha-2014,AE,Odisha,2014,2014,official,37,Basta,GEN,Balasore,160318,BJD,Nityananda Sahoo,76737,INC,Jay Narayan Mohanty,70304,6433,4.01
+ae-odisha-2014,AE,Odisha,2014,2014,official,38,Baleswar,GEN,Balasore,144255,BJD,Jiban Pratap Dash,47615,BJP,Madanmohan Dutta,37824,9791,6.79
+ae-odisha-2014,AE,Odisha,2014,2014,official,39,Remuna,SC,Balasore,147813,BJP,Gobinda Chandra Das,70973,BJD,Sudrasana Jena,57144,13829,9.36
+ae-odisha-2014,AE,Odisha,2014,2014,official,40,Nilagiri,GEN,Balasore,139329,BJD,Sukanta Kumar Nayak,50514,BJP,Sushama Biswal,36814,13700,9.83
+ae-odisha-2014,AE,Odisha,2014,2014,official,41,Soro,SC,Balasore,135816,BJD,Parshu Ram Dhada,57319,INC,Mrutyunjaya Jena,52408,4911,3.62
+ae-odisha-2014,AE,Odisha,2014,2014,official,42,Simulia,GEN,Balasore,155137,BJD,Jyoti Prakash Panigrahi,65854,INC,Padma Lochan Panda,57917,7937,5.12
+ae-odisha-2014,AE,Odisha,2014,2014,official,43,Bhandaripokhari,GEN,Bhadrak,154410,BJD,Prafulla Samal,70173,INC,Subrata Das,36076,34097,22.08
+ae-odisha-2014,AE,Odisha,2014,2014,official,44,Bhadrak,GEN,Bhadrak,160784,BJD,Jugal Kishore Patnaik,80582,INC,Naren Palei,56995,23587,14.67
+ae-odisha-2014,AE,Odisha,2014,2014,official,45,Basudebapur,GEN,Bhadrak,166703,BJD,Bijayashree Routray,77781,INC,Madhabananda Mallick,71275,6506,3.9
+ae-odisha-2014,AE,Odisha,2014,2014,official,46,Dhamanagar,SC,Bhadrak,148351,BJD,Muktikanta Mandal,71538,BJP,Bishnucharan Sethi,62346,9192,6.2
+ae-odisha-2014,AE,Odisha,2014,2014,official,47,Chandabali,GEN,Bhadrak,155320,BJD,Byomakesh Ray,68557,INC,Amiya Mahapatra,43674,24883,16.02
+ae-odisha-2014,AE,Odisha,2014,2014,official,48,Binjharpur,SC,Jajpur,128772,BJD,Pramila Mallik,74532,INC,Babita Mallick,36342,38190,29.66
+ae-odisha-2014,AE,Odisha,2014,2014,official,49,Bari,GEN,Jajpur,133754,BJD,Debasis Nayak,59800,IND,Biswa Ranjan Mallick,52627,7173,5.36
+ae-odisha-2014,AE,Odisha,2014,2014,official,50,Barchana,GEN,Jajpur,126193,BJD,Amar Prasad Satpathy,53322,INC,Janmejoy Lenka,36383,16939,13.42
+ae-odisha-2014,AE,Odisha,2014,2014,official,51,Dharmasala,GEN,Jajpur,158066,BJD,Pranab Kumar Balabantaray,109241,INC,Srinath Mishra,23455,85786,54.27
+ae-odisha-2014,AE,Odisha,2014,2014,official,52,Jajapur,GEN,Jajpur,149859,BJD,Pranab Prakash Das,104458,INC,Santosh Nanda,19845,84613,56.46
+ae-odisha-2014,AE,Odisha,2014,2014,official,53,Korei,GEN,Jajpur,131770,BJD,Akash Dasnayak,73966,INC,Biswajeet Nayak,31099,42867,32.53
+ae-odisha-2014,AE,Odisha,2014,2014,official,54,Sukinda,GEN,Jajpur,144896,BJD,Pritiranjan Gharai,58122,INC,Sarat Raut,53418,4704,3.25
+ae-odisha-2014,AE,Odisha,2014,2014,official,55,Dhenkanal,GEN,Dhenkanal,173316,BJD,Sudhira Samal,69083,BJP,Krushna Chandra Patra,65789,3294,1.9
+ae-odisha-2014,AE,Odisha,2014,2014,official,56,Hindol,SC,Dhenkanal,166252,BJD,Simarani Nayak,84351,BJP,Laxmidhar Behara,33852,50499,30.37
+ae-odisha-2014,AE,Odisha,2014,2014,official,57,Kamakhyanagar,GEN,Dhenkanal,145233,BJD,Prafulla Kumar Mallik,64163,INC,Bhabani Sankar Mohapatra,47282,16881,11.62
+ae-odisha-2014,AE,Odisha,2014,2014,official,58,Parjanga,GEN,Dhenkanal,148875,BJD,Nrusingha Charan Sahu,60523,BJP,Bibhuti Bhusan Pradhan,57471,3052,2.05
+ae-odisha-2014,AE,Odisha,2014,2014,official,59,Pallahara,GEN,Angul,126823,BJD,Mahesh Sahoo,44264,BJP,Ashok Mohanty,38970,5294,4.17
+ae-odisha-2014,AE,Odisha,2014,2014,official,60,Talcher,GEN,Angul,119386,BJD,Braja Kishore Pradhan,56465,BJP,Kalindicharan Samal,42143,14322,12.0
+ae-odisha-2014,AE,Odisha,2014,2014,official,61,Angul,GEN,Angul,149405,BJD,Rajanikant Singh,72379,INC,Pratap Chandra Pradhan,52036,20343,13.62
+ae-odisha-2014,AE,Odisha,2014,2014,official,62,Chhendipada,SC,Angul,136861,BJD,Susanta Behera,62035,INC,Agasti Behera,52228,9807,7.17
+ae-odisha-2014,AE,Odisha,2014,2014,official,63,Athamallik,GEN,Angul,139517,BJD,Sanjib Sahoo,63226,INC,Surendra Pradhan,43693,19533,14.0
+ae-odisha-2014,AE,Odisha,2014,2014,official,64,Birmaharajpur,SC,Subarnapur,145104,BJD,Padmanabha Behera,67774,BJP,Ananda Barik,36484,31290,21.56
+ae-odisha-2014,AE,Odisha,2014,2014,official,65,Subarnapur,GEN,Subarnapur,178144,BJD,Niranjan Pujari,93534,BJP,Pramod Mohapatra,42049,51485,28.9
+ae-odisha-2014,AE,Odisha,2014,2014,official,66,Loisinga,SC,Balangir,157085,BJD,Jogendra Behera,64340,INC,Pandaba Chandra Kumbhar,41486,22854,14.55
+ae-odisha-2014,AE,Odisha,2014,2014,official,67,Patanagarh,GEN,Balangir,180216,BJP,Kanak Vardhan Singh Deo,74372,BJD,Prakruti Debi Singh Deo,60719,13653,7.58
+ae-odisha-2014,AE,Odisha,2014,2014,official,68,Bolangir,GEN,Balangir,152814,INC,Narasingha Mishra,61730,BJD,Anaga Udaya Singh Deo,49476,12254,8.02
+ae-odisha-2014,AE,Odisha,2014,2014,official,69,Titilagarh,GEN,Balangir,169075,BJD,Tukuni Sahu,71858,INC,Surendra Singh Bhoi,57836,14022,8.29
+ae-odisha-2014,AE,Odisha,2014,2014,official,70,Kantabanji,GEN,Balangir,172853,BJD,Ayyub Khan,55252,INC,Santosh Singh Saluja,51384,3868,2.24
+ae-odisha-2014,AE,Odisha,2014,2014,official,71,Nuapada,GEN,Nuapada,150669,BJP,Basanta Panda,55817,BJD,Rajendra Dholakia,46207,9610,6.38
+ae-odisha-2014,AE,Odisha,2014,2014,official,72,Khariar,GEN,Nuapada,164972,BJP,Durjyodhan Majhi,57533,INC,Adhiraj Mohan Panigrahi,50407,7126,4.32
+ae-odisha-2014,AE,Odisha,2014,2014,official,73,Umarkote,ST,Nabarangpur,131013,BJD,Subhash Gond,50500,INC,Jathindra Gond,39978,10522,8.03
+ae-odisha-2014,AE,Odisha,2014,2014,official,74,Jharigam,ST,Nabarangpur,145917,BJD,Prakash Chandra Majhi,65254,INC,Uldhar Majhi,54058,11196,7.67
+ae-odisha-2014,AE,Odisha,2014,2014,official,75,Nabarangpur,ST,Nabarangpur,169193,BJD,Manohar Randhari,76659,INC,Sadan Nayak,65270,11389,6.73
+ae-odisha-2014,AE,Odisha,2014,2014,official,76,Dabugam,ST,Nabarangpur,146216,INC,Bhujabal Majhi,62957,BJD,Motiram Nayak,56860,6097,4.17
+ae-odisha-2014,AE,Odisha,2014,2014,official,77,Lanjigarh,ST,Kalahandi,144809,BJD,Balabhadra Majhi,65033,INC,Pradip Kumar Dishari,40138,24895,17.19
+ae-odisha-2014,AE,Odisha,2014,2014,official,78,Junagarh,GEN,Kalahandi,162226,BJD,Dibya Sankar Mishra,56443,BJP,Anil Singh Deo,46498,9945,6.13
+ae-odisha-2014,AE,Odisha,2014,2014,official,79,Dharmagarh,GEN,Kalahandi,179246,BJD,Puspendra Singh Deo,59931,BJP,Rabindra Patajosi,43773,16158,9.01
+ae-odisha-2014,AE,Odisha,2014,2014,official,80,Bhabanipatana,SC,Kalahandi,148111,BJD,Anam Naik,54825,INC,Dusmanta Naik,44011,10814,7.3
+ae-odisha-2014,AE,Odisha,2014,2014,official,81,Narla,GEN,Kalahandi,149913,BJD,Dhaneswar Majhi,56783,INC,Jagannath Pattnayak,41015,15768,10.52
+ae-odisha-2014,AE,Odisha,2014,2014,official,82,Baliguda,ST,Kandhamal,99088,BJD,Rajib Patra,37606,INC,Kiesa Pradhan,34910,2696,2.72
+ae-odisha-2014,AE,Odisha,2014,2014,official,83,Ghumusur Udayagiri,ST,Kandhamal,121150,INC,Jacob Pradhan,48958,BJD,Pradeep Kumar Pradhan,38669,10289,8.49
+ae-odisha-2014,AE,Odisha,2014,2014,official,84,Phulbani,ST,Kandhamal,123338,BJD,Duguni Kanhar,58273,BJP,Debanarayan Pradhan,32478,25795,20.91
+ae-odisha-2014,AE,Odisha,2014,2014,official,85,Kantamal,GEN,Boudh,114304,BJD,Mahidhar Rana,49202,INC,Harinarayana Pradhan,23836,25366,22.19
+ae-odisha-2014,AE,Odisha,2014,2014,official,86,Boudh,GEN,Boudh,111403,BJD,Pradip Kumar Amat,54618,INC,Susanta Kumar Pradhan,43470,11148,10.01
+ae-odisha-2014,AE,Odisha,2014,2014,official,87,Baramba,GEN,Cuttack,155580,BJD,Debiprasad Mishra,91772,INC,Laxmi Debi,23761,68011,43.71
+ae-odisha-2014,AE,Odisha,2014,2014,official,88,Banki,GEN,Cuttack,145207,BJD,Pravat Tripathy,85809,INC,Rabindra Mallick,42051,43758,30.13
+ae-odisha-2014,AE,Odisha,2014,2014,official,89,Athagarh,GEN,Cuttack,145640,BJD,Ranendra Pratap Swain,102605,INC,Bichitrananda Muduli,34118,68487,47.02
+ae-odisha-2014,AE,Odisha,2014,2014,official,90,Cuttack City,GEN,Cuttack,124586,BJD,Debashish Samantaray,57633,INC,Mohammed Moquim,43335,14298,11.48
+ae-odisha-2014,AE,Odisha,2014,2014,official,91,Choudwar,GEN,Cuttack,128811,BJD,Pravat Ranjan Biswal,70880,INC,Suresh Mohapatra,29495,41385,32.13
+ae-odisha-2014,AE,Odisha,2014,2014,official,92,Niali,SC,Cuttack,164333,BJD,Pramod Kumar Mallick,88119,INC,Chhabi Malik,62310,25809,15.71
+ae-odisha-2014,AE,Odisha,2014,2014,official,93,Cuttack Sadar,SC,Cuttack,138900,BJD,Chandra Sarathi Behera,71247,BJP,Dilip Mallick,45456,25791,18.57
+ae-odisha-2014,AE,Odisha,2014,2014,official,94,Salipur,GEN,Cuttack,167297,INC,Prakash Chandra Behera,78343,BJD,Prasanta Behera,76226,2117,1.27
+ae-odisha-2014,AE,Odisha,2014,2014,official,95,Mahanga,GEN,Cuttack,180388,BJD,Pratap Jena,89531,IND,Sarada Prasad Padhan,61657,27874,15.45
+ae-odisha-2014,AE,Odisha,2014,2014,official,96,Patkura,GEN,Kendrapara,158352,BJD,Bed Prakash Agrawal,89853,INC,Jayanta Mohanty,42138,47715,30.13
+ae-odisha-2014,AE,Odisha,2014,2014,official,97,Kendrapara,SC,Kendrapara,137901,BJD,Kishore Chandra Tarai,65037,INC,Ganeswar Behera,59606,5431,3.94
+ae-odisha-2014,AE,Odisha,2014,2014,official,98,Aul,GEN,Kendrapara,164999,INC,Debendra Sarma,81254,BJD,Pratap Keshari Deb,77751,3503,2.12
+ae-odisha-2014,AE,Odisha,2014,2014,official,99,Rajanagar,GEN,Kendrapara,155771,INC,Ansuman Mohanty,76806,BJD,Dhruba Charan Sahoo,71377,5429,3.49
+ae-odisha-2014,AE,Odisha,2014,2014,official,100,Mahakalapada,GEN,Kendrapara,169661,BJD,Atanu Sabyasachi Nayak,81050,BJP,Bijaya Mohapatra,57804,23246,13.7
+ae-odisha-2014,AE,Odisha,2014,2014,official,101,Paradeep,GEN,Jagatsinghpur,143129,BJD,Damodar Rout,85206,INC,Arindam Sarkhel,46606,38600,26.97
+ae-odisha-2014,AE,Odisha,2014,2014,official,102,Tirtol,SC,Jagatsinghpur,159932,BJD,Rajashree Mallick,88953,INC,Rajakisor Behara,53505,35448,22.16
+ae-odisha-2014,AE,Odisha,2014,2014,official,103,Balikuda-Erasama,GEN,Jagatsinghpur,181241,BJD,Prasanta Muduli,69335,INC,Lalatendu Mohapatra,39981,29354,16.2
+ae-odisha-2014,AE,Odisha,2014,2014,official,104,Jagatsingpur,GEN,Jagatsinghpur,154189,INC,Chiranjib Biswal,67067,BJD,Bishnu Charan Das,64179,2888,1.87
+ae-odisha-2014,AE,Odisha,2014,2014,official,105,Kakatapur,SC,Puri,155833,BJD,Surendra Sethy,89963,INC,Biswa Bhusan Das,48933,41030,26.33
+ae-odisha-2014,AE,Odisha,2014,2014,official,106,Nimapara,GEN,Puri,167879,BJD,Samir Ranjan Dash,86958,BJP,Pravati Parida,57321,29637,17.65
+ae-odisha-2014,AE,Odisha,2014,2014,official,107,Puri,GEN,Puri,142101,BJD,Maheswar Mohanty,76760,INC,Uma Ballav Rath,42039,34721,24.43
+ae-odisha-2014,AE,Odisha,2014,2014,official,108,Bramhagiri,GEN,Puri,161412,BJD,Sanjaya Kumar Das Burma,78982,INC,Lalitendu Bidyadhar Mohapatra,77334,1648,1.02
+ae-odisha-2014,AE,Odisha,2014,2014,official,109,Satyabadi,GEN,Puri,143449,IND,Umakanta Samantaray,48319,BJD,Rama Ranjan Baliarsingh,46787,1532,1.07
+ae-odisha-2014,AE,Odisha,2014,2014,official,110,Pipili,GEN,Puri,160057,BJD,Pradeep Maharathy,82550,INC,Judhistira Samantaray,49076,33474,20.91
+ae-odisha-2014,AE,Odisha,2014,2014,official,111,Jayadeb,SC,Khurda,121781,BJD,Sasi Bhusan Behera,69637,INC,Naba Kishor Mallick,28686,40951,33.63
+ae-odisha-2014,AE,Odisha,2014,2014,official,112,Bhubaneswar Central,GEN,Khurda,92276,BJD,Bijaya Mohanty,50107,BJP,Jagannath Pradhan,27718,22389,24.26
+ae-odisha-2014,AE,Odisha,2014,2014,official,113,Bhubaneswar North,GEN,Khurda,110941,BJD,Priyadarsi Mishra,73728,BJP,Dilip Mohanty,24971,48757,43.95
+ae-odisha-2014,AE,Odisha,2014,2014,official,114,Ekamra Bhubaneswar,GEN,Khurda,113514,BJD,Ashok Chandra Panda,66376,BJP,Amiya Dash,29900,36476,32.13
+ae-odisha-2014,AE,Odisha,2014,2014,official,115,Jatani,GEN,Khurda,143905,BJD,Bhagirathi Bhadajena,60976,INC,Suresh Kumar Routray,55229,5747,3.99
+ae-odisha-2014,AE,Odisha,2014,2014,official,116,Begunia,GEN,Khurda,142994,BJD,Prasanta Kumar Jagadev,73984,AOP,Pradeep Kumar Sahoo,30559,43425,30.37
+ae-odisha-2014,AE,Odisha,2014,2014,official,117,Khorda,GEN,Khurda,157546,BJD,Rajendra Kumar Sahoo,72299,BJP,Jyotirindra Nath Mitra,65702,6597,4.19
+ae-odisha-2014,AE,Odisha,2014,2014,official,118,Chilika,GEN,Khurda,147361,BJP,Bibhutibhusan Harichandran,69433,BJD,Raghunath Sahu,68892,541,0.37
+ae-odisha-2014,AE,Odisha,2014,2014,official,119,Ranpur,GEN,Nayagarh,135781,BJD,Rabinarayan Mohapatra,60705,BJP,Surama Padhy,44279,16426,12.1
+ae-odisha-2014,AE,Odisha,2014,2014,official,120,Khandapada,GEN,Nayagarh,131221,BJD,Anubhav Patnaik,62257,AOP,Soumya Ranjan Patnaik,61656,601,0.46
+ae-odisha-2014,AE,Odisha,2014,2014,official,121,Daspalla,SC,Nayagarh,114005,BJD,Purna Chandra Nayak,75832,INC,Indumati Nayak,18505,57327,50.28
+ae-odisha-2014,AE,Odisha,2014,2014,official,122,Nayagarh,GEN,Nayagarh,142240,BJD,Arun Kumar Sahoo,75538,INC,Manoj Ray,54671,20867,14.67
+ae-odisha-2014,AE,Odisha,2014,2014,official,123,Bhanjanagar,GEN,Ganjam,143904,BJD,Bikram Keshari Arukha,82467,INC,Binayak Tripathy,50766,31701,22.03
+ae-odisha-2014,AE,Odisha,2014,2014,official,124,Polosara,GEN,Ganjam,137348,BJD,Srikanta Sahu,66766,INC,Gokula Nanda Mallik,45549,21217,15.45
+ae-odisha-2014,AE,Odisha,2014,2014,official,125,Kabisurjyanagar,GEN,Ganjam,130059,BJD,Suguna Kumari Deo,67161,IND,Hara Prasad Sahu,45661,21500,16.53
+ae-odisha-2014,AE,Odisha,2014,2014,official,126,Khalikote,SC,Ganjam,123348,BJD,Purnachandra Sethy,78845,INC,Pandaba Jalli,21651,57194,46.37
+ae-odisha-2014,AE,Odisha,2014,2014,official,127,Chhatrapur,SC,Ganjam,136644,BJD,Priyansu Pradhan,53221,CPI,Krushna Chandra Nayak,31202,22019,16.11
+ae-odisha-2014,AE,Odisha,2014,2014,official,128,Asika,GEN,Ganjam,106621,BJD,Debaraj Mohanty,59412,INC,Debaraj Mohanty,35913,23499,22.04
+ae-odisha-2014,AE,Odisha,2014,2014,official,129,Surada,GEN,Ganjam,134403,BJD,Purna Chandra Swain,67546,INC,Basanta Bisoyi,51546,16000,11.9
+ae-odisha-2014,AE,Odisha,2014,2014,official,130,Sanakhemundi,GEN,Ganjam,128889,BJD,Nandini Devi,61773,INC,Ramesh Chandra Jena,53551,8222,6.38
+ae-odisha-2014,AE,Odisha,2014,2014,official,131,Hinjili,GEN,Ganjam,120149,BJD,Naveen Patnaik,89267,INC,Sibaram Patra,12681,76586,63.74
+ae-odisha-2014,AE,Odisha,2014,2014,official,132,Gopalpur,GEN,Ganjam,116306,BJD,Pradeep Kumar Panigrahy,55265,BJP,Bibhuti Bhusan Jena,35153,20112,17.29
+ae-odisha-2014,AE,Odisha,2014,2014,official,133,Berhampur,GEN,Ganjam,113126,BJD,Ramesh Chandra Chyau Patnaik,43211,INC,Bikram Kumar Panda,42172,1039,0.92
+ae-odisha-2014,AE,Odisha,2014,2014,official,134,Digapahandi,GEN,Ganjam,126069,BJD,Surjya Narayana Patra,78949,INC,S. Sujith Kumar,33052,45897,36.41
+ae-odisha-2014,AE,Odisha,2014,2014,official,135,Chikiti,GEN,Ganjam,126170,BJD,Usha Devi,74849,INC,Manoranjan Dyan Samantara,42701,32148,25.48
+ae-odisha-2014,AE,Odisha,2014,2014,official,136,Mohana,ST,Gajapati,140339,BJD,Basanti Mallick,43006,INC,Dasarathi Gomango,42891,115,0.08
+ae-odisha-2014,AE,Odisha,2014,2014,official,137,Paralakhemundi,GEN,Gajapati,133453,INC,K. Surya Rao,61014,BJD,K. Narayana Rao,59595,1419,1.06
+ae-odisha-2014,AE,Odisha,2014,2014,official,138,Gunupur,ST,Rayagada,140202,BJD,Trinatha Gomango,59527,INC,Purusottam Gomango,52141,7386,5.27
+ae-odisha-2014,AE,Odisha,2014,2014,official,139,Bissam Cuttack,ST,Rayagada,160532,BJD,Jagannath Saraka,72366,INC,Dambarudhar Ulaka,43180,29186,18.18
+ae-odisha-2014,AE,Odisha,2014,2014,official,140,Rayagada,ST,Rayagada,161072,BJD,Lal Bihari Himirika,69629,INC,Makaranda Muduli,61343,8286,5.14
+ae-odisha-2014,AE,Odisha,2014,2014,official,141,Lakhmipur,ST,Koraput,115870,INC,Kailash Chandra Kulesika,53429,BJD,Hema Gamang,30956,22473,19.4
+ae-odisha-2014,AE,Odisha,2014,2014,official,142,Kotpad,ST,Koraput,142835,INC,Chandra Sekhar Majhi,71018,BJD,Ashok Pangi,39697,31321,21.93
+ae-odisha-2014,AE,Odisha,2014,2014,official,143,Jeypore,GEN,Koraput,143595,INC,Tara Prasad Bahinipati,65378,BJD,Rabi Narayan Nanda,57011,8367,5.83
+ae-odisha-2014,AE,Odisha,2014,2014,official,144,Koraput,SC,Koraput,122458,INC,Krushna Chandra Sagaria,50672,BJD,Raghuram Machha,45696,4976,4.06
+ae-odisha-2014,AE,Odisha,2014,2014,official,145,Pottangi,ST,Koraput,117933,BJD,Prafulla Pangi,46839,INC,Rama Chandra Kadam,36075,10764,9.13
+ae-odisha-2014,AE,Odisha,2014,2014,official,146,Malkangiri,ST,Malkangiri,142792,BJD,Manasa Madkami,47737,INC,Mala Madhi,44425,3312,2.32
+ae-odisha-2014,AE,Odisha,2014,2014,official,147,Chitrakonda,ST,Malkangiri,110553,BJD,Dambaru Sisa,48000,INC,Sunadhar Kakari,23270,24730,22.37

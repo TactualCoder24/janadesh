@@ -6,6 +6,7 @@ function prepare(raw){
     for(let k=0;k<flat.length;k+=2) v[flat[k]] += flat[k+1];
     v[P-1] += s[5];
     let tot = 0; for(let k=0;k<P;k++) tot += v[k];
+    if(!tot && flat.length){ v[flat[0]] = 1; tot = 1; }   // returned unopposed, no votes on record: a single token vote keeps the seat with its winner
     return {i, no:s[0], name:s[1], cat:s[2], r:s[3], v, tot, m:s[6]||1, m2:s[7]||null,
             key: raw.mapkeys ? raw.mapkeys[i] : (s[0] + (raw.mapoff||0))};
   });
@@ -176,10 +177,10 @@ function winners(shares, overrides){
     const x = shares[i];
     let order = [...x.keys()].sort((a,b)=>x[b]-x[a]);
     // "Others" is a bundle of small parties; it can only win if it is genuinely a single party's lead
-    if(order[0] === othI && U[othI].members.length > 1){
+    if(order[0] === othI){
       const realTop = s.v.reduce((b,v,k)=> (k < E.P-1 && E.unitOf[k]===othI && v>b.v) ? {v,k} : b, {v:-1,k:-1});
       const topShare = realTop.v / s.tot;
-      if(topShare < x[order[1]]) order = order.slice(1).concat(othI);
+      if(order.length > 1 && x[order[1]] > 0 && topShare < x[order[1]]) order = order.slice(1).concat(othI);
     }
     let w = order[0];
     if(overrides && overrides[s.no] != null){ const ui = U.findIndex(g=>g.key===overrides[s.no]); if(ui>=0) w = ui; }
@@ -196,7 +197,7 @@ function winners(shares, overrides){
   return {counts, win, second};
 }
 
-function simulate(T, noise){
+function simulate(T){
   // T: target shares (percent) per unit; returns per-seat share arrays
   const n = U.length, method = S.method;
   const base = U.map(g=>g.base);
@@ -229,14 +230,13 @@ function simulate(T, noise){
           if(s.cat === 'SC' && res.SC[U[ui].key]) y += res.SC[U[ui].key]/100;
           if(s.cat === 'ST' && res.ST[U[ui].key]) y += res.ST[U[ui].key]/100;
         }
-        if(noise) y = y + noise(i, ui, y);
         if(b === 0 && T[ui] > 0 && base[ui] === 0) y = Math.max(y, T[ui]/100 * 0.8); // new party with no history: spread evenly
         y = Math.max(0, y); x[ui] = y; sum += y;
       }
       if(sum > 0) for(let ui=0; ui<n; ui++) x[ui] /= sum;
       return x;
     });
-    if(!S.fixNational && !noise) break;
+    if(!S.fixNational) break;
     // recalibrate so national totals match the targets
     const tot = E.seats.reduce((a,s)=>a+s.ut,0);
     const cur = new Float64Array(n);
@@ -265,35 +265,101 @@ function run(){
 }
 
 // ---------- Monte Carlo ----------
-function gauss(){ let u=0,v=0; while(!u)u=Math.random(); while(!v)v=Math.random(); return Math.sqrt(-2*Math.log(u))*Math.cos(2*Math.PI*v); }
-async function runMC(progress){
-  const N = S.mcSig.n, n = U.length, T0 = targets();
-  const counts = U.map(()=>[]);
-  const seatWins = E.seats.map(()=>new Float64Array(n));
-  const maj = Math.floor(E.N/2)+1;
-  const majHits = new Float64Array(n), largest = new Float64Array(n), hung = {v:0};
-  const R = E.regions.length;
-  for(let it=0; it<N; it++){
-    const T = T0.map(t => Math.max(0, t + gauss()*S.mcSig.nat*Math.sqrt(Math.max(t,0.5)/25)));
-    const st = T.reduce((a,b)=>a+b,0); for(let k=0;k<n;k++) T[k] = T[k]*100/st;
-    const rn = []; for(let r=0;r<Math.max(R,1);r++){ const a = new Float64Array(n); for(let k=0;k<n;k++) a[k]=gauss()*S.mcSig.reg/100; rn.push(a); }
-    const sn = S.mcSig.seat/100;
-    const shares = simulate(T, (i, ui, y) => {
-      const s = E.seats[i]; const r = s.r >= 0 ? s.r : 0;
-      return (rn[r][ui] + gauss()*sn) * Math.sqrt(Math.max(y,0.01)/0.25);
-    });
-    const w = winners(shares, S.overrides);
-    let best = 0;
-    for(let k=0;k<n;k++){ counts[k].push(w.counts[k]); if(w.counts[k] >= maj) majHits[k]++; if(w.counts[k] > w.counts[best]) best = k; }
-    largest[best]++;
-    if(!w.counts.some(c => c >= maj)) hung.v++;
-    w.win.forEach((u,i) => seatWins[i][u]++);
-    if(it % 25 === 24){ progress && progress((it+1)/N); await new Promise(r=>setTimeout(r,0)); }
-  }
-  const q = (arr,p) => { const a = [...arr].sort((x,y)=>x-y); return a[Math.min(a.length-1, Math.floor(p*a.length))]; };
-  S.mc = { n:N, units: U.map((g,k)=>({key:g.key, lo:q(counts[k],.05), med:q(counts[k],.5), hi:q(counts[k],.95), pMaj:majHits[k]/N, pLargest:largest[k]/N, all:counts[k]})),
-    hung: hung.v/N, seatP: seatWins.map(a=>Array.from(a, x=>x/N)), sig: JSON.stringify(sigOf()) };
+// Everything a run needs as plain arrays, so the loop can live in a web worker. Only the parties present in a seat are listed for it.
+function mcInput(){
+  const n = U.length, m = E.seats.length, core = S.method === 'core' ? (E.core || (E.core = coreShares())) : null, base = U.map(g => g.base), T0 = realisticClamp(targets());
+  const start = new Int32Array(m + 1), unit = [], b = [], add = [], c = [];
+  const Cn = new Float64Array(n), ut = new Float64Array(m), reg = new Int32Array(m), over = new Int32Array(m), mem = new Int32Array(m), othTop = new Float64Array(m), sec = new Int32Array(m), secR = new Float64Array(m);
+  const delta = (o, k) => o && o[k] ? o[k] / 100 : 0;
+  let tw = 0;
+  E.seats.forEach((s, i) => {
+    for(let u = 0; u < n; u++){
+      const k = U[u].key, fresh = base[u] === 0 && T0[u] > 0, x = s.base[u];
+      if(!(x > 0 || fresh)) continue;
+      unit.push(u); b.push(x); c.push(core ? core[i][u] : 0); if(core) Cn[u] += core[i][u] * s.ut;
+      add.push(x > 0 ? (s.r >= 0 ? delta(S.regional[E.regions[s.r]], k) : 0) + (s.cat === 'SC' ? delta(S.reserved.SC, k) : s.cat === 'ST' ? delta(S.reserved.ST, k) : 0) : 0);
+    }
+    start[i + 1] = unit.length; ut[i] = s.ut; tw += s.ut; reg[i] = Math.max(0, s.r); mem[i] = s.m;
+    over[i] = S.overrides[s.no] != null ? U.findIndex(g => g.key === S.overrides[s.no]) : -1;
+    { let top = -1; for(let k = 0; k < E.P - 1; k++) if(E.unitOf[k] === n - 1 && s.v[k] > top) top = s.v[k]; othTop[i] = top / s.tot; }   // "Others" may only win a seat that one of its parties would lead alone
+    sec[i] = s.m2 ? E.unitOf[s.m2[0]] : -1; secR[i] = s.m2 ? s.m2[1] / (s.v[s.m2[0]] || 1) : 0;
+  });
+  if(core) for(let u = 0; u < n; u++) Cn[u] = 100 * Cn[u] / tw;
+  return {n, m, N: E.N, R: Math.max(1, E.regions.length), method: S.method, wv: {none: 0, mild: .4, strong: 1}[S.wave || 'none'], base, T0, Cn, tw, start, unit: Int32Array.from(unit), b: Float64Array.from(b), c: Float64Array.from(c), add: Float64Array.from(add),
+    ut, reg, over, mem, othTop, sec, secR, sig: Object.assign({}, S.mcSig)};
 }
-function sigOf(){ return [S.eid, S.mode, S.method, targets().map(x=>+x.toFixed(2)), S.regional, S.reserved, S.overrides, S.transfer, S.allyEdit]; }
+// Self-contained on purpose: the worker gets this function as text. The same swing as simulate() + winners(), with one national error per run,
+// one per region and one per seat. The errors stay fixed while the shares are rescaled to the run's national totals.
+function mcKernel(D, rand, progress){
+  const {n, m, start, unit, b, c, add, ut, base, Cn, wv, sig} = D, runs = sig.n, L = unit.length, maj = Math.floor(D.N / 2) + 1, core = D.method === 'core', prop = D.method === 'prop';
+  let spare = null;
+  const gauss = () => { if(spare !== null){ const v = spare; spare = null; return v; } let u = 0; while(!u) u = rand(); const r = Math.sqrt(-2 * Math.log(u)), a = 2 * Math.PI * rand(); spare = r * Math.sin(a); return r * Math.cos(a); };
+  const counts = Array.from({length: n}, () => new Int32Array(runs)), seatWins = new Float64Array(m * n), majHits = new Float64Array(n), largest = new Float64Array(n); let hung = 0;
+  const eps = new Float64Array(L), x = new Float64Array(L), rn = new Float64Array(D.R * n), T = new Float64Array(n), f = new Float64Array(n), d = new Float64Array(n), te = new Float64Array(n), fc = new Float64Array(n), fs = new Float64Array(n), cur = new Float64Array(n), cnt = new Int32Array(n);
+  for(let it = 0; it < runs; it++){
+    let st = 0; for(let u = 0; u < n; u++){ T[u] = Math.max(0, D.T0[u] + gauss() * sig.nat * Math.sqrt(Math.max(D.T0[u], .5) / 25) * (D.T0[u] > 0 ? 1 : 0)); st += T[u]; }
+    for(let u = 0; u < n; u++){ T[u] *= 100 / st; te[u] = T[u]; f[u] = base[u] > 0 ? T[u] / base[u] : 0; d[u] = (T[u] - base[u]) / 100; }
+    for(let k = 0; k < rn.length; k++) rn[k] = gauss() * sig.reg / 100;
+    for(let i = 0; i < m; i++) for(let j = start[i]; j < start[i + 1]; j++) eps[j] = rn[D.reg[i] * n + unit[j]] + gauss() * sig.seat / 100;
+    for(let pass = 0; pass < 5; pass++){
+      if(core) for(let u = 0; u < n; u++){ const B = base[u], C = Math.min(Cn[u], B), Sp = B - C, Tu = te[u];
+        if(Tu >= B){ const den = Sp + wv * C; if(den > 1e-9){ const dl = (Tu - B) / den; fs[u] = 1 + dl; fc[u] = 1 + wv * dl; } else fs[u] = fc[u] = B > 0 ? Tu / B : 1; }
+        else if(Tu >= C){ fc[u] = 1; fs[u] = Sp > 1e-9 ? (Tu - C) / Sp : 1; }
+        else { fs[u] = 0; fc[u] = C > 0 ? Math.max(Tu / C, 1 - wv) : 1; } }
+      cur.fill(0);
+      for(let i = 0; i < m; i++){
+        let sum = 0; const a = start[i], z = start[i + 1];
+        for(let j = a; j < z; j++){
+          const u = unit[j], bj = b[j]; let y = prop ? bj * f[u] : core ? c[j] * fc[u] + (bj - c[j]) * fs[u] : bj > 0 ? Math.max(.0005, bj + d[u]) : 0;
+          y += add[j]; if(y > 0) y += eps[j] * Math.sqrt(Math.max(y, .01) * 4);
+          if(bj === 0) y = Math.max(y, T[u] / 100 * .8);
+          if(y < 0) y = 0; x[j] = y; sum += y;
+        }
+        if(sum > 0) for(let j = a; j < z; j++){ x[j] /= sum; cur[unit[j]] += x[j] * ut[i]; }
+      }
+      let err = 0;
+      for(let u = 0; u < n; u++){ const s = 100 * cur[u] / D.tw; err = Math.max(err, Math.abs(s - T[u])); if(s > 0){ f[u] *= T[u] / s; d[u] += (T[u] - s) / 100; te[u] = Math.max(0, te[u] * T[u] / s); } }
+      if(err < (sig.tol || .1)) break;
+    }
+    cnt.fill(0);
+    for(let i = 0; i < m; i++){
+      let p = -1, q = -1, r = -1; const a = start[i], z = start[i + 1];   // the three best placed
+      for(let j = a; j < z; j++){ if(p < 0 || x[j] > x[p]){ r = q; q = p; p = j; } else if(q < 0 || x[j] > x[q]){ r = q; q = j; } else if(r < 0 || x[j] > x[r]) r = j; }
+      if(p < 0) continue;
+      if(unit[p] === n - 1 && q >= 0 && x[q] > 0 && D.othTop[i] < x[q]){ p = q; q = r; }
+      let w = unit[p]; if(D.over[i] >= 0) w = D.over[i];
+      cnt[w]++; seatWins[i * n + w]++;
+      if(D.mem[i] > 1){ let w2 = unit[p] === w ? (q >= 0 ? q : p) : p; const xr = x[w2]; w2 = unit[w2];
+        if(D.sec[i] === w){ let xw = 0; for(let j = a; j < z; j++) if(unit[j] === w) xw = x[j]; if(xw * D.secR[i] > xr) w2 = w; }
+        cnt[w2] += D.mem[i] - 1; }
+    }
+    let best = 0, any = false; for(let u = 0; u < n; u++){ counts[u][it] = cnt[u]; if(cnt[u] >= maj){ majHits[u]++; any = true; } if(cnt[u] > cnt[best]) best = u; }
+    largest[best]++; if(!any) hung++;
+    if(progress && it % 50 === 49) progress((it + 1) / runs);
+  }
+  return {counts, seatWins, majHits, largest, hung};
+}
+function mcSummary(D, r){
+  const N = D.sig.n, n = D.n, q = (a, p) => a[Math.min(N - 1, Math.floor(p * N))];
+  return {n: N, units: r.counts.map((c, k) => { const a = c.slice().sort(); return {key: U[k].key, lo: q(a, .05), med: q(a, .5), hi: q(a, .95), pMaj: r.majHits[k] / N, pLargest: r.largest[k] / N, all: Array.from(c)}; }),
+    hung: r.hung / N, seatP: E.seats.map((s, i) => Array.from(r.seatWins.subarray(i * n, i * n + n), v => v / N))};
+}
+function mcWorker(D, progress){
+  return new Promise((ok, no) => {
+    const url = URL.createObjectURL(new Blob([`onmessage = e => postMessage({r: (${mcKernel})(e.data, Math.random, p => postMessage({p}))})`], {type: 'text/javascript'}));
+    let w; const end = () => { if(w) w.terminate(); URL.revokeObjectURL(url); };
+    try{ w = new Worker(url); }catch(e){ end(); no(e); return; }
+    w.onmessage = e => { if(e.data.r){ end(); ok(e.data.r); } else if(progress) progress(e.data.p); };
+    w.onerror = e => { end(); no(e); }; w.postMessage(D);
+  });
+}
+// Resolves to false when the scenario was replaced by another one while the runs were going.
+async function runMC(progress){
+  const D = mcInput(), sig = JSON.stringify(sigOf()), e0 = E, u0 = U; let r;
+  try{ r = await mcWorker(D, progress); }catch(e){ console.warn('odds: no worker, running on the page', e); r = mcKernel(D, Math.random); }
+  if(E !== e0 || U !== u0) return false;
+  S.mc = Object.assign(mcSummary(D, r), {sig}); return true;
+}
+function sigOf(){ return [S.eid, S.mode, S.method, targets().map(x=>+x.toFixed(2)), S.regional, S.reserved, S.overrides, S.transfer, S.allyEdit, S.wave || 'none', S.real && S.real.on ? S.real : null, S.fixNational, labActive() ? S.lab : null, S.ahead, [S.mcSig.nat, S.mcSig.reg, S.mcSig.seat]]; }
 
 // ---------- rendering ----------

@@ -34,7 +34,7 @@ function scenarioForLink(){
   return sc;
 }
 function encodeScenario(sc){ return b64u.enc(pako.deflateRaw(new TextEncoder().encode(JSON.stringify(sc)))); }
-function decodeScenario(str){ return JSON.parse(new TextDecoder().decode(pako.inflateRaw(b64u.dec(str)))); }
+function decodeScenario(str){ return safeData(JSON.parse(new TextDecoder().decode(pako.inflateRaw(b64u.dec(str))))); }
 function shareURL(){ return location.origin + location.pathname + '#s=' + encodeScenario(scenarioForLink()); }
 async function bootFromHash(){
   const m = location.hash.match(/^#s=([\w-]+)$/); if(!m) return;

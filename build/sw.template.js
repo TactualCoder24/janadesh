@@ -21,8 +21,9 @@ self.addEventListener('fetch', e => {
   const req = e.request; if(req.method !== 'GET') return;
   const url = new URL(req.url);
   if(url.origin === location.origin){
-    if(req.mode === 'navigate') return e.respondWith(networkFirst(new Request('./'), SHELL));
-    if(url.pathname.includes('/source/')) return e.respondWith(cacheFirst(req, DATA));           // the address carries the build number, so a cached file is never stale
+    const root = new URL('./', self.location).pathname, app = url.pathname === root || url.pathname === root + 'index.html';
+    if(req.mode === 'navigate') return e.respondWith(app ? networkFirst(new Request('./'), SHELL) : networkFirst(req, SHELL).catch(() => caches.match('./', {cacheName: SHELL})).then(r => r || Response.error()));   // elections/, lok-sabha/ and assembly/ are pages of their own
+    if(url.pathname.includes('/source/') && url.search) return e.respondWith(cacheFirst(req, DATA));           // the address carries the build number, so a cached file is never stale
     if(/\/(logo|manifest)/.test(url.pathname) || url.pathname.endsWith('/index.html')) return e.respondWith(networkFirst(req, SHELL));
     return;
   }

@@ -1,91 +1,91 @@
 election_id,kind,state,year,label,status,seat_no,seat_name,category,region,total_votes,winner_party,winner_name,winner_votes,runner_up_party,runner_up_name,runner_up_votes,margin,margin_pct
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,1,Kalka,GEN,Panchkula *,103678,BJP,Latika Sharma,41907,INLD,Pardeep Ch.,26065,15842,15.28
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,2,Panchkula,GEN,Panchkula *,90443,BJP,Gian Chand Gupta,49102,INLD,Kul Bhushan Goyal,17781,31321,34.63
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,3,Naraingarh,GEN,Ambala,127158,BJP,Nayab Singh Saini,50596,INC,Ram Kishan,28560,22036,17.33
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,4,Ambala Cantt.,GEN,Ambala,109581,BJP,Anil Vij,57519,INC,Ch. Nirmal Singh,44172,13347,12.18
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,5,Ambala City,GEN,Ambala,144147,BJP,Aseem Goel,53767,HJC,Venod Sharma,33010,20757,14.4
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,6,Mulana,SC,Ambala,142132,BJP,Santosh Sarwan,45710,INLD,Rajbir Singh,40550,5160,3.63
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,7,Sadhaura,SC,Yamunanagar,145554,BJP,Balwant Singh,56388,INLD,Pinki Chhapper,43885,12503,8.59
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,8,Jagadhri,GEN,Yamunanagar,141520,BJP,Kanwar Pal Gujjar,63387,BSP,Akram Khan,34220,29167,20.61
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,9,Yamunanagar,GEN,Yamunanagar,123692,BJP,Ghanshyam Dass,63714,INLD,Dilbagh Singh,41140,22574,18.25
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,10,Radaur,GEN,Yamunanagar,126102,BJP,Shyam Singh Rana,57376,INLD,Raj Kumar Bubka,24262,33114,26.26
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,11,Ladwa,GEN,Kurukshetra,123102,BJP,Pawan Saini,38051,INLD,Bachan Kaur Barshami,35367,2684,2.18
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,12,Shahbad,SC,Kurukshetra,101656,BJP,Krishan Kumar,37806,INLD,Ram Karan,37348,458,0.45
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,13,Thanesar,GEN,Kurukshetra,98375,BJP,Subhash Sudha,52041,INLD,Ashok Kumar Arora,32444,19597,19.92
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,14,Pehowa,GEN,Kurukshetra,116781,INLD,Jaswinder Singh,44014,BJP,Jai Bhagwan Sharma,35641,8373,7.17
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,15,Guhla,SC,Kaithal,121304,BJP,Kulwant Ram Bazigar,33601,INC,Dillu Ram,31369,2232,1.84
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,16,Kalayat,GEN,Kaithal,141109,IND,Jai Parkash,47187,INLD,Ram Pal Majra,39440,7747,5.49
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,17,Kaithal,GEN,Kaithal,127897,INC,Randeep Surjewala,55251,INLD,Kailash Bhagat,35287,19964,15.61
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,18,Pundri,GEN,Kaithal,134487,IND,Dinesh Kaushik,37360,BJP,Randhir Singh Gollen,32653,4707,3.5
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,19,Nilokheri,SC,Karnal,115689,BJP,Bhagwan Das,48520,INLD,Mamu Ram,19910,28610,24.73
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,20,Indri,GEN,Karnal,122294,BJP,Karan Dev Kamboj,39843,INLD,Usha Kashyap,19053,20790,17.0
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,21,Karnal,GEN,Karnal,110937,BJP,Manohar Lal Khattar,65209,IND,Jai Parkash Gupta,14788,50421,45.45
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,22,Gharaunda,GEN,Karnal,131217,BJP,Harvinder Kalyan,46595,INLD,Narender Sangwan,31518,15077,11.49
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,23,Assandh,GEN,Karnal,140529,BJP,Bakhshish Virk,27333,BSP,Maratha V. Verma,23229,4104,2.92
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,24,Panipat Rural,GEN,Panipat,105210,BJP,Mahipal Dhanda,42168,IND,Dhara Singh Rawal,17623,24545,23.33
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,25,Panipat City,GEN,Panipat,103485,BJP,Rohita Rewri,68807,INC,Virender Kumar Shah,28955,39852,38.51
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,26,Israna,SC,Panipat,103960,BJP,Krishan Lal Panwar,33870,INC,Balbir Singh,32332,1538,1.48
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,27,Samalkha,GEN,Panipat,122863,IND,Ravinder Machhrouli,43518,INC,Dharam Chhoker,26882,16636,13.54
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,28,Ganaur,GEN,Sonipat,100450,INC,Kuldeep Sharma,38533,INLD,Nirmal Rani,32234,6299,6.27
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,29,Rai,GEN,Sonipat,94614,INC,Jai Tirath Dahiya,29548,INLD,Inderjeet,29538,10,0.01
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,30,Kharkhauda,SC,Sonipat,74703,INC,Jaiveer Singh,27953,IND,Pawan Kharkhoda,17473,10480,14.03
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,31,Sonipat,GEN,Sonipat,89548,BJP,Kavita Jain,41013,INC,Dev Raj Diwan,22387,18626,20.8
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,32,Gohana,GEN,Sonipat,90901,INC,Jagbir Singh Malik,32143,INLD,Krishan C. Banger,29634,2509,2.76
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,33,Baroda,GEN,Sonipat,103756,INC,Krishan Hooda,43505,INLD,Kapoor Narwal,39043,4462,4.3
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,34,Julana,GEN,Jind,114177,INLD,Parminder Dhull,50238,INC,Dharmender Singh Dhull,29264,20974,18.37
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,35,Safidon,GEN,Jind,119259,IND,Jasbir Deswal,26153,BJP,Vandana Sharma,24889,1264,1.06
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,36,Jind,GEN,Jind,102506,INLD,Hari Chand,26641,BJP,Surender Barwala,24734,1907,1.86
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,37,Uchana Kalan,GEN,Jind,146692,BJP,Premlata Singh,72143,INLD,Dushyant Chautala,65366,6777,4.62
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,38,Narwana,SC,Jind,133405,INLD,Pirthi Singh,63101,BJP,Santosh Rani,55096,8005,6.0
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,39,Tohana,GEN,Fatehabad *,150619,BJP,Subhash Barala,43047,INLD,Nishan Singh,37037,6010,3.99
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,40,Fatehabad,GEN,Fatehabad *,162068,INLD,Balwan Daulatpuria,53012,HJC,Dura Ram,49949,3063,1.89
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,41,Ratia,SC,Fatehabad *,138168,INLD,Ravinder Baliala,44808,BJP,Sunita Duggal,44407,401,0.29
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,42,Kalawali,SC,Sirsa,126926,SAD,Balkaur Singh,51176,INC,Shishpal Keharwala,38915,12261,9.66
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,43,Dabwali,GEN,Sirsa,149453,INLD,Naina Singh Chautala,65162,INC,Kamalvir Singh,56971,8191,5.48
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,44,Rania,GEN,Sirsa,132982,INLD,Ramchand Kamboj,40759,OTH,Gobind Kanda,36756,4003,3.01
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,45,Sirsa,GEN,Sirsa,126898,INLD,Makhan Lal Singla,41001,OTH,Gopal Goyal Kanda,38412,2589,2.04
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,46,Ellenabad,GEN,Sirsa,136196,INLD,Abhay Singh Chautala,63604,BJP,Pawan Beniwal,52994,10610,7.79
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,47,Adampur,GEN,Hisar,115427,HJC,Kuldeep Bishnoi,54367,INLD,Kulveer Beniwal,37837,16530,14.32
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,48,Uklana,SC,Hisar,122328,INLD,Anoop Dhanak,50521,BJP,Seema Gaibipur,34937,15584,12.74
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,49,Narnaund,GEN,Hisar,141524,BJP,Captain Abhimanyu,49321,INLD,Raj Singh Mor,44043,5278,3.73
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,50,Hansi,GEN,Hisar,116477,HJC,Renuka Bishnoi,41291,INLD,Umed Singh Lohan,28234,13057,11.21
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,51,Barwala,GEN,Hisar,103365,INLD,Ved Narang,28694,BJP,Surender Punia,20270,8424,8.15
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,52,Hisar,GEN,Hisar,85491,BJP,Kamal Gupta,33179,INC,Savitri Jindal,22467,10712,12.53
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,53,Nalwa,GEN,Hisar,103310,INLD,Ranbir Gangwa,37078,HJC,Chander Mohan,30786,6292,6.09
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,54,Loharu,GEN,Bhiwani,124699,INLD,Om Parkash Barwa,36799,BJP,Jai Parkash Dalal,34903,1896,1.52
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,55,Badhra,GEN,Bhiwani,115032,BJP,Sukhvinder Sheoran,33935,INC,Ranbir Mahendra,29586,4349,3.78
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,56,Dadri,GEN,Bhiwani,107874,INLD,Rajdeep Phogat,35426,BJP,Somveer Sangwan,34110,1316,1.22
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,57,Bhiwani,GEN,Bhiwani,105312,BJP,Ghanshyam Saraf,40387,INLD,Nirmla Saraf,17303,23084,21.92
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,58,Tosham,GEN,Bhiwani,118377,INC,Kiran Choudhry,45551,INLD,Kamla Rani,30103,15448,13.05
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,59,Bawani Khera,SC,Bhiwani,114381,BJP,Bishamber Singh,38329,INLD,Daya Bhurtana,36259,2070,1.81
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,60,Meham,GEN,Rohtak,128146,INC,Anand Singh Dangi,48144,BJP,Shamsher Kharkara,38969,9175,7.16
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,61,Garhi Sampla-Kiloi,GEN,Rohtak,123340,INC,Bhupinder Hooda,70686,INLD,Satish Nandal,29355,41331,33.51
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,62,Rohtak,GEN,Rohtak,91016,BJP,Manish Grover,46026,INC,Bharat Bhushan Batra,37152,8874,9.75
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,63,Kalanaur,SC,Rohtak,100705,INC,Shakuntla Khatak,39930,BJP,Ram Avtar Balmiki,36788,3142,3.12
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,64,Bahadurgarh,GEN,Jhajjar *,97803,BJP,Naresh Kaushik,28323,INC,Rajinder Singh Joon,24715,3608,3.69
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,65,Badli,GEN,Jhajjar *,98951,BJP,Om Prakash Dhankar,36097,IND,Kuldeep Vats,28053,8044,8.13
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,66,Jhajjar,SC,Jhajjar *,88756,INC,Geeta Bhukkal,42834,INLD,Sadhu Ram,20813,22021,24.81
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,67,Beri,GEN,Jhajjar *,104734,INC,Raghuvir Kadian,33138,IND,Chatar Singh,29085,4053,3.87
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,68,Ateli,GEN,Mahendragarh,117696,BJP,Santosh Yadav,58507,INLD,Satbir,14535,43972,37.36
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,69,Mahendragarh,GEN,Mahendragarh,122655,BJP,Ram Bilas Sharma,73458,INC,Dan Singh Rao,43199,30259,24.67
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,70,Narnaul,GEN,Mahendragarh,86388,BJP,Om Parkash Yadav,28335,INLD,Kamlesh,24240,4095,4.74
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,71,Nangal Chaudhry,GEN,Mahendragarh,95075,BJP,Abhe Singh Yadav,31708,INLD,Manju,30795,913,0.96
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,72,Bawal,SC,Rewari,120275,BJP,Banwari Lal,63578,INLD,Shyam Sunder,30923,32655,27.15
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,73,Kosli,GEN,Rewari,140038,BJP,Bikram Thekedar,55077,INLD,Jagdish Yadav,45708,9369,6.69
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,74,Rewari,GEN,Rewari,131832,BJP,Randhir Kapriwas,69765,INLD,Satish Yadav,30651,39114,29.67
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,75,Pataudi,SC,Gurgaon,105027,BJP,Bimla Chaudhary,58972,INLD,Ganga Ram,28410,30562,29.1
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,76,Badshahpur,GEN,Gurgaon,160113,BJP,Rao Narbir Singh,63757,INLD,Rakesh Daultabad,50420,13337,8.33
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,77,Gurgaon,GEN,Gurgaon,137250,BJP,Umesh Aggarwal,76668,INLD,Gopi Chand Gahlot,15907,60761,44.27
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,78,Sohna,GEN,Gurgaon,124887,BJP,Tejpal Tawar,45209,INLD,Kishore Yadav,24578,20631,16.52
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,79,Nuh,GEN,Gurgaon,95079,INLD,Zakir Hussain,49773,INC,Aftab Ahmed,24359,25414,26.73
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,80,Ferozepur Jhirka,GEN,Gurgaon,101662,INLD,Naseem Ahmed,29960,IND,Mamman Khan,27540,2420,2.38
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,81,Punahana,GEN,Gurgaon,88990,IND,Rahish Khan,26305,INLD,Mohammad Ilyas,23894,2411,2.71
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,82,Hathin,GEN,Faridabad,125044,INLD,Kehar Singh,36925,BJP,Harsh Kumar,31661,5264,4.21
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,83,Hodal,SC,Faridabad,102901,INC,Udai Bhan,42755,INLD,Jagdish Nayar,32907,9848,9.57
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,84,Palwal,GEN,Faridabad,122044,INC,Karan Singh Dalal,45791,BJP,Deepak Mangla,41287,4504,3.69
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,85,Prithla,GEN,Faridabad,109503,BSP,Tek Chand Sharma,30179,BJP,Nayan Pal Rawat,29215,964,0.88
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,86,Faridabad NIT,GEN,Faridabad,91853,INLD,Nagender Bhadana,29347,IND,Pandit Shiv Charan,27473,1874,2.04
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,87,Badkhal,GEN,Faridabad,82069,BJP,Seema Trikha,43094,INC,Mahender Pratap Singh,20624,22470,27.38
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,88,Ballabhgarh,GEN,Faridabad,84388,BJP,Mool Chand Sharma,48042,INC,Lakhan Kumar Singla,11114,36928,43.76
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,89,Faridabad,GEN,Faridabad,81857,BJP,Vipul Goel,49507,INC,Anand Kaushik,18999,30508,37.27
-ae-haryana-2014,AE,Haryana,2014,2014,official_winners_only,90,Tigaon,GEN,Faridabad,95461,INC,Lalit Nagar,35454,BJP,Rajesh Nagar,33574,1880,1.97
+ae-haryana-2014,AE,Haryana,2014,2014,official,1,Kalka,GEN,Panchkula *,123675,BJP,Latika Sharma,50347,INLD,Pardeep Ch.,31320,19027,15.38
+ae-haryana-2014,AE,Haryana,2014,2014,official,2,Panchkula,GEN,Panchkula *,127705,BJP,Gian Chand Gupta,69916,INLD,Kul Bhushan Goyal,25314,44602,34.93
+ae-haryana-2014,AE,Haryana,2014,2014,official,3,Naraingarh,GEN,Ambala,140017,BJP,Nayab Singh Saini,55931,INC,Ram Kishan,31570,24361,17.4
+ae-haryana-2014,AE,Haryana,2014,2014,official,4,Ambala Cantt.,GEN,Ambala,125880,BJP,Anil Vij,66605,INC,Ch. Nirmal Singh,51143,15462,12.28
+ae-haryana-2014,AE,Haryana,2014,2014,official,5,Ambala City,GEN,Ambala,160340,BJP,Aseem Goel,60216,HJCPV,Venod Sharma,36964,23252,14.5
+ae-haryana-2014,AE,Haryana,2014,2014,official,6,Mulana,SC,Ambala,154720,BJP,Santosh Sarwan,49970,INLD,Rajbir Singh,44321,5649,3.65
+ae-haryana-2014,AE,Haryana,2014,2014,official,7,Sadhaura,SC,Yamunanagar,163829,BJP,Balwant Singh,63772,INLD,Pinki Chhapper,49626,14146,8.63
+ae-haryana-2014,AE,Haryana,2014,2014,official,8,Jagadhri,GEN,Yamunanagar,165229,BJP,Kanwar Pal Gujjar,74203,BSP,Akram Khan,40047,34156,20.67
+ae-haryana-2014,AE,Haryana,2014,2014,official,9,Yamunanagar,GEN,Yamunanagar,153932,BJP,Ghanshyam Dass,79743,INLD,Dilbagh Singh,51498,28245,18.35
+ae-haryana-2014,AE,Haryana,2014,2014,official,10,Radaur,GEN,Yamunanagar,146923,BJP,Shyam Singh Rana,67076,INLD,Raj Kumar Bubka,28369,38707,26.35
+ae-haryana-2014,AE,Haryana,2014,2014,official,11,Ladwa,GEN,Kurukshetra,136685,BJP,Pawan Saini,42445,INLD,Bachan Kaur Barshami,39453,2992,2.19
+ae-haryana-2014,AE,Haryana,2014,2014,official,12,Shahbad,SC,Kurukshetra,122195,BJP,Krishan Kumar,45715,INLD,Ram Karan,45153,562,0.46
+ae-haryana-2014,AE,Haryana,2014,2014,official,13,Thanesar,GEN,Kurukshetra,128051,BJP,Subhash Sudha,68080,INLD,Ashok Kumar Arora,42442,25638,20.02
+ae-haryana-2014,AE,Haryana,2014,2014,official,14,Pehowa,GEN,Kurukshetra,129523,INLD,Jaswinder Singh,49110,BJP,Jai Bhagwan Sharma,39763,9347,7.22
+ae-haryana-2014,AE,Haryana,2014,2014,official,15,Guhla,SC,Kaithal,131022,BJP,Kulwant Ram Bazigar,36598,INC,Dillu Ram,34158,2440,1.86
+ae-haryana-2014,AE,Haryana,2014,2014,official,16,Kalayat,GEN,Kaithal,152433,IND,Jai Parkash,51106,INLD,Ram Pal Majra,42716,8390,5.5
+ae-haryana-2014,AE,Haryana,2014,2014,official,17,Kaithal,GEN,Kaithal,150977,INC,Randeep Surjewala,65524,INLD,Kailash Bhagat,41849,23675,15.68
+ae-haryana-2014,AE,Haryana,2014,2014,official,18,Pundri,GEN,Kaithal,137734,IND,Dinesh Kaushik,38312,BJP,Randhir Singh Gollen,33480,4832,3.51
+ae-haryana-2014,AE,Haryana,2014,2014,official,19,Nilokheri,SC,Karnal,138678,BJP,Bhagwan Das,58354,INLD,Mamu Ram,23944,34410,24.81
+ae-haryana-2014,AE,Haryana,2014,2014,official,20,Indri,GEN,Karnal,139717,BJP,Karan Dev Kamboj,45756,INLD,Usha Kashyap,21881,23875,17.09
+ae-haryana-2014,AE,Haryana,2014,2014,official,21,Karnal,GEN,Karnal,139744,BJP,Manohar Lal Khattar,82485,IND,Jai Parkash Gupta,18712,63773,45.64
+ae-haryana-2014,AE,Haryana,2014,2014,official,22,Gharaunda,GEN,Karnal,155283,BJP,Harvinder Kalyan,55247,INLD,Narender Sangwan,37364,17883,11.52
+ae-haryana-2014,AE,Haryana,2014,2014,official,23,Assandh,GEN,Karnal,157697,BJP,Bakhshish Virk,30723,BSP,Maratha V. Verma,26115,4608,2.92
+ae-haryana-2014,AE,Haryana,2014,2014,official,24,Panipat Rural,GEN,Panipat,154451,BJP,Mahipal Dhanda,62074,IND,Dhara Singh Rawal,25942,36132,23.39
+ae-haryana-2014,AE,Haryana,2014,2014,official,25,Panipat City,GEN,Panipat,138863,BJP,Rohita Rewri,92757,INC,Virender Kumar Shah,39036,53721,38.69
+ae-haryana-2014,AE,Haryana,2014,2014,official,26,Israna,SC,Panipat,123241,BJP,Krishan Lal Panwar,40277,INC,Balbir Singh,38449,1828,1.48
+ae-haryana-2014,AE,Haryana,2014,2014,official,27,Samalkha,GEN,Panipat,149720,IND,Ravinder Machhrouli,53294,INC,Dharam Chhoker,32921,20373,13.61
+ae-haryana-2014,AE,Haryana,2014,2014,official,28,Ganaur,GEN,Sonipat,119786,INC,Kuldeep Sharma,46146,INLD,Nirmal Rani,38603,7543,6.3
+ae-haryana-2014,AE,Haryana,2014,2014,official,29,Rai,GEN,Sonipat,117060,INC,Jai Tirath Dahiya,36703,INLD,Inderjeet,36700,3,0.0
+ae-haryana-2014,AE,Haryana,2014,2014,official,30,Kharkhauda,SC,Sonipat,100703,INC,Jaiveer Singh,37829,IND,Pawan Kharkhoda,23647,14182,14.08
+ae-haryana-2014,AE,Haryana,2014,2014,official,31,Sonipat,GEN,Sonipat,123633,BJP,Kavita Jain,56832,INC,Dev Raj Diwan,31022,25810,20.88
+ae-haryana-2014,AE,Haryana,2014,2014,official,32,Gohana,GEN,Sonipat,116456,INC,Jagbir Singh Malik,41393,INLD,Krishan C. Banger,38165,3228,2.77
+ae-haryana-2014,AE,Haryana,2014,2014,official,33,Baroda,GEN,Sonipat,120151,INC,Krishan Hooda,50530,INLD,Kapoor Narwal,45347,5183,4.31
+ae-haryana-2014,AE,Haryana,2014,2014,official,34,Julana,GEN,Jind,123605,INLD,Parminder Dhull,54632,INC,Dharmender Singh Dhull,31826,22806,18.45
+ae-haryana-2014,AE,Haryana,2014,2014,official,35,Safidon,GEN,Jind,133179,IND,Jasbir Deswal,29369,BJP,Vandana Sharma,27947,1422,1.07
+ae-haryana-2014,AE,Haryana,2014,2014,official,36,Jind,GEN,Jind,121276,INLD,Hari Chand,31631,BJP,Surender Barwala,29374,2257,1.86
+ae-haryana-2014,AE,Haryana,2014,2014,official,37,Uchana Kalan,GEN,Jind,161748,BJP,Premlata Singh,79674,INLD,Dushyant Chautala,72194,7480,4.62
+ae-haryana-2014,AE,Haryana,2014,2014,official,38,Narwana,SC,Jind,151459,INLD,Pirthi Singh,72166,BJP,Santosh Rani,63014,9152,6.04
+ae-haryana-2014,AE,Haryana,2014,2014,official,39,Tohana,GEN,Fatehabad *,172361,BJP,Subhash Barala,49462,INLD,Nishan Singh,42556,6906,4.01
+ae-haryana-2014,AE,Haryana,2014,2014,official,40,Fatehabad,GEN,Fatehabad *,184663,INLD,Balwan Daulatpuria,60539,HJC,Dura Ram,57034,3505,1.9
+ae-haryana-2014,AE,Haryana,2014,2014,official,41,Ratia,SC,Fatehabad *,156102,INLD,Ravinder Baliala,50905,BJP,Sunita Duggal,50452,453,0.29
+ae-haryana-2014,AE,Haryana,2014,2014,official,42,Kalawali,SC,Sirsa,133412,SAD,Balkaur Singh,54112,INC,Shishpal Keharwala,41147,12965,9.72
+ae-haryana-2014,AE,Haryana,2014,2014,official,43,Dabwali,GEN,Sirsa,154492,INLD,Naina Singh Chautala,68029,INC,Kamalvir Singh,59484,8545,5.53
+ae-haryana-2014,AE,Haryana,2014,2014,official,44,Rania,GEN,Sirsa,143010,INLD,Ramchand Kamboj,43971,HLP,Gobind Kanda,39656,4315,3.02
+ae-haryana-2014,AE,Haryana,2014,2014,official,45,Sirsa,GEN,Sirsa,143266,INLD,Makhan Lal Singla,46573,HLP,Gopal Kanda,43635,2938,2.05
+ae-haryana-2014,AE,Haryana,2014,2014,official,46,Ellenabad,GEN,Sirsa,147390,INLD,Abhay Singh Chautala,69162,BJP,Pawan Beniwal,57623,11539,7.83
+ae-haryana-2014,AE,Haryana,2014,2014,official,47,Adampur,GEN,Hisar,119985,HJC,Kuldeep Bishnoi,56757,INLD,Kulveer Beniwal,39508,17249,14.38
+ae-haryana-2014,AE,Haryana,2014,2014,official,48,Uklana,SC,Hisar,140040,INLD,Anoop Dhanak,58120,BJP,Seema Gaibipur,40193,17927,12.8
+ae-haryana-2014,AE,Haryana,2014,2014,official,49,Narnaund,GEN,Hisar,154101,BJP,Captain Abhimanyu,53770,INLD,Raj Singh Mor,48009,5761,3.74
+ae-haryana-2014,AE,Haryana,2014,2014,official,50,Hansi,GEN,Hisar,130368,HJC,Renuka Bishnoi,46335,INLD,Umed Singh Lohan,31683,14652,11.24
+ae-haryana-2014,AE,Haryana,2014,2014,official,51,Barwala,GEN,Hisar,125469,INLD,Ved Narang,34941,BJP,Surender Punia,24680,10261,8.18
+ae-haryana-2014,AE,Haryana,2014,2014,official,52,Hisar,GEN,Hisar,108604,BJP,Kamal Gupta,42285,INC,Savitri Jindal,28639,13646,12.56
+ae-haryana-2014,AE,Haryana,2014,2014,official,53,Nalwa,GEN,Hisar,116595,INLD,Ranbir Gangwa,41950,HJC,Chander Mohan,34835,7115,6.1
+ae-haryana-2014,AE,Haryana,2014,2014,official,54,Loharu,GEN,Bhiwani,137642,INLD,Om Parkash Barwa,40693,BJP,Jai Parkash Dalal,38598,2095,1.52
+ae-haryana-2014,AE,Haryana,2014,2014,official,55,Badhra,GEN,Bhiwani,132504,BJP,Sukhvinder Sheoran,39139,INC,Ranbir Mahendra,34133,5006,3.78
+ae-haryana-2014,AE,Haryana,2014,2014,official,56,Dadri,GEN,Bhiwani,131959,INLD,Rajdeep Phogat,43400,BJP,Somveer Sangwan,41790,1610,1.22
+ae-haryana-2014,AE,Haryana,2014,2014,official,57,Bhiwani,GEN,Bhiwani,129878,BJP,Ghanshyam Saraf,50020,INLD,Nirmla Saraf,21423,28597,22.02
+ae-haryana-2014,AE,Haryana,2014,2014,official,58,Tosham,GEN,Bhiwani,151021,INC,Kiran Choudhry,58218,INLD,Kamla Rani,38477,19741,13.07
+ae-haryana-2014,AE,Haryana,2014,2014,official,59,Bawani Khera,SC,Bhiwani,141047,BJP,Bishamber Singh,47323,INLD,Daya Bhurtana,44764,2559,1.81
+ae-haryana-2014,AE,Haryana,2014,2014,official,60,Meham,GEN,Rohtak,134570,INC,Anand Singh Dangi,50728,BJP,Shamsher Kharkara,41071,9657,7.18
+ae-haryana-2014,AE,Haryana,2014,2014,official,61,Garhi Sampla-Kiloi,GEN,Rohtak,140408,INC,Bhupinder Hooda,80693,INLD,Satish Nandal,33508,47185,33.61
+ae-haryana-2014,AE,Haryana,2014,2014,official,62,Rohtak,GEN,Rohtak,113449,BJP,Manish Grover,57718,INC,Bharat Bhushan Batra,46586,11132,9.81
+ae-haryana-2014,AE,Haryana,2014,2014,official,63,Kalanaur,SC,Rohtak,126798,INC,Shakuntla Khatak,50451,BJP,Ram Avtar Balmiki,46479,3972,3.13
+ae-haryana-2014,AE,Haryana,2014,2014,official,64,Bahadurgarh,GEN,Jhajjar *,132028,BJP,Naresh Kaushik,38341,INC,Rajinder Singh Joon,33459,4882,3.7
+ae-haryana-2014,AE,Haryana,2014,2014,official,65,Badli,GEN,Jhajjar *,113352,BJP,Om Prakash Dhankar,41549,IND,Kuldeep Vats,32283,9266,8.17
+ae-haryana-2014,AE,Haryana,2014,2014,official,66,Jhajjar,SC,Jhajjar *,106601,INC,Geeta Bhukkal,51697,INLD,Sadhu Ram,25113,26584,24.94
+ae-haryana-2014,AE,Haryana,2014,2014,official,67,Beri,GEN,Jhajjar *,115892,INC,Raghuvir Kadian,36793,IND,Chatar Singh,32300,4493,3.88
+ae-haryana-2014,AE,Haryana,2014,2014,official,68,Ateli,GEN,Mahendragarh,129618,BJP,Santosh Yadav,64659,INLD,Satbir,16058,48601,37.5
+ae-haryana-2014,AE,Haryana,2014,2014,official,69,Mahendragarh,GEN,Mahendragarh,139166,BJP,Ram Bilas Sharma,83724,INC,Dan Singh Rao,49233,34491,24.78
+ae-haryana-2014,AE,Haryana,2014,2014,official,70,Narnaul,GEN,Mahendragarh,96066,BJP,Om Parkash Yadav,31664,INLD,Kamlesh,27091,4573,4.76
+ae-haryana-2014,AE,Haryana,2014,2014,official,71,Nangal Chaudhry,GEN,Mahendragarh,101407,BJP,Abhe Singh Yadav,33929,INLD,Manju,32948,981,0.97
+ae-haryana-2014,AE,Haryana,2014,2014,official,72,Bawal,SC,Rewari,137210,BJP,Banwari Lal,72792,INLD,Shyam Sunder,35401,37391,27.25
+ae-haryana-2014,AE,Haryana,2014,2014,official,73,Kosli,GEN,Rewari,160166,BJP,Bikram Thekedar,63264,INLD,Jagdish Yadav,52497,10767,6.72
+ae-haryana-2014,AE,Haryana,2014,2014,official,74,Rewari,GEN,Rewari,152642,BJP,Randhir Kapriwas,81103,INLD,Satish Yadav,35637,45466,29.79
+ae-haryana-2014,AE,Haryana,2014,2014,official,75,Pataudi,SC,Gurgaon,133346,BJP,Bimla Chaudhary,75198,INLD,Ganga Ram,36235,38963,29.22
+ae-haryana-2014,AE,Haryana,2014,2014,official,76,Badshahpur,GEN,Gurgaon,216381,BJP,Rao Narbir Singh,86672,INLD,Rakesh Daultabad,68540,18132,8.38
+ae-haryana-2014,AE,Haryana,2014,2014,official,77,Gurgaon,GEN,Gurgaon,188551,BJP,Umesh Aggarwal,106106,INLD,Gopi Chand Gahlot,22011,84095,44.6
+ae-haryana-2014,AE,Haryana,2014,2014,official,78,Sohna,GEN,Gurgaon,148309,BJP,Tejpal Tawar,53797,INLD,Kishore Yadav,29250,24547,16.55
+ae-haryana-2014,AE,Haryana,2014,2014,official,79,Nuh,GEN,Gurgaon,122224,INLD,Zakir Hussain,64221,INC,Aftab Ahmed,31425,32796,26.83
+ae-haryana-2014,AE,Haryana,2014,2014,official,80,Ferozepur Jhirka,GEN,Gurgaon,136433,INLD,Naseem Ahmed,40320,IND,Mamman Khan,37075,3245,2.38
+ae-haryana-2014,AE,Haryana,2014,2014,official,81,Punahana,GEN,Gurgaon,115550,IND,Rahish Khan,34281,INLD,Mohammad Ilyas,31140,3141,2.72
+ae-haryana-2014,AE,Haryana,2014,2014,official,82,Hathin,GEN,Faridabad,150951,INLD,Kehar Singh,44703,BJP,Harsh Kumar,38331,6372,4.22
+ae-haryana-2014,AE,Haryana,2014,2014,official,83,Hodal,SC,Faridabad,121553,INC,Udai Bhan,50723,INLD,Jagdish Nayar,39043,11680,9.61
+ae-haryana-2014,AE,Haryana,2014,2014,official,84,Palwal,GEN,Faridabad,152120,INC,Karan Singh Dalal,57423,BJP,Deepak Mangla,51781,5642,3.71
+ae-haryana-2014,AE,Haryana,2014,2014,official,85,Prithla,GEN,Faridabad,134223,BSP,Tek Chand Sharma,37178,BJP,Nayan Pal Rawat,35999,1179,0.88
+ae-haryana-2014,AE,Haryana,2014,2014,official,86,Faridabad NIT,GEN,Faridabad,142667,INLD,Nagender Bhadana,45740,IND,Pandit Shiv Charan,42826,2914,2.04
+ae-haryana-2014,AE,Haryana,2014,2014,official,87,Badkhal,GEN,Faridabad,132742,BJP,Seema Trikha,70218,INC,Mahender Pratap Singh,33609,36609,27.58
+ae-haryana-2014,AE,Haryana,2014,2014,official,88,Ballabhgarh,GEN,Faridabad,120383,BJP,Mool Chand Sharma,69074,INC,Lakhan Kumar Singla,15976,53098,44.11
+ae-haryana-2014,AE,Haryana,2014,2014,official,89,Faridabad,GEN,Faridabad,119149,BJP,Vipul Goel,72679,INC,Anand Kaushik,27898,44781,37.58
+ae-haryana-2014,AE,Haryana,2014,2014,official,90,Tigaon,GEN,Faridabad,148171,INC,Lalit Nagar,55408,BJP,Rajesh Nagar,52470,2938,1.98

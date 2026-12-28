@@ -1,88 +1,88 @@
 election_id,kind,state,year,label,status,seat_no,seat_name,category,region,total_votes,winner_party,winner_name,winner_votes,runner_up_party,runner_up_name,runner_up_votes,margin,margin_pct
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,1,Karnah,GEN,,23788,JKPDP,Raja Manzoor Ahmad,11359,JKNC,Kifil Ur Rehman Khan,6056,5303,22.29
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,2,Kupwara,GEN,,61554,JKPC,Bashir Ahmad Dar,21218,JKPDP,Mir Mohd Fayaz,21088,130,0.21
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,3,Lolab,GEN,,63612,JKPDP,Abdul Haq Khan,26119,JKNC,Qaysar Jamshaid Lone,23575,2544,4.0
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,4,Handwara,GEN,,63940,JKPC,Sajjad Gani Lone,27616,JKNC,Ch. Mohd. Ramzan,22513,5103,7.98
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,5,Langate,GEN,,40384,IND,Sheikh Abdul Rashid,14332,JKPDP,Ghulam Nabi Ganai,12358,1974,4.89
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,6,Uri,GEN,,59824,JKNC,Md. Shafi,23481,JKPDP,Aijaz Ali Khan,17899,5582,9.33
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,7,Rafiabad,GEN,,40764,JKPDP,Yawar Ahmad Mir,13171,INC,Abdul Gani Vakil,11455,1716,4.21
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,8,Sopore,GEN,,19973,INC,Abdul Rashid Dar,5269,JKPDP,Nazir Ahmad Naikoo,3547,1722,8.62
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,9,Gurez,GEN,,12628,JKNC,Nazir Ahmad Khan,6099,INC,Faqir Mohmad Khan,5968,131,1.04
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,10,Bandipora,GEN,,55425,INC,Usman Abdul Majid,20890,JKPDP,Nizamuddin Bhat,17769,3121,5.63
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,11,Sonawari,GEN,,56086,JKNC,Md. Akbar Lone,22732,JKPDP,Yasir Reshi,22446,286,0.51
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,12,Sangrama,GEN,,30828,JKPDP,Basharat Ah. Bukhari,9671,INC,Shuib Nabi Lone,8274,1397,4.53
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,13,Baramulla,GEN,,26999,JKPDP,Javid Hassan Baig,11812,JKNC,Gh. Hassan Rahi,6064,5748,21.29
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,14,Gulmarg,GEN,,54978,JKPDP,Mohd. Abass Wani,18588,OTH,Ghulam Hassan Mir,16312,2276,4.14
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,15,Pattan,GEN,,44878,JKPDP,Imran Reza Ansari,18135,JKNC,Aga Syed Al Mosavi,10156,7979,17.78
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,16,Kangan,GEN,,38733,JKNC,Altaf Ahmad,18251,JKPDP,Bashir Ahmad Mir,17236,1015,2.62
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,17,Ganderbal,GEN,,44141,JKNC,Ishfaq Ahmad Sk.,16058,JKPDP,Qazi Md. Afzal,15569,489,1.11
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,18,Hazratbal,GEN,,27406,JKPDP,Asiya Naqash,12297,JKNC,Mohd. Syed Akhoon,9137,3160,11.53
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,19,Zadibal,GEN,,13775,JKPDP,Abid Hussain Ansari,5876,JKNC,Peer Afaq Ahmad,3630,2246,16.3
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,20,Eidgah,GEN,,13736,JKNC,Mubarak Gul,5684,JKPDP,Ali Mohammad Wani,5173,511,3.72
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,21,Khanyar,GEN,,9439,JKNC,Ali Md. Sagar,4602,JKPDP,Md. Khurshid Alam,3776,826,8.75
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,22,Habba Kadal,GEN,,6397,JKNC,Shamim Firdous,2712,BJP,Moti Koul,1421,1291,20.18
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,23,Amira Kadal,GEN,,12479,JKPDP,Altaf Bukhari,6810,JKNC,Nasir Aslam Wani,3708,3102,24.86
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,24,Sonawar,GEN,,27555,JKPDP,Md. Ashraf Mir,11540,JKNC,Omar Abdullah,7674,3866,14.03
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,25,Batmaloo,GEN,,23361,JKPDP,Noor Mohd Sheikh,9942,JKNC,Mohd Irfan Shah,6513,3429,14.68
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,26,Chadoora,GEN,,43627,JKPDP,Javaid Mustafa Mir,21054,JKNC,Ali Md. Dar,19671,1383,3.17
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,27,Budgam,GEN,,54255,JKNC,Aga Syed Ruhullah,23742,JKPDP,Gh. Moinuddin Bhat,21545,2197,4.05
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,28,Beerwah,GEN,,53206,JKNC,Omar Abdullah,18186,INC,Nazir Ahmad Khan,17483,703,1.32
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,29,Khan Sahib,GEN,,59786,OTH,Hakeem Yasin,22814,JKPDP,Saif Ud Din Bhat,21870,944,1.58
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,30,Chrar-I-Sharief,GEN,,56408,JKPDP,Ghulam Nabi Lone,28683,JKNC,Ab. Rahim Rather,24171,4512,8.0
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,31,Tral,GEN,,40474,JKPDP,Mushtaq Ahmad Shah,15607,JKNC,Mohd. Ashraf Bhat,10442,5165,12.76
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,32,Pampore,GEN,,33454,JKPDP,Zahoor Ahmad Mir,14847,JKNC,Yawar Ali Abass Masoodi,11649,3198,9.56
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,33,Pulwama,GEN,,32359,JKPDP,Mohd. Khalil Band,12474,JKNC,Ghulam Nabi Ratanpuri,11367,1107,3.42
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,34,Rajpora,GEN,,44906,JKPDP,Haseeb Drabu,16593,JKNC,Ghulam Mohiuddin Mir,12677,3916,8.72
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,35,Wachi,GEN,,37412,JKPDP,Aijaz Ahmad Mir,15889,JKNC,Showkat Hussain Ganie,14052,1837,4.91
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,36,Shopian,GEN,,41798,JKPDP,Md. Yousuf Bhat,14295,IND,Shabir Ahmad Kullay,11921,2374,5.68
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,37,Noorabad,GEN,,51097,JKPDP,Ab. Majid Padder,24710,JKNC,Sakina Itoo,21517,3193,6.25
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,38,Kulgam,GEN,,55608,CPI(M),Md. Yousuf Tarigami,21515,JKPDP,Nazir Ahmad Laway,21165,350,0.63
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,39,Hom Shali Bugh,GEN,,40251,JKNC,Ab. Majeed,16100,JKPDP,Abdul Gaffar Sofi,14309,1791,4.45
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,40,Anantnag,GEN,,34920,JKPDP,Mufti Md. Sayeed,17879,INC,Hilal Ahmad Shah,11534,6345,18.17
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,41,Devsar,GEN,,58659,INC,Md. Amin Bhat,20578,JKPDP,Md. Sartaj Madni,19035,1543,2.63
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,42,Dooru,GEN,,48618,JKPDP,Farooq Ahmad Andrabi,18270,INC,Ghulam Ahmad Mir,18105,165,0.34
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,43,Kokernag,GEN,,55462,JKPDP,Ab. Rahim Rather,23460,INC,Peerzada Md. Syed,19040,4420,7.97
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,44,Shangus,GEN,,54869,INC,Gulzar Ahmad Wani,20345,JKPDP,Peerzada M. Hussain,18233,2112,3.85
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,45,Bijbehara,GEN,,51828,JKPDP,Abdul Rehman Veeri,25287,JKNC,Bashir Ahmad Shah,22208,3079,5.94
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,46,Pahalgam,GEN,,54692,JKNC,Altaf Ahmad Wani,24430,JKPDP,Rafi Ahmad Mir,23555,875,1.6
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,47,Nubra,GEN,,9554,INC,Deldan Namgail,3630,JKNC,Tsetan Namgyal,2138,1492,15.62
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,48,Leh,GEN,,41726,INC,Nawang Rigzin Jora,23901,BJP,Chering Dorjay,17250,6651,15.94
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,49,Kargil,GEN,,47400,INC,Asgar Ali Karbalai,23941,JKPDP,Anayat Ali,12964,10977,23.16
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,50,Zanskar,GEN,,16242,IND,Syed Md. Baqir Rizvi,7015,INC,Ghulam Raza,6429,586,3.61
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,51,Kishtwar,GEN,,56931,BJP,Sunil Kumar Sharma,25830,JKNC,Sajjad Ahmad Kichloo,23205,2625,4.61
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,52,Inderwal,GEN,,58928,INC,Ghulam Md. Saroori,27655,BJP,Tariq Hussain Keen,16158,11497,19.51
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,53,Doda,GEN,,57864,BJP,Shakti Raj Parihar,21195,INC,Abdul Majid Wani,17712,3483,6.02
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,54,Bhaderwah,GEN,,67440,BJP,Daleep Singh Parihar,23827,INC,Mohd Sharief Niaz,22451,1376,2.04
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,55,Ramban,SC,,55536,BJP,Neelam Kumar Langeh,23492,JKNC,Dr. Chaman Lal,18521,4971,8.95
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,56,Banihal,GEN,,52860,INC,Vikar Rasool Wani,16202,JKPDP,Bashir Ahmed Runyal,12211,3991,7.55
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,57,Gulab Garh,GEN,,50560,INC,Mumtaz Ahmed,16180,JKNC,Ab. Ghani Malik,14546,1634,3.23
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,58,Reasi,GEN,,77973,BJP,Ajay Nanda,19696,IND,Saraf Singh,18004,1692,2.17
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,59,Gool Arnas,GEN,,46656,INC,Ajaz Ahmad Khan,21107,BJP,Kuldeep Raj Dubey,14785,6322,13.55
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,60,Udhampur,GEN,,78891,IND,Pawan Kumar Gupta,33584,JKNPP,Balwant Singh Mankotia,20007,13577,17.21
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,61,Chenani,SC,,50863,BJP,Dina Nath Bhagat,25518,INC,Krishan Chander,9817,15701,30.87
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,62,Ram Nagar,GEN,,71912,BJP,Ranbir Singh Pathania,40063,JKNPP,Harsh Dev Singh,24853,15210,21.15
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,63,Bani,GEN,,30933,BJP,Jewan Lal,12107,JKNC,Ghulam Hyder Malik,7947,4160,13.45
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,64,Basohli,GEN,,52364,BJP,Lal Singh,27790,JKNC,Davinder Singh,11195,16595,31.69
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,65,Kathua,GEN,,82111,BJP,Rajiv Jasrotia,32114,BSP,Som Raj Majotra,25988,6126,7.46
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,66,Billawar,GEN,,68970,BJP,Nirmal Kumar Singh,40210,INC,Manohar Lal Sharma,23574,16636,24.12
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,67,Hira Nagar,SC,,71704,BJP,Kuldeep Raj,49583,INC,Girdhari Lal Chalotra,14419,35164,49.04
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,68,Samba,SC,,59752,BJP,Devinder Kumar Manyal,31716,JKNPP,Yash Paul Kundal,11132,20584,34.45
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,69,Vijay Pur,GEN,,85930,BJP,Chander Prakash,37337,JKNC,Surjeet Slathia,25564,11773,13.7
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,70,Nagrota,GEN,,54273,JKNC,Devender Singh Rana,21183,BJP,Nand Kishore,17558,3625,6.68
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,71,Gandhi Nagar,GEN,,102142,BJP,Kavinder Gupta,52266,INC,Raman Bhalla,36792,15474,15.15
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,72,Jammu East,GEN,,34769,BJP,Rajesh Gupta,21449,INC,Vikram Malhotra,8946,12503,35.96
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,73,Jammu West,GEN,,94422,BJP,Sat Paul Sharma,66690,INC,Surinder Singh Shingari,18195,48495,51.36
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,74,Bishnah,GEN,,69478,JKNC,Kamal Verma,28917,BJP,Ashwani Sharma,25978,2939,4.23
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,75,Ranbir Singh Pura,SC,,60897,BJP,Gagan Bhagat,25363,JKPDP,Bushan Lal,11930,13433,22.06
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,76,Suchet Garh,GEN,,50643,BJP,Sham Lal Choudhary,19659,JKNC,Taranjit Singh Toni,10387,9272,18.31
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,77,Marh,GEN,,58108,BJP,Sukh Nandan Kumar,24609,JKNC,Ajay Sadhotra,13359,11250,19.36
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,78,Raipur Domana,SC,,66553,BJP,Bali Bhagat,44585,INC,Mula Ram,15421,29164,43.82
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,79,Akhnoor,GEN,,73024,BJP,Rajeev Sharma,38841,INC,Sham Lal Sharma,30152,8689,11.9
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,80,Chhamb,SC,,57801,BJP,Kirshan Lal,34987,INC,Tara Chand,20629,14358,24.84
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,81,Nowshera,GEN,,69135,BJP,Ravinder Raina,34229,JKPDP,Surinder Choudhary,25525,8704,12.59
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,82,Darhal,GEN,,75329,JKPDP,Ch. Zulfkar Ali,23789,JKNC,Ch. Liaqat Ali,18840,4949,6.57
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,83,Rajouri,GEN,,81446,JKPDP,Qamar Hussain,24947,BJP,Ch. Talib Hussain,22642,2305,2.83
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,84,Kala Kote,GEN,,61519,BJP,Abdul Ghani Kohli,23457,JKNC,Rachhpal Singh,17711,5746,9.34
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,85,Surankote,GEN,,70452,INC,Ch. Mohd Akram,32725,JKNC,Mushtaq Ahmad Shah,24095,8630,12.25
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,86,Mendhar,GEN,,67577,JKNC,Javed Ahmed Rana,32268,JKPDP,Mohd Mahroof Khan,22929,9339,13.82
-ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official_winners_only,87,Poonch Haveli,GEN,,79170,JKPDP,Shah Mohd. Tantray,20244,JKNC,Ajaz Ahmed Jan,16594,3650,4.61
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,1,Karnah,GEN,,25666,JKPDP,Raja Manzoor Ahmad,12371,JKNC,Kifil Ur Rehman Khan,6596,5775,22.5
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,2,Kupwara,GEN,,71154,JKPC,Bashir Ahmad Dar,24754,JKPDP,Mir Mohd Fayaz,24603,151,0.21
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,3,Lolab,GEN,,70395,JKPDP,Abdul Haq Khan,29408,JKNC,Qaysar Jamshaid Lone,26538,2870,4.08
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,4,Handwara,GEN,,67198,JKPC,Sajjad Gani Lone,29355,JKNC,Ch. Mohd. Ramzan,23932,5423,8.07
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,5,Langate,GEN,,50664,IND,Sheikh Abdul Rashid,18172,JKPDP,Ghulam Nabi Ganai,15667,2505,4.94
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,6,Uri,GEN,,61332,JKNC,Md. Shafi,24359,JKPDP,Aijaz Ali Khan,18567,5792,9.44
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,7,Rafiabad,GEN,,54895,JKPDP,Yawar Ahmad Mir,17918,INC,Abdul Gani Vakil,15584,2334,4.25
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,8,Sopore,GEN,,31619,INC,Abdul Rashid Dar,8429,JKPDP,Nazir Ahmad Naikoo,5674,2755,8.71
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,9,Gurez,GEN,,13735,JKNC,Nazir Ahmad Khan,6664,INC,Faqir Mohmad Khan,6523,141,1.03
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,10,Bandipora,GEN,,64919,INC,Usman Abdul Majid,25084,JKPDP,Nizamuddin Bhat,21341,3743,5.77
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,11,Sonawari,GEN,,79284,JKNC,Md. Akbar Lone,32567,JKPDP,Yasir Reshi,32161,406,0.51
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,12,Sangrama,GEN,,38266,JKPDP,Basharat Ah. Bukhari,12146,INC,Shuib Nabi Lone,10392,1754,4.58
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,13,Baramulla,GEN,,32196,JKPDP,Javid Hassan Baig,14418,JKNC,Gh. Hassan Rahi,7401,7017,21.79
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,14,Gulmarg,GEN,,66988,JKPDP,Mohd. Abass Wani,22957,JKDPN,Ghulam Hassan Mir,20146,2811,4.2
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,15,Pattan,GEN,,51940,JKPDP,Imran Reza Ansari,21218,JKNC,Aga Syed Al Mosavi,11884,9334,17.97
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,16,Kangan,GEN,,54053,JKNC,Altaf Ahmad,25812,JKPDP,Bashir Ahmad Mir,24380,1432,2.65
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,17,Ganderbal,GEN,,52739,JKNC,Ishfaq Ahmad Sk.,19478,JKPDP,Qazi Md. Afzal,18881,597,1.13
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,18,Hazratbal,GEN,,29075,JKPDP,Asiya Naqash,13234,JKNC,Mohd. Syed Akhoon,9834,3400,11.69
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,19,Zadibal,GEN,,18266,JKPDP,Abid Hussain Ansari,7852,JKNC,Peer Afaq Ahmad,4849,3003,16.44
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,20,Eidgah,GEN,,16175,JKNC,Mubarak Gul,6766,JKPDP,Ali Mohammad Wani,6158,608,3.76
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,21,Khanyar,GEN,,13240,JKNC,Ali Md. Sagar,6505,JKPDP,Md. Khurshid Alam,5338,1167,8.81
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,22,Habba Kadal,GEN,,11568,JKNC,Shamim Firdous,4955,BJP,Moti Koul,2596,2359,20.39
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,23,Amira Kadal,GEN,,21280,JKPDP,Altaf Bukhari,11726,JKNC,Nasir Aslam Wani,6385,5341,25.1
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,24,Sonawar,GEN,,33802,JKPDP,Md. Ashraf Mir,14283,JKNC,Omar Abdullah,9500,4783,14.15
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,25,Batmaloo,GEN,,29380,JKPDP,Noor Mohd Sheikh,12542,JKNC,Mohd Irfan Shah,8215,4327,14.73
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,26,Chadoora,GEN,,52877,JKPDP,Javaid Mustafa Mir,25770,JKNC,Ali Md. Dar,24077,1693,3.2
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,27,Budgam,GEN,,68394,JKNC,Aga Syed Ruhullah,30090,JKPDP,Gh. Moinuddin Bhat,27303,2787,4.07
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,28,Beerwah,GEN,,68687,JKNC,Omar Abdullah,23717,INC,Nazir Ahmad Khan,22807,910,1.32
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,29,Khan Sahib,GEN,,69243,JKPDF,Hakeem Yasin,26649,JKPDP,Saif Ud Din Bhat,25540,1109,1.6
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,30,Chrar-I-Sharief,GEN,,64237,JKPDP,Ghulam Nabi Lone,32849,JKNC,Ab. Rahim Rather,27682,5167,8.04
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,31,Tral,GEN,,31476,JKPDP,Mushtaq Ahmad Shah,12415,JKNC,Mohd. Ashraf Bhat,8305,4110,13.06
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,32,Pampore,GEN,,35967,JKPDP,Zahoor Ahmad Mir,16239,JKNC,Yawar Ali Abass Masoodi,12741,3498,9.73
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,33,Pulwama,GEN,,29879,JKPDP,Mohd. Khalil Band,11631,JKNC,Ghulam Nabi Ratanpuri,10599,1032,3.45
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,34,Rajpora,GEN,,48157,JKPDP,Haseeb Drabu,18103,JKNC,Ghulam Mohiuddin Mir,13830,4273,8.87
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,35,Wachi,GEN,,36130,JKPDP,Aijaz Ahmad Mir,15610,JKNC,Showkat Hussain Ganie,13805,1805,5.0
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,36,Shopian,GEN,,40887,JKPDP,Md. Yousuf Bhat,14262,IND,Shabir Ahmad Kullay,11896,2366,5.79
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,37,Noorabad,GEN,,58589,JKPDP,Ab. Majid Padder,28698,JKNC,Sakina Itoo,24990,3708,6.33
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,38,Kulgam,GEN,,52504,CPI(M),Md. Yousuf Tarigami,20574,JKPDP,Nazir Ahmad Laway,20240,334,0.64
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,39,Hom Shali Bugh,GEN,,28285,JKNC,Ab. Majeed,11406,JKPDP,Abdul Gaffar Sofi,10137,1269,4.49
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,40,Anantnag,GEN,,32863,JKPDP,Mufti Md. Sayeed,16983,INC,Hilal Ahmad Shah,10955,6028,18.34
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,41,Devsar,GEN,,56650,INC,Md. Amin Bhat,20162,JKPDP,Md. Sartaj Madni,18651,1511,2.67
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,42,Dooru,GEN,,47306,JKPDP,Farooq Ahmad Andrabi,18150,INC,Ghulam Ahmad Mir,17989,161,0.34
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,43,Kokernag,GEN,,56459,JKPDP,Ab. Rahim Rather,24284,INC,Peerzada Md. Syed,19713,4571,8.1
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,44,Shangus,GEN,,56275,INC,Gulzar Ahmad Wani,21085,JKPDP,Peerzada M. Hussain,18896,2189,3.89
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,45,Bijbehara,GEN,,47759,JKPDP,Abdul Rehman Veeri,23581,JKNC,Bashir Ahmad Shah,20713,2868,6.01
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,46,Pahalgam,GEN,,55434,JKNC,Altaf Ahmad Wani,25232,JKPDP,Rafi Ahmad Mir,24328,904,1.63
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,47,Nubra,GEN,,10309,INC,Deldan Namgail,3936,JKNC,Tsetan Namgyal,2318,1618,15.7
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,48,Leh,GEN,,47494,INC,Nawang Rigzin Jora,27585,BJP,Chering Dorjay,19909,7676,16.16
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,49,Kargil,GEN,,44997,INC,Asgar Ali Karbalai,22911,JKPDP,Anayat Ali,12406,10505,23.35
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,50,Zanskar,GEN,,15500,IND,Syed Md. Baqir Rizvi,6763,INC,Ghulam Raza,6197,566,3.65
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,51,Kishtwar,GEN,,61553,BJP,Sunil Kumar Sharma,28054,JKNC,Sajjad Ahmad Kichloo,25202,2852,4.63
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,52,Inderwal,GEN,,62961,INC,Ghulam Md. Saroori,29754,BJP,Tariq Hussain Keen,17384,12370,19.65
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,53,Doda,GEN,,66349,BJP,Shakti Raj Parihar,24572,INC,Abdul Majid Wani,20532,4040,6.09
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,54,Bhaderwah,GEN,,73124,BJP,Daleep Singh Parihar,25953,INC,Mohd Sharief Niaz,24457,1496,2.05
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,55,Ramban,SC,,58881,BJP,Neelam Kumar Langeh,25349,JKNC,Dr. Chaman Lal,19985,5364,9.11
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,56,Banihal,GEN,,55258,INC,Vikar Rasool Wani,17671,JKPDP,Bashir Ahmed Runyal,13322,4349,7.87
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,57,Gulab Garh,GEN,,55593,INC,Mumtaz Ahmed,17964,JKNC,Ab. Ghani Malik,16148,1816,3.27
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,58,Reasi,GEN,,86574,BJP,Ajay Nanda,22017,IND,Saraf Singh,20130,1887,2.18
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,59,Gool Arnas,GEN,,50139,INC,Ajaz Ahmad Khan,22966,BJP,Kuldeep Raj Dubey,16088,6878,13.72
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,60,Udhampur,GEN,,84438,IND,Pawan Kumar Gupta,36226,JKNPP,Balwant Singh Mankotia,21576,14650,17.35
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,61,Chenani,SC,,64691,BJP,Dina Nath Bhagat,33047,INC,Krishan Chander,12715,20332,31.43
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,62,Ram Nagar,GEN,,81329,BJP,Ranbir Singh Pathania,45891,JKNPP,Harsh Dev Singh,28471,17420,21.42
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,63,Bani,GEN,,32506,BJP,Jewan Lal,12841,JKNC,Ghulam Hyder Malik,8429,4412,13.57
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,64,Basohli,GEN,,55701,BJP,Lal Singh,29808,JKNC,Davinder Singh,12007,17801,31.96
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,65,Kathua,GEN,,90933,BJP,Rajiv Jasrotia,35670,BSP,Som Raj Majotra,28864,6806,7.48
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,66,Billawar,GEN,,74113,BJP,Nirmal Kumar Singh,43447,INC,Manohar Lal Sharma,25472,17975,24.25
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,67,Hira Nagar,SC,,79684,BJP,Kuldeep Raj,55399,INC,Girdhari Lal Chalotra,16115,39284,49.3
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,68,Samba,SC,,63671,BJP,Devinder Kumar Manyal,34075,JKNPP,Yash Paul Kundal,11957,22118,34.74
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,69,Vijay Pur,GEN,,88594,BJP,Chander Prakash,38607,JKNC,Surjeet Slathia,26435,12172,13.74
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,70,Nagrota,GEN,,60077,JKNC,Devender Singh Rana,23678,BJP,Nand Kishore,19630,4048,6.74
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,71,Gandhi Nagar,GEN,,110239,BJP,Kavinder Gupta,56679,INC,Raman Bhalla,39902,16777,15.22
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,72,Jammu East,GEN,,35169,BJP,Rajesh Gupta,21776,INC,Vikram Malhotra,9082,12694,36.09
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,73,Jammu West,GEN,,98215,BJP,Sat Paul Sharma,69626,INC,Surinder Singh Shingari,18997,50629,51.55
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,74,Bishnah,GEN,,70097,JKNC,Kamal Verma,29380,BJP,Ashwani Sharma,26394,2986,4.26
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,75,Ranbir Singh Pura,SC,,61358,BJP,Gagan Bhagat,25696,JKPDP,Bushan Lal,12086,13610,22.18
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,76,Suchet Garh,GEN,,51234,BJP,Sham Lal Choudhary,19971,JKNC,Taranjit Singh Toni,10554,9417,18.38
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,77,Marh,GEN,,59451,BJP,Sukh Nandan Kumar,25396,JKNC,Ajay Sadhotra,13784,11612,19.53
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,78,Raipur Domana,SC,,72783,BJP,Bali Bhagat,49134,INC,Mula Ram,16991,32143,44.16
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,79,Akhnoor,GEN,,78335,BJP,Rajeev Sharma,41901,INC,Sham Lal Sharma,32521,9380,11.97
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,80,Chhamb,SC,,59305,BJP,Kirshan Lal,36033,INC,Tara Chand,21243,14790,24.94
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,81,Nowshera,GEN,,75058,BJP,Ravinder Raina,37374,JKPDP,Surinder Choudhary,27871,9503,12.66
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,82,Darhal,GEN,,76738,JKPDP,Ch. Zulfkar Ali,24381,JKNC,Ch. Liaqat Ali,19313,5068,6.6
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,83,Rajouri,GEN,,87128,JKPDP,Qamar Hussain,26954,BJP,Ch. Talib Hussain,24464,2490,2.86
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,84,Kala Kote,GEN,,65396,BJP,Abdul Ghani Kohli,25225,JKNC,Rachhpal Singh,19047,6178,9.45
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,85,Surankote,GEN,,65470,INC,Ch. Mohd Akram,30584,JKNC,Mushtaq Ahmad Shah,22520,8064,12.32
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,86,Mendhar,GEN,,64966,JKNC,Javed Ahmed Rana,31186,JKPDP,Mohd Mahroof Khan,22161,9025,13.89
+ae-jammu-kashmir-2014,AE,Jammu & Kashmir,2014,2014,official,87,Poonch Haveli,GEN,,75554,JKPDP,Shah Mohd. Tantray,19488,JKNC,Ajaz Ahmed Jan,15976,3512,4.65

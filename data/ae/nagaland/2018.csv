@@ -1,61 +1,61 @@
 election_id,kind,state,year,label,status,seat_no,seat_name,category,region,total_votes,winner_party,winner_name,winner_votes,runner_up_party,runner_up_name,runner_up_votes,margin,margin_pct
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,1,Dimapur I,GEN,Dimapur *,17808,BJP,H. Tovihoto Ayemi,11247,NPF,Pukhavi Yepthomi,4915,6332,35.56
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,2,Dimapur II,ST,Dimapur *,41061,NPF,Moatoshi Longkumer,23101,NDPP,Supulebten,15796,7305,17.79
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,3,Dimapur III,ST,Dimapur *,26475,NPF,Azheto Zhimomi,12813,NDPP,Tokheho,10733,2080,7.86
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,4,Ghaspani I,ST,Dimapur *,56696,BJP,Jacob Zhimomi,25196,IND,Z. Kasheto Yeptho,22401,2795,4.93
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,5,Ghaspani II,ST,Dimapur *,29895,NDPP,Zhaleo Rio,14215,NPF,Kevingulie Khro,7827,6388,21.37
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,6,Tening,ST,Kohima,29139,NDPP,Namri Nchang,9931,NPF,Namduadi Rangkau Zeliang,9692,239,0.82
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,7,Peren,ST,Kohima,27079,NPF,T. R. Zeliang,16378,NDPP,Iherie Ndang,10052,6326,23.36
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,8,Western Angami,ST,Kohima,14859,NPF,Keneizhakho Nakhro,6866,NDPP,Kevisekho Kruse,6135,731,4.92
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,9,Kohima Town,ST,Kohima,26732,NDPP,,14376,NPF,,11671,2705,10.12
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,10,Northern Angami I,ST,Kohima,15736,NPF,Khriehu Liezietsu,9159,NDPP,Kekhrielhoulie Yhome,6198,2961,18.82
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,11,Northern Angami II,ST,Kohima,19733,NDPP,Neiphiu Rio,19733,,Elected Unopposed,,19733,100.0
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,12,Tseminyu,ST,Kohima,26940,NDPP,R. Khing,9650,NPP,Levi Rengma,8599,1051,3.9
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,13,Pughoboto,ST,Kohima,13343,NPF,Y. Vikheho Swu,6433,BJP,Sukhato A. Sema,6361,72,0.54
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,14,Southern Angami I,ST,Kohima,13567,NDPP,Zale Neikha,6895,NPP,Kropol Vitsu,4428,2467,18.18
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,15,Southern Angami II,ST,Kohima,17382,NDPP,Zale Neikha,9056,NPF,Kropol Vitsu,8133,923,5.31
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,16,Pfutsero,ST,Phek,22648,NDPP,,8192,NPF,,6464,1728,7.63
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,17,Chizami,ST,Phek,18224,NPF,Kezhienyi Khalo,7703,BJP,Kevechutso Doulo,7229,474,2.6
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,18,Chozuba,ST,Phek,26816,NPF,Chotisuh Sazo,13781,NDPP,Kudecho Khamo,12647,1134,4.23
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,19,Phek,ST,Phek,22234,NPF,,13403,NDPP,,7464,5939,26.71
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,20,Meluri,ST,Phek,20494,NPF,Yitachu,9566,NDPP,Z. Nyusietho Nyuthe,9476,90,0.44
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,21,Tuli,ST,Mokokchung,17962,NPF,Amenba Yaden,4749,JDU,L. Temjen Jamir,3660,1089,6.06
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,22,Arkakong,ST,Mokokchung,17201,NPP,Imnatiba,7481,NPF,Nuklutoshi,6540,941,5.47
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,23,Impur,ST,Mokokchung,10691,NPF,Imtiwapang Aier,5313,NDPP,T. N. Mannen,5245,68,0.64
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,24,Angetyongpang,ST,Mokokchung,14996,IND,,5403,NDPP,,4289,1114,7.43
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,25,Mongoya,ST,Mokokchung,14226,NPF,Ngangshi K. Ao,6988,NDPP,Alemtemshi Jamir,6635,353,2.48
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,26,Aonglenden,ST,Mokokchung,11261,NDPP,,5396,NPF,,5305,91,0.81
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,27,Mokokchung Town,ST,Mokokchung,5488,NDPP,,2749,NPF,,1817,932,16.98
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,28,Koridang,ST,Mokokchung,19911,NPF,Imkong L. Imchen,9243,NPP,T. Chalukumba Ao,9087,156,0.78
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,29,Jangpetkong,ST,Mokokchung,10500,BJP,Longrineken,3685,NPF,E. T. Sunup,3403,282,2.69
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,30,Alongtaki,ST,Mokokchung,14142,BJP,Temjen Imna Along,7065,NPF,Benjongliba Aier,6963,102,0.72
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,31,Akuluto,ST,Zunheboto,11172,BJP,Kazheto Kinimi,5874,NPF,K. Khekaho Assumi,4983,891,7.98
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,32,Atoizu,ST,Zunheboto,16961,NPF,Picto Shohe,8695,BJP,Kiyezhe L. Chishi,7741,954,5.62
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,33,Suruhoto,ST,Zunheboto,14849,BJP,H. Khehovi,11847,NPF,Kaito Jakhalu,2509,9338,62.89
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,34,Aghunato,ST,Zunheboto,14347,NDPP,Pukhayi,7742,NPF,Hukiye N. Tissica,6023,1719,11.98
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,35,Zunheboto,ST,Zunheboto,20708,NDPP,,11470,NPF,,8370,3100,14.97
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,36,Satakha,ST,Zunheboto,16037,JDU,G. Kaito Aye,7566,NPF,Zheito Chophy,4575,2991,18.65
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,37,Tyui,ST,Wokha,22201,BJP,,11879,NPF,,8742,3137,14.13
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,38,Wokha,ST,Wokha,35334,NPF,,19126,JDU,,8123,11003,31.14
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,39,Sanis,ST,Wokha,23864,NDPP,Mhathung Yanthan,11738,JDU,Ramongo Lotha,8407,3331,13.96
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,40,Bhandari,ST,Wokha,26951,BJP,,12052,NPF,,11716,336,1.25
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,41,Tizit,ST,Mon,18672,BJP,P. Paiwang Konyak,7609,IND,Y. Wangto Konyak,5008,2601,13.93
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,42,Wakching,ST,Mon,20143,NPF,Y. M. Yollow Konyak,11088,NDPP,M. C. Konyak,8583,2505,12.44
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,43,Tapi,ST,Mon,14318,NDPP,Noke Wangnao,5322,JDU,N. Aphoa Konyak,3786,1536,10.73
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,44,Phomching,ST,Mon,20673,NDPP,Pohwang Konyak,9228,NPF,K. Konngam Konyak,8345,883,4.27
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,45,Tehok,ST,Mon,15536,NPF,C. L. John,10648,BJP,C. Kawang Konyak,4148,6500,41.84
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,46,Mon Town,ST,Mon,20257,NPF,N. Thongwang Konyak,6481,NDPP,Y. Mankhao Konyak,6448,33,0.16
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,47,Aboi,ST,Mon,11672,NPF,E. Eshak Konyak,6173,NDPP,Awan Konyak,5247,926,7.93
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,48,Moka,ST,Mon,18120,NPF,E. E. Pangteang,9060,NDPP,K. Kiko Konyak,8886,174,0.96
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,49,Tamlu,ST,Tuensang,15152,NPF,B. S. Nganlang Phom,6312,NDPP,B. Phongshak Phom,5394,918,6.06
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,50,Longleng,ST,Tuensang,24414,BJP,S. Pangnyu Phom,9961,NPP,Y. B. Angam Phom,8958,1003,4.11
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,51,Noksen,ST,Tuensang,12508,NDPP,C. M. Chang,5387,NPF,W. Chingmak Chang,4688,699,5.59
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,52,Longkhim Chare,ST,Tuensang,21975,NPF,Muthingnyuba Sangtam,10190,BJP,A. Imtilemba Sangtam,8168,2022,9.2
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,53,Tuensang Sadar I,ST,Tuensang,18475,NPF,Toyang Chang,10509,NDPP,T. Mongko Chang,7113,3396,18.38
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,54,Tuensang Sadar II,ST,Tuensang,19633,NPF,Kejong Chang,8961,NCP,H. Zungkum Chang,6363,2598,13.23
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,55,Tobu,ST,Tuensang,19799,NDPP,N. Bongkhao Konyak,10753,NPF,Naiba Konyak,8828,1925,9.72
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,56,Noklak,ST,Tuensang,16534,BJP,H. Haiying,6610,NPF,P. Longon,6605,5,0.03
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,57,Thonoknyu,ST,Tuensang,19616,NPP,L. Khumo Khiamniungan,10067,NPF,S. Heno Khiamniungan,5214,4853,24.74
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,58,Shamator-Chessore,ST,Tuensang,16801,NDPP,Toshi Wungtung,4773,NPF,R. Tohanba,4432,341,2.03
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,59,Seyochung-Sitimi,ST,Tuensang,23866,BJP,V. Kashiho Sangtam,12477,NPF,C. Kipili Sangtam,11002,1475,6.18
-ae-nagaland-2018,AE,Nagaland,2018,2018,official_winners_only,60,Pungro-Kiphire,ST,Tuensang,30513,NPF,T. Torechu,10734,JDU,T. Yangseo Sangtam,10103,631,2.07
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,1,Dimapur I,GEN,Dimapur *,18237,BJP,H. Tovihoto Ayemi,11721,NPF,Pukhavi Yepthomi,5121,6600,36.19
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,2,Dimapur II,ST,Dimapur *,38156,NPF,Moatoshi Longkumer,21942,NDPP,Supulebten,15003,6939,18.19
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,3,Dimapur III,ST,Dimapur *,26821,NPF,Azheto Zhimomi,13162,NDPP,Tokheho,11024,2138,7.97
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,4,Ghaspani I,ST,Dimapur *,51917,BJP,Jacob Zhimomi,23391,IND,Z. Kasheto Yeptho,20796,2595,5.0
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,5,Ghaspani II,ST,Dimapur *,22615,NDPP,Zhaleo Rio,10939,NPF,Kevingulie Khro,6023,4916,21.74
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,6,Tening,ST,Kohima,20344,NDPP,Namri Nchang,7018,NPF,Namduadi Rangkau Zeliang,6850,168,0.83
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,7,Peren,ST,Kohima,22696,NPF,T. R. Zeliang,14064,NDPP,Iherie Ndang,8632,5432,23.93
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,8,Western Angami,ST,Kohima,13838,NPF,Keneizhakho Nakhro,6516,NDPP,Kevisekho Kruse,5822,694,5.02
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,9,Kohima Town,ST,Kohima,22838,NDPP,Dr.Neikiesalie Nicky Kire,12605,NPF,Dr.Tseilhoutuo Rhutso,10233,2372,10.39
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,10,Northern Angami I,ST,Kohima,13048,NPF,Khriehu Liezietsu,7782,NDPP,Kekhrielhoulie Yhome,5266,2516,19.28
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,11,Northern Angami II,ST,Kohima,19733,NDPP,Neiphiu Rio,19733,,Elected Unopposed,,19733,100.0
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,12,Tseminyu,ST,Kohima,21963,NDPP,R. Khing,7925,NPP,Levi Rengma,7062,863,3.93
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,13,Pughoboto,ST,Kohima,12502,NPF,Y. Vikheho Swu,6258,BJP,Sukhato A. Sema,6188,70,0.56
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,14,Southern Angami I,ST,Kohima,11263,NDPP,Zale Neikha,5821,NPP,Kropol Vitsu,3739,2082,18.49
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,15,Southern Angami II,ST,Kohima,14355,NDPP,Zale Neikha,7563,NPF,Kropol Vitsu,6792,771,5.37
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,16,Pfutsero,ST,Phek,16841,NDPP,Neiba Kronu,6228,NPF,Thenucho,4914,1314,7.8
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,17,Chizami,ST,Phek,15199,NPF,Kezhienyi Khalo,6563,BJP,Kevechutso Doulo,6160,403,2.65
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,18,Chozuba,ST,Phek,21922,NPF,Chotisuh Sazo,11432,NDPP,Kudecho Khamo,10490,942,4.3
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,19,Phek,ST,Phek,17649,NPF,Kuzholuzo Nienu,11127,NDPP,Kupota Khesoh,6196,4931,27.94
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,20,Meluri,ST,Phek,16401,NPF,Yitachu,7928,NDPP,Z. Nyusietho Nyuthe,7854,74,0.45
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,21,Tuli,ST,Mokokchung,14442,NPF,Amenba Yaden,3865,JDU,L. Temjen Jamir,2979,886,6.13
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,22,Arkakong,ST,Mokokchung,14311,NPP,Imnatiba,6307,NPF,Nuklutoshi,5514,793,5.54
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,23,Impur,ST,Mokokchung,9642,NPF,Imtiwapang Aier,4852,NDPP,T. N. Mannen,4790,62,0.64
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,24,Angetyongpang,ST,Mokokchung,12457,IND,Tongpang Ozukum,4607,NDPP,Alemtemshi Jamir,3657,950,7.63
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,25,Mongoya,ST,Mokokchung,13569,NPF,Ngangshi K. Ao,6883,NDPP,Alemtemshi Jamir,6535,348,2.56
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,26,Aonglenden,ST,Mokokchung,10324,NDPP,Imtikumzuk,5206,NPF,Toshipokba,5118,88,0.85
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,27,Mokokchung Town,ST,Mokokchung,5579,NDPP,Metsubo Jamir,2964,NPF,C. Apok Jamir,1960,1004,18.0
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,28,Koridang,ST,Mokokchung,15671,NPF,Imkong L. Imchen,7525,NPP,T. Chalukumba Ao,7397,128,0.82
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,29,Jangpetkong,ST,Mokokchung,10139,BJP,Longrineken,3615,NPF,E. T. Sunup,3339,276,2.72
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,30,Alongtaki,ST,Mokokchung,11876,BJP,Temjen Imna Along,5981,NPF,Benjongliba Aier,5895,86,0.72
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,31,Akuluto,ST,Zunheboto,8953,BJP,Kazheto Kinimi,4844,NPF,K. Khekaho Assumi,4109,735,8.21
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,32,Atoizu,ST,Zunheboto,14448,NPF,Picto Shohe,7643,BJP,Kiyezhe L. Chishi,6805,838,5.8
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,33,Suruhoto,ST,Zunheboto,13161,BJP,H. Khehovi,10860,NPF,Kaito Jakhalu,2301,8559,65.03
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,34,Aghunato,ST,Zunheboto,11377,NDPP,Pukhayi,6399,NPF,Hukiye N. Tissica,4978,1421,12.49
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,35,Zunheboto,ST,Zunheboto,16312,NDPP,K. Tokugha Sukhalu,9430,NPF,Hukavi Zhimomi,6882,2548,15.62
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,36,Satakha,ST,Zunheboto,13278,JDU,G. Kaito Aye,6431,NPF,Zheito Chophy,3888,2543,19.15
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,37,Tyui,ST,Wokha,21098,BJP,Yanthungo Patton,11709,NPF,Yankithung Yanthan,8617,3092,14.66
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,38,Wokha,ST,Wokha,26040,NPF,Dr. Chumben Murry,14870,JDU,Y. Mhonbemo Humtsoe,6315,8555,32.85
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,39,Sanis,ST,Wokha,21079,NDPP,Mhathung Yanthan,10548,JDU,Ramongo Lotha,7556,2992,14.19
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,40,Bhandari,ST,Wokha,24378,BJP,Mmhonlumo Kikon,11205,NPF,Achumbemo Kikon,10893,312,1.28
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,41,Tizit,ST,Mon,16903,BJP,P. Paiwang Konyak,6981,IND,Y. Wangto Konyak,4595,2386,14.12
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,42,Wakching,ST,Mon,13852,NPF,Y. M. Yollow Konyak,7808,NDPP,M. C. Konyak,6044,1764,12.73
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,43,Tapi,ST,Mon,11213,NDPP,Noke Wangnao,4284,JDU,N. Aphoa Konyak,3047,1237,11.03
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,44,Phomching,ST,Mon,14545,NDPP,Pohwang Konyak,6611,NPF,K. Konngam Konyak,5979,632,4.35
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,45,Tehok,ST,Mon,10683,NPF,C. L. John,7463,BJP,C. Kawang Konyak,2907,4556,42.65
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,46,Mon Town,ST,Mon,16211,NPF,N. Thongwang Konyak,5429,NDPP,Y. Mankhao Konyak,5401,28,0.17
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,47,Aboi,ST,Mon,11167,NPF,E. Eshak Konyak,6036,NDPP,Awan Konyak,5131,905,8.1
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,48,Moka,ST,Mon,15220,NPF,E. E. Pangteang,7684,NDPP,K. Kiko Konyak,7536,148,0.97
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,49,Tamlu,ST,Tuensang,15455,NPF,B. S. Nganlang Phom,6582,NDPP,B. Phongshak Phom,5624,958,6.2
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,50,Longleng,ST,Tuensang,23607,BJP,S. Pangnyu Phom,9987,NPP,Y. B. Angam Phom,8981,1006,4.26
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,51,Noksen,ST,Tuensang,10029,NDPP,C. M. Chang,4436,NPF,W. Chingmak Chang,3860,576,5.74
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,52,Longkhim Chare,ST,Tuensang,19755,NPF,Muthingnyuba Sangtam,9316,BJP,A. Imtilemba Sangtam,7468,1848,9.35
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,53,Tuensang Sadar I,ST,Tuensang,16915,NPF,Toyang Chang,10087,NDPP,T. Mongko Chang,6828,3259,19.27
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,54,Tuensang Sadar II,ST,Tuensang,13406,NPF,Kejong Chang,6204,NCP,H. Zungkum Chang,4405,1799,13.42
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,55,Tobu,ST,Tuensang,17723,NDPP,N. Bongkhao Konyak,9732,NPF,Naiba Konyak,7991,1741,9.82
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,56,Noklak,ST,Tuensang,13865,BJP,H. Haiying,5643,NPF,P. Longon,5638,5,0.04
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,57,Thonoknyu,ST,Tuensang,16051,NPP,L. Khumo Khiamniungan,8389,NPF,S. Heno Khiamniungan,4345,4044,25.19
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,58,Shamator-Chessore,ST,Tuensang,14914,NDPP,Toshi Wungtung,4311,NPF,R. Tohanba,4004,307,2.06
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,59,Seyochung-Sitimi,ST,Tuensang,18498,BJP,V. Kashiho Sangtam,9830,NPF,C. Kipili Sangtam,8668,1162,6.28
+ae-nagaland-2018,AE,Nagaland,2018,2018,official,60,Pungro-Kiphire,ST,Tuensang,22293,NPF,T. Torechu,8056,JDU,T. Yangseo Sangtam,7583,473,2.12

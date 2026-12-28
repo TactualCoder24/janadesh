@@ -32,7 +32,7 @@ A seat simulator for India's Lok Sabha (1951 to 2024, plus a 2029 projection mod
 ## Deploy on GitHub Pages
 
 1. Create a new public repository on GitHub (for example `janadesh`).
-2. Upload `index.html` and the `source/` folder (the page loads each state's data from `source/data/` and maps from `source/maps/` only when they are needed).
+2. Upload `index.html`, `sw.js`, `manifest.webmanifest`, `sitemap.xml`, `robots.txt` and the folders `source/`, `logo/`, `data/`, `elections/`, `assembly/`, `lok-sabha/` and `hi/` (the page loads each state's data from `source/data/` and maps from `source/maps/` only when they are needed).
 3. In the repository, open Settings, then Pages. Set Source to "Deploy from a branch", branch `main`, folder `/ (root)`, and save.
 4. After a minute the site is live at `https://<your-username>.github.io/janadesh/`.
 
@@ -50,7 +50,8 @@ The page needs its data files, so serve the folder with any static host (or run 
 ## Data
 
 - Constituency results: Election Commission of India, via DataMeet `india-election-data`, `gitcheckoutnikhil/india-elections-data`, `data-analytics.github.io`, `spfrantz/vidhan-sabha-2017-scraper`, `spfrantz/vidhan-sabha-2018`, `azadecon/assembly_elections_2023`.
-- 39 recent assembly elections without open seat-level data (for example Maharashtra 2014–2024, Haryana 2014–2024, Delhi 2015–2025, Bihar 2015–2025, Gujarat 2012–2022, West Bengal and Assam 2026) use the official winner and runner-up of every constituency from Wikipedia (`build/seat_overrides/`); the votes of smaller parties in each seat are estimated, and statewide seat totals are checked against the official tallies.
+- 37 recent assembly elections (for example Maharashtra 2014–2024, Bihar 2015–2025, West Bengal and Assam 2026) use every candidate's votes from the Election Commission's statistical reports, via `sameerumralkar/india-lok-sabha-results` (MIT). Winners are checked against the lists in `build/seat_overrides/` (Wikipedia). A few seats missing from the reports, mostly returned unopposed, keep an estimate.
+- Gujarat 2012 and Arunachal Pradesh 2014 have no open candidate data: the winner and runner-up are official and smaller-party votes are estimated.
 - Winner and runner-up names (and the winner's sex and age where the source has them) are in `source/names/`, matched to every seat.
 - Exit-poll projections for the poll presets are read from the Wikipedia exit-poll tables (`source/data/polls.json`, built by `build/fetch_polls.py`).
 - 1951 and 1957 Lok Sabha two-member seats are approximated from electorate size.
@@ -69,10 +70,23 @@ Data pipeline (needs Python with pandas, numpy, scipy, openpyxl, beautifulsoup4,
 
 1. `python build/fetch_sources.py` downloads the raw result files into `dl/` (not committed).
 2. `python build/build.py` (rows), `build2.py` (elections), `build3.py` (map keys) write `source/data/` and `source/maps/`.
-3. `python build/apply_overrides.py` applies the official constituency results in `build/seat_overrides/`; `python build/fix_others.py` repairs CPI(M) votes polluted by the old "Others" mapping (both are idempotent repairs on the packed files).
+3. `python build/apply_overrides.py` applies the official constituency results in `build/seat_overrides/`; `python build/fix_others.py` repairs CPI(M) votes polluted by the old "Others" mapping (both are idempotent repairs on the packed files). `python build/apply_candidates.py` then downloads the candidate file and fills in every party's votes; it refuses an election whose winners disagree with `build/seat_overrides/`.
 4. `python build/make_names.py` writes `source/names/` (add Wikipedia names first with `python build/fetch_wiki_names.py`); `python build/fetch_polls.py` writes `source/data/polls.json`.
 5. `python build/fix_independents.py` keeps independents out of alliances (run by make_dist). Reference data: `python build/fetch_cms.py` (chief ministers), `python build/fetch_bypolls.py` (by-elections), `python build/fetch_local.py` (city corporation results), `python build/fetch_population.py` (Census 2011), `python build/fetch_rs.py` (Rajya Sabha members and terms), `source/ref/lineage.json` (party splits and mergers, hand-written).
 6. `python build/make_dist.py` rebuilds the page, the search index, `source/data/stats.json` and the open data downloads in `data/` (JSON and CSV per election, `all-seats.csv`).
+
+## Static pages
+
+`python build/make_pages.py` (run by `make_dist.py`) writes pages that search engines can read: `elections/` (one page per state voting in 2027, also in Hindi under `hi/`), `lok-sabha/` (every seat), `assembly/` (every state, plus the seats of the 2027 states; `--all-seats` for all of them), `sitemap.xml` and `robots.txt`. Upload these folders with the site. When the Election Commission announces a date, set `date` for that election in `source/ref/calendar.json` and rebuild.
+
+## Tests and accuracy
+
+```bash
+node --test tests/*.test.mjs    # engine, data, links; also run by GitHub on every push
+node build/backtest.mjs         # replays past elections and writes source/ref/accuracy.json for the accuracy page
+```
+
+The tests run the page's own engine in Node (`build/engine-node.mjs`). Run the backtest again after changing the engine, the data or the starting errors of the Odds tab.
 
 Data fixes go into `build/seat_overrides/` and are checked against official party tallies before release.
 

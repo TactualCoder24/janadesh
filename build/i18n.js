@@ -25,7 +25,7 @@ en: {
   tryTitle: 'Try a scenario',
   scn1: 'Lok Sabha 2029: INDIA gains 4 points from NDA', scn2: 'Lok Sabha 2029: NDA gains 4 points from INDIA',
   scn3: 'Uttar Pradesh next election: BJP and SP neck and neck', scn4: 'West Bengal next election: Trinamool wins back 5 points',
-  dataNote: 'Results data from the Election Commission of India via open datasets. For some recent assembly elections, smaller-party votes in each seat are estimated; winners are always the official results.',
+  dataNote: 'Results data from the Election Commission of India via open datasets. For Gujarat 2012 and Arunachal Pradesh 2014, smaller-party votes in each seat are estimated; winners are always the official results.',
   // tabs
   tabEasy: 'Easy', tabVotes: 'Vote share', tabRegion: 'Regions', tabOdds: 'Odds', tabParties: 'Parties', tabSave: 'Save',
   // result
@@ -90,7 +90,7 @@ en: {
   regSeats: '{n} seats in {r}. {a} regions adjusted.', clrReg: 'Clear all regional swings',
   resTitle: 'Reserved seats', resHint: 'Extra swing applied only in SC- or ST-reserved constituencies.', scPts: 'SC pts', stPts: 'ST pts',
   // odds pane
-  oddsTitle: 'Seat ranges and odds', oddsHint: 'Runs the scenario many times with random polling error at national, regional and seat level, then counts how often each side wins.',
+  oddsTitle: 'Seat ranges and odds', oddsHint: 'Runs the scenario many times with random polling error at national, regional and seat level, then counts how often each side wins. The starting errors were set so that the 90% range held the real result about nine times in ten in past elections.',
   errNat: 'National error', errReg: 'Regional error', errSeat: 'Seat-level error', ptsUnit: 'pts', runs: 'Runs', runN: 'Run {n} simulations', running: 'Running {n}%',
   stale: 'Results below are from before your last change. Run again to update.', chanceMaj: 'chance of {m}+ seats',
   seatsRange: 'Seats {a}–{b}, median {c}', hung: 'Hung house', noSide: 'no side reaches {m}', distTitle: 'Seat distribution across runs',
@@ -107,7 +107,7 @@ en: {
   noElection: 'That election is not in this dataset.', scnOpened: 'Scenario opened.', copyThis: 'Copy this', copyBlocked: 'Your browser blocked automatic copying. Select the text and copy it.',
   imgTitle: 'Result image', imgHint: 'Right-click or long-press the image to save or share it.', download: 'Download',
   imgFoot: 'Simulation only. Not a real result or forecast. {m} seats needed for majority.',
-  footer: 'Data: Election Commission of India results via DataMeet and other open datasets on GitHub, plus Wikipedia statewide tables for elections without seat-level data. For recent assembly elections without full open seat-level data, every constituency winner and runner-up comes from the official results (via Wikipedia), and only smaller-party votes in each seat are estimated. 1951 and 1957 two-member seats are approximated. Maps: DataMeet boundaries (2008 delimitation). Independent simulation, not affiliated with the ECI.',
+  footer: 'Data: Election Commission of India results via DataMeet and other open datasets on GitHub, including the Election Commission reports parsed by sameerumralkar/india-lok-sabha-results. For Gujarat 2012 and Arunachal Pradesh 2014, winners and runners-up are the official results (via Wikipedia) and smaller-party votes in each seat are estimated. 1951 and 1957 two-member seats are approximated. Maps: DataMeet boundaries (2008 delimitation). Independent simulation, not affiliated with the ECI.',
 },
 hi: {
   brandTag: 'लोकसभा और हर विधानसभा के लिए सीट सिम्युलेटर',
@@ -134,7 +134,7 @@ hi: {
   tryTitle: 'कोई परिदृश्य आज़माएँ',
   scn1: 'लोकसभा 2029: इंडिया गठबंधन को एनडीए से 4 अंक का फ़ायदा', scn2: 'लोकसभा 2029: एनडीए को इंडिया गठबंधन से 4 अंक का फ़ायदा',
   scn3: 'उत्तर प्रदेश का अगला चुनाव: भाजपा और सपा में कांटे की टक्कर', scn4: 'पश्चिम बंगाल का अगला चुनाव: तृणमूल को 5 अंक वापस',
-  dataNote: 'नतीजों का डेटा खुले डेटासेट के ज़रिए भारत निर्वाचन आयोग से। कुछ हालिया विधानसभा चुनावों में हर सीट पर छोटे दलों के वोट अनुमानित हैं; विजेता हमेशा आधिकारिक नतीजे हैं।',
+  dataNote: 'नतीजों का डेटा खुले डेटासेट के ज़रिए भारत निर्वाचन आयोग से। गुजरात 2012 और अरुणाचल प्रदेश 2014 में हर सीट पर छोटे दलों के वोट अनुमानित हैं; विजेता हमेशा आधिकारिक नतीजे हैं।',
   tabEasy: 'आसान', tabVotes: 'वोट प्रतिशत', tabRegion: 'क्षेत्र', tabOdds: 'संभावना', tabParties: 'दल', tabSave: 'सेव',
   titleLS: 'लोकसभा {y}', titleAE: '{s} विधानसभा {y}',
   nextOpt: '{y} (अगला चुनाव)', reconOpt: ' (पुनर्निर्मित सीटें)',
@@ -189,7 +189,7 @@ hi: {
   regUnits: 'मान प्रतिशत अंकों में हैं।', side: 'पक्ष', base: 'आधार', now: 'अभी', extra: 'अतिरिक्त अंक',
   regSeats: '{r} में {n} सीटें। {a} क्षेत्रों में बदलाव।', clrReg: 'सारे क्षेत्रीय स्विंग हटाएँ',
   resTitle: 'आरक्षित सीटें', resHint: 'अतिरिक्त स्विंग सिर्फ़ अनुसूचित जाति या जनजाति के लिए आरक्षित सीटों पर।', scPts: 'SC अंक', stPts: 'ST अंक',
-  oddsTitle: 'सीटों का दायरा और संभावना', oddsHint: 'परिदृश्य को कई बार चलाता है, हर बार राष्ट्रीय, क्षेत्रीय और सीट स्तर पर अनुमान की गलती जोड़कर, फिर गिनता है कि कौन कितनी बार जीता।',
+  oddsTitle: 'सीटों का दायरा और संभावना', oddsHint: 'परिदृश्य को कई बार चलाता है, हर बार राष्ट्रीय, क्षेत्रीय और सीट स्तर पर अनुमान की गलती जोड़कर, फिर गिनता है कि कौन कितनी बार जीता। शुरुआती गलतियाँ ऐसी रखी गई हैं कि पिछले चुनावों में 90% दायरे में असली नतीजा दस में से करीब नौ बार आया।',
   errNat: 'राष्ट्रीय गलती', errReg: 'क्षेत्रीय गलती', errSeat: 'सीट-स्तर गलती', ptsUnit: 'अंक', runs: 'कितनी बार', runN: '{n} सिम्युलेशन चलाएँ', running: 'चल रहा है {n}%',
   stale: 'ये नतीजे आपके पिछले बदलाव से पहले के हैं। अपडेट करने के लिए फिर चलाएँ।', chanceMaj: '{m}+ सीटों की संभावना',
   seatsRange: 'सीटें {a}–{b}, मध्य {c}', hung: 'त्रिशंकु सदन', noSide: 'कोई पक्ष {m} तक नहीं', distTitle: 'सभी रन में सीटों का बँटवारा',
@@ -204,7 +204,7 @@ hi: {
   noElection: 'यह चुनाव इस डेटा में नहीं है।', scnOpened: 'परिदृश्य खुल गया।', copyThis: 'इसे कॉपी करें', copyBlocked: 'ब्राउज़र ने अपने-आप कॉपी नहीं होने दिया। टेक्स्ट चुनकर कॉपी करें।',
   imgTitle: 'नतीजे की तस्वीर', imgHint: 'सेव या शेयर करने के लिए तस्वीर पर राइट-क्लिक या देर तक दबाएँ।', download: 'डाउनलोड',
   imgFoot: 'सिर्फ़ सिम्युलेशन। असली नतीजा या पूर्वानुमान नहीं। बहुमत के लिए {m} सीटें।',
-  footer: 'डेटा: भारत निर्वाचन आयोग के नतीजे, DataMeet और GitHub के अन्य खुले डेटासेट से, और जिन चुनावों का सीटवार डेटा नहीं मिला उनके लिए विकिपीडिया की राज्य-स्तरीय तालिकाएँ। जिन हालिया विधानसभा चुनावों का पूरा सीटवार खुला डेटा नहीं है, उनमें हर सीट के विजेता और उपविजेता आधिकारिक नतीजों (विकिपीडिया के ज़रिए) से हैं; सिर्फ़ छोटे दलों के वोट अनुमानित हैं। 1951 और 1957 की दो-सदस्यीय सीटें अनुमानित हैं। नक्शे: DataMeet सीमाएँ (2008 परिसीमन)। स्वतंत्र सिम्युलेशन, निर्वाचन आयोग से संबद्ध नहीं।',
+  footer: 'डेटा: भारत निर्वाचन आयोग के नतीजे, DataMeet और GitHub के अन्य खुले डेटासेट से, जिनमें sameerumralkar/india-lok-sabha-results की पढ़ी हुई आयोग की रिपोर्टें शामिल हैं। गुजरात 2012 और अरुणाचल प्रदेश 2014 में विजेता और उपविजेता आधिकारिक नतीजों (विकिपीडिया के ज़रिए) से हैं और छोटे दलों के वोट अनुमानित हैं। 1951 और 1957 की दो-सदस्यीय सीटें अनुमानित हैं। नक्शे: DataMeet सीमाएँ (2008 परिसीमन)। स्वतंत्र सिम्युलेशन, निर्वाचन आयोग से संबद्ध नहीं।',
 }};
 const HI_STATE = {
   'Andaman & Nicobar Islands':'अंडमान और निकोबार', 'Andhra Pradesh':'आंध्र प्रदेश', 'Arunachal Pradesh':'अरुणाचल प्रदेश', 'Assam':'असम', 'Bihar':'बिहार',

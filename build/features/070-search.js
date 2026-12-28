@@ -84,7 +84,7 @@ async function openSeatPage(kind, stateSlug, seatSlug){
     <section class="card"><h3 style="font-size:17px">${esc(t('seatHistory'))}</h3><div class="tw"><table class="tbl"><thead><tr><th>${esc(t('thYear'))}</th><th style="text-align:left">${esc(t('thWinnerN'))}</th><th>${esc(t('thVotesN'))}</th><th>${esc(t('thMargin'))}</th><th style="text-align:left">${esc(t('thRunnerN'))}</th></tr></thead><tbody>
       ${rows.map(o => { const w = o.r[0], u = o.r[1], mg = u ? w[1] - u[1] : w[1]; return `<tr><td><b>${esc(o.e.label)}</b></td><td style="text-align:left">${w ? cand(o.e, o.nm, 0, w[0]) : ''}</td><td class="num">${w ? fmtN(w[1]) : ''}<div class="small">${o.tot ? fmt1(100 * w[1] / o.tot) + '%' : ''}</div></td><td class="num">${fmtN(mg)}<div class="small">${o.tot ? fmt1(100 * mg / o.tot) + '%' : ''}</div></td><td style="text-align:left">${u ? cand(o.e, o.nm, 1, u[0]) : ''}</td></tr>`; }).join('')}</tbody></table></div>
       <p class="small">${esc(t('seatMatched'))}</p></section>`;
-  $('#sbk').onclick = () => { if(history.length > 1) history.back(); else location.hash = ''; };
+  $('#sbk').onclick = () => { if(window.history.length > 1) window.history.back(); else location.hash = ''; };
   $('#sLink').onclick = () => copy(link, t('linkCopied'));
   $('#sSim').onclick = async () => { location.hash = ''; S.tab = 'easy'; if(kind === 'ls') await openSim('LS', null, 'next:' + ent.id); else await openSim('AE', it[1], 'next:' + ent.id, true);
     const i = E.seats.findIndex(s => nameKey(s.name) === want); if(i >= 0) selectSeat(i); };
@@ -95,6 +95,9 @@ async function route(){
   if(await routePages(h)) return;
   const m = h.match(/^#\/seat\/(ls|ae)\/([^/]+)\/([^/]+)$/);
   if(m){ await openSeatPage(m[1], m[2], m[3]); return; }
+  const go = h.match(/^#\/sim\/([a-z-]+)$/);   // #/sim/ls or #/sim/ae-<state>: the static pages link here
+  if(go){ const l = INDEX.elections.filter(e => e.file === go[1]).sort((a, b) => b.year - a.year || b.label.localeCompare(a.label))[0];
+    if(l){ window.history.replaceState(null, '', location.pathname); S.tab = 'easy'; S.mode = l.kind === 'LS' ? 'alliance' : 'party'; await openSim(l.kind, l.kind === 'LS' ? null : l.state, 'next:' + l.id, l.kind === 'AE'); return; } }
   document.title = 'Janadesh';
   if(!$('#seatview').hidden || !$('#pageview').hidden){ $('#seatview').hidden = true; $('#pageview').hidden = true; showHome(); }
 }

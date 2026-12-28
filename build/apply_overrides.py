@@ -104,7 +104,7 @@ def main():
         els = json.load(open(f, encoding='utf-8')); dirty = False
         for e in els:
             ovf = os.path.join(OVR, f"{e['state']}-{e['year']}.csv")
-            if not os.path.exists(ovf) or e.get('partial'):
+            if not os.path.exists(ovf) or e.get('partial') or e.get('full'):
                 continue
             rows = read_rows(ovf); done = 0; seats = []
             for s in e['seats']:

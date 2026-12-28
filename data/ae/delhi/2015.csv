@@ -1,71 +1,71 @@
 election_id,kind,state,year,label,status,seat_no,seat_name,category,region,total_votes,winner_party,winner_name,winner_votes,runner_up_party,runner_up_name,runner_up_votes,margin,margin_pct
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,1,Narela,GEN,,148132,AAP,Sharad Chauhan,88834,BJP,Neeldaman Khatri,51609,37225,25.13
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,2,Burari,GEN,,167448,AAP,Sanjeev Jha,106865,BJP,Gopal Jha,48643,58222,34.77
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,3,Timarpur,GEN,,116444,AAP,Pankaj Pushkar,59445,BJP,Rajni Abbi,40406,19039,16.35
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,4,Adarsh Nagar,GEN,,99791,AAP,Pawan Kumar,51252,BJP,Ram Kishan Singhal,31574,19678,19.72
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,5,Badli,GEN,,125254,AAP,Ajesh Yadav,64055,INC,Devender Yadav,32929,31126,24.85
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,6,Rithala,GEN,,148288,AAP,Mohinder Goyal,83975,BJP,Kulwant Rana,57699,26276,17.72
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,7,Bawana,GEN,,171161,AAP,Ved Parkash,99512,BJP,Gugan Singh,53333,46179,26.98
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,8,Mundka,GEN,,158128,AAP,Sukhvir Singh,90481,BJP,Azad Singh,51265,39216,24.8
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,9,Kirari,GEN,,143033,AAP,Rituraj Govind,88194,BJP,Anil Jha,47429,40765,28.5
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,10,Sultan Pur Majra,GEN,,108091,AAP,,75123,BJP,,14819,60304,55.79
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,11,Nangloi Jat,GEN,,139418,AAP,Raghuvinder Shokeen,76178,BJP,Manoj Kumar Shokeen,42299,33879,24.3
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,12,Mangol Puri,GEN,,118805,AAP,Rakhi Birla,55767,INC,Raj Kumar Chauhan,34857,20910,17.6
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,13,Rohini,GEN,,113054,BJP,Vijender Gupta,56335,AAP,C. L. Gupta Advocate,51281,5054,4.47
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,14,Shalimar Bagh,GEN,,110213,AAP,Bandana Kumari,57465,BJP,Rekha Gupta,47403,10062,9.13
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,15,Shakur Basti,GEN,,97922,AAP,Satyendar Jain,47658,BJP,S C Vats,44760,2898,2.96
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,16,Tri Nagar,GEN,,106471,AAP,Jitender Singh Tomar,59304,BJP,Nand Kishore Garg,38308,20996,19.72
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,17,Wazirpur,GEN,,105908,AAP,Rajesh Gupta,58091,BJP,Dr. Mahander Nagpal,37174,20917,19.75
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,18,Model Town,GEN,,99304,AAP,Akhilesh Pati Tripathi,52016,BJP,Vivek Garg,36107,15909,16.02
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,19,Sadar Bazar,GEN,,112357,AAP,Som Dutt,63594,BJP,Parveen Kumar Jain,31269,32325,28.77
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,20,Chandni Chowk,GEN,,71717,AAP,Alka Lamba,35392,BJP,Suman Kumar Gupta,17786,17606,24.55
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,21,Matia Mahal,GEN,,73932,AAP,Asim Ahmed Khan,43790,INC,Shoaib Iqbal,19777,24013,32.48
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,22,Ballimaran,GEN,,91532,AAP,Imran Hussain,54653,BJP,Shayam Lal Morwal,22242,32411,35.41
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,23,Karol Bagh,GEN,,105036,AAP,Vishesh Ravi,62811,BJP,Yogender Chandoliya,32183,30628,29.16
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,24,Patel Nagar,GEN,,105264,AAP,Hazari Lal Chauhan,62158,BJP,Krishna Tirath,30895,31263,29.7
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,25,Moti Nagar,GEN,,103393,AAP,Shiv Charan Goel,54933,BJP,Subhash Sachdeva,41047,13886,13.43
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,26,Madipur,GEN,,103916,AAP,Girish Soni,59481,BJP,Raj Kumar,33222,26259,25.27
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,27,Rajouri Garden,GEN,,104342,AAP,Jarnail Singh,48571,SAD,Manjinder Singh Sirsa,39691,8880,8.51
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,28,Hari Nagar,GEN,,102900,AAP,Jagdeep Singh,60207,BJP,Avtar Singh Hit,35861,24346,23.66
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,29,Tilak Nagar,GEN,,90340,AAP,Jarnail Singh,49777,BJP,Rajiv Babbar,32459,17318,19.17
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,30,Janakpuri,GEN,,110573,AAP,Rajesh Rishi,63823,BJP,Prof. Jagdish Mukhi,41089,22734,20.56
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,31,Vikaspuri,GEN,,185712,AAP,Mahinder Yadav,116126,BJP,Sanjay Singh,48025,68101,36.67
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,32,Uttam Nagar,GEN,,136670,AAP,Naresh Balyan,71055,BJP,Pawan Sharma,45894,25161,18.41
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,33,Dwarka,GEN,,117915,AAP,Adarsh Shastri,69664,BJP,Parduymn Rajput,35268,34396,29.17
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,34,Matiala,GEN,,200285,AAP,Gulab Singh,109976,BJP,Rajesh Gahlot,69499,40477,20.21
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,35,Najafgarh,GEN,,148217,AAP,Kailash Gahlot,51313,INLD,Bharat Singh,49875,1438,0.97
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,36,Bijwasan,GEN,,106886,AAP,Col Devinder Sehrawat,58776,BJP,Sat Prakash Rana,41108,17668,16.53
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,37,Palam,GEN,,132301,AAP,Bhavna Gaur,74036,BJP,Dharm Dev Solanki,46398,27638,20.89
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,38,Delhi Cantt,GEN,,67726,AAP,Surender Singh,35096,BJP,Karan Singh Tanwar,25302,9794,14.46
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,39,Rajinder Nagar,GEN,,102707,AAP,Vijender Garg Vijay,54835,BJP,R. P. Singh,36913,17922,17.45
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,40,New Delhi,GEN,,85294,AAP,Arvind Kejriwal,54707,BJP,Nupur Sharma,24505,30202,35.41
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,41,Jangpura,GEN,,82682,AAP,Praveen Kumar,39778,BJP,Maninder Singh Dhir,21257,18521,22.4
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,42,Kasturba Nagar,GEN,,90924,AAP,Madan Lal,46871,BJP,Ravinder Choudhry,32196,14675,16.14
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,43,Malviya Nagar,GEN,,84358,AAP,Somnath Bharti,46388,BJP,Dr. Nandani Sharma,31980,14408,17.08
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,44,RK Puram,GEN,,86947,AAP,Parmila Tokas,49360,BJP,Anil Kumar Sharma,32136,17224,19.81
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,45,Mehrauli,GEN,,99582,AAP,Naresh Yadav,50847,BJP,Sarita Chaudhary,36019,14828,14.89
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,46,Chhatarpur,GEN,,114107,AAP,Kartar Singh Tanwar,61948,BJP,Brahm Singh Tanwar,41580,20368,17.85
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,47,Deoli,GEN,,121692,AAP,Prakash,85927,BJP,Arvind Kumar,29012,56915,46.77
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,48,Ambedkar Nagar,GEN,,87900,AAP,,60116,BJP,,21808,38308,43.58
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,49,Sangam Vihar,GEN,,92053,AAP,Dinesh Mohaniya,60719,BJP,Shiv Charan Lal Gupta,23685,37034,40.23
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,50,Greater Kailash,GEN,,97971,AAP,Saurabh Bharadwaj,52219,BJP,Rakesh Kumar Gullaiya,39002,13217,13.49
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,51,Kalkaji,GEN,,93515,AAP,Avtar Singh Kalkaji,48366,BJP,Harmeet Singh Kalka,31010,17356,18.56
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,52,Tughlakabad,GEN,,89893,AAP,Sahi Ram,56093,BJP,Vikram Bidhuri,26698,29395,32.7
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,53,Badarpur,GEN,,136478,AAP,Narayan Dutt Sharma,75486,BJP,Ramvir Singh Bidhuri,37368,38118,27.93
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,54,Okhla,GEN,,142051,AAP,Amanatullah Khan,88881,BJP,Braham Singh,33865,55016,38.73
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,55,Trilokpuri,GEN,,116613,AAP,Raju Dhingan,68359,BJP,Kiran Vaidya,41211,27148,23.28
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,56,Kondli,GEN,,111092,AAP,Manoj Kumar,56279,BJP,Hukam Singh,34227,22052,19.85
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,57,Patparganj,GEN,,124747,AAP,Manish Sisodia,66914,BJP,Vinod Kumar Binny,41316,25598,20.52
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,58,Laxmi Nagar,GEN,,121897,AAP,Nitin Tyagi,51867,BJP,B. B. Tyagi,47552,4315,3.54
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,59,Vishwas Nagar,GEN,,121521,BJP,Om Prakash Sharma,54879,AAP,Dr. Atul Gupta,45279,9600,7.9
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,60,Krishna Nagar,GEN,,122308,AAP,,58696,BJP,,56666,2030,1.66
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,61,Gandhi Nagar,GEN,,103941,AAP,Anil Kumar Bajpai,47023,BJP,Jitender,40122,6901,6.64
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,62,Shahdara,GEN,,108777,AAP,Ram Niwas Goel,53833,BJP,Jitender Singh Shunty,43043,10790,9.92
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,63,Seemapuri,GEN,,117756,AAP,Rajendra Pal Gautam,74233,BJP,Karamvir,28803,45430,38.58
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,64,Rohtas Nagar,GEN,,124443,AAP,Sarita Singh,57194,BJP,Jitender Mahajan,49951,7243,5.82
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,65,Seelampur,GEN,,102855,AAP,Mohd. Ishraque,52723,BJP,Sanjay Jain,27061,25662,24.95
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,66,Ghonda,GEN,,124869,AAP,Shri Dutt Sharma,56141,BJP,Sahab Singh Chauhan,48674,7467,5.98
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,67,Babarpur,GEN,,118620,AAP,Gopal Rai,70152,BJP,Naresh Gaur,37674,32478,27.38
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,68,Gokalpur,GEN,,131259,AAP,Fateh Singh,63936,BJP,Ranjeet Singh,35243,28693,21.86
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,69,Mustafabad,GEN,,151558,BJP,Jagdish Pradhan,53545,INC,Hasan Ahmed,48014,5531,3.65
-ae-delhi-2015,AE,Delhi,2015,2015,official_winners_only,70,Karawal Nagar,GEN,,146362,AAP,Kapil Mishra,87598,BJP,Mohan Singh Bisht,49383,38215,26.11
+ae-delhi-2015,AE,Delhi,2015,2015,official,1,Narela,GEN,,159549,AAP,Sharad Chauhan,96143,BJP,Neeldaman Khatri,55851,40292,25.25
+ae-delhi-2015,AE,Delhi,2015,2015,official,2,Burari,GEN,,195014,AAP,Sanjeev Jha,124724,BJP,Gopal Jha,56774,67950,34.84
+ae-delhi-2015,AE,Delhi,2015,2015,official,3,Timarpur,GEN,,125742,AAP,Pankaj Pushkar,64477,BJP,Rajni Abbi,43830,20647,16.42
+ae-delhi-2015,AE,Delhi,2015,2015,official,4,Adarsh Nagar,GEN,,104724,AAP,Pawan Kumar,54026,BJP,Ram Kishan Singhal,33285,20741,19.81
+ae-delhi-2015,AE,Delhi,2015,2015,official,5,Badli,GEN,,141637,AAP,Ajesh Yadav,72795,INC,Devender Yadav,37419,35376,24.98
+ae-delhi-2015,AE,Delhi,2015,2015,official,6,Rithala,GEN,,164361,AAP,Mohinder Goyal,93470,BJP,Kulwant Rana,64219,29251,17.8
+ae-delhi-2015,AE,Delhi,2015,2015,official,7,Bawana,GEN,,186478,AAP,Ved Parkash,108928,BJP,Gugan Singh,58371,50557,27.11
+ae-delhi-2015,AE,Delhi,2015,2015,official,8,Mundka,GEN,,164056,AAP,Sukhvir Singh,94206,BJP,Azad Singh,53380,40826,24.89
+ae-delhi-2015,AE,Delhi,2015,2015,official,9,Kirari,GEN,,157645,AAP,Rituraj Govind,97727,BJP,Anil Jha,52555,45172,28.65
+ae-delhi-2015,AE,Delhi,2015,2015,official,10,Sultan Pur Majra,GEN,,114979,AAP,Sandeep Kumar,80269,BJP,Parbhu Dayal,15830,64439,56.04
+ae-delhi-2015,AE,Delhi,2015,2015,official,11,Nangloi Jat,GEN,,151858,AAP,Raghuvinder Shokeen,83259,BJP,Manoj Kumar Shokeen,46235,37024,24.38
+ae-delhi-2015,AE,Delhi,2015,2015,official,12,Mangol Puri,GEN,,128426,AAP,Rakhi Birla,60534,INC,Raj Kumar Chauhan,37835,22699,17.67
+ae-delhi-2015,AE,Delhi,2015,2015,official,13,Rohini,GEN,,119585,BJP,Vijender Gupta,59866,AAP,C. L. Gupta Advocate,54499,5367,4.49
+ae-delhi-2015,AE,Delhi,2015,2015,official,14,Shalimar Bagh,GEN,,119537,AAP,Bandana Kumari,62656,BJP,Rekha Gupta,51678,10978,9.18
+ae-delhi-2015,AE,Delhi,2015,2015,official,15,Shakur Basti,GEN,,105449,AAP,Satyendar Jain,51530,BJP,S C Vats,48397,3133,2.97
+ae-delhi-2015,AE,Delhi,2015,2015,official,16,Tri Nagar,GEN,,112711,AAP,Jitender Singh Tomar,63012,BJP,Nand Kishore Garg,40701,22311,19.79
+ae-delhi-2015,AE,Delhi,2015,2015,official,17,Wazirpur,GEN,,111117,AAP,Rajesh Gupta,61208,BJP,Dr. Mahander Nagpal,39164,22044,19.84
+ae-delhi-2015,AE,Delhi,2015,2015,official,18,Model Town,GEN,,103594,AAP,Akhilesh Pati Tripathi,54628,BJP,Vivek Garg,37922,16706,16.13
+ae-delhi-2015,AE,Delhi,2015,2015,official,19,Sadar Bazar,GEN,,118864,AAP,Som Dutt,67507,BJP,Parveen Kumar Jain,33192,34315,28.87
+ae-delhi-2015,AE,Delhi,2015,2015,official,20,Chandni Chowk,GEN,,74114,AAP,Alka Lamba,36756,BJP,Suman Kumar Gupta,18469,18287,24.67
+ae-delhi-2015,AE,Delhi,2015,2015,official,21,Matia Mahal,GEN,,80132,AAP,Asim Ahmed Khan,47584,INC,Shoaib Iqbal,21488,26096,32.57
+ae-delhi-2015,AE,Delhi,2015,2015,official,22,Ballimaran,GEN,,95352,AAP,Imran Hussain,57118,BJP,Shayam Lal Morwal,23241,33877,35.53
+ae-delhi-2015,AE,Delhi,2015,2015,official,23,Karol Bagh,GEN,,112340,AAP,Vishesh Ravi,67429,BJP,Yogender Chandoliya,34549,32880,29.27
+ae-delhi-2015,AE,Delhi,2015,2015,official,24,Patel Nagar,GEN,,116151,AAP,Hazari Lal Chauhan,68868,BJP,Krishna Tirath,34230,34638,29.82
+ae-delhi-2015,AE,Delhi,2015,2015,official,25,Moti Nagar,GEN,,112889,AAP,Shiv Charan Goel,60223,BJP,Subhash Sachdeva,45002,15221,13.48
+ae-delhi-2015,AE,Delhi,2015,2015,official,26,Madipur,GEN,,115694,AAP,Girish Soni,66571,BJP,Raj Kumar,37184,29387,25.4
+ae-delhi-2015,AE,Delhi,2015,2015,official,27,Rajouri Garden,GEN,,117322,AAP,Jarnail Singh,54916,SAD,Manjinder Singh Sirsa,44880,10036,8.55
+ae-delhi-2015,AE,Delhi,2015,2015,official,28,Hari Nagar,GEN,,111209,AAP,Jagdeep Singh,65398,BJP,Avtar Singh Hit,38954,26444,23.78
+ae-delhi-2015,AE,Delhi,2015,2015,official,29,Tilak Nagar,GEN,,103317,AAP,Jarnail Singh,57180,BJP,Rajiv Babbar,37290,19890,19.25
+ae-delhi-2015,AE,Delhi,2015,2015,official,30,Janakpuri,GEN,,123905,AAP,Rajesh Rishi,71802,BJP,Prof. Jagdish Mukhi,46222,25580,20.64
+ae-delhi-2015,AE,Delhi,2015,2015,official,31,Vikaspuri,GEN,,211012,AAP,Mahinder Yadav,132437,BJP,Sanjay Singh,54772,77665,36.81
+ae-delhi-2015,AE,Delhi,2015,2015,official,32,Uttam Nagar,GEN,,164508,AAP,Naresh Balyan,85881,BJP,Pawan Sharma,55462,30419,18.49
+ae-delhi-2015,AE,Delhi,2015,2015,official,33,Dwarka,GEN,,134620,AAP,Adarsh Shastri,79729,BJP,Parduymn Rajput,40363,39366,29.24
+ae-delhi-2015,AE,Delhi,2015,2015,official,34,Matiala,GEN,,231379,AAP,Gulab Singh,127665,BJP,Rajesh Gahlot,80661,47004,20.31
+ae-delhi-2015,AE,Delhi,2015,2015,official,35,Najafgarh,GEN,,160047,AAP,Kailash Gahlot,55598,INLD,Bharat Singh,54043,1555,0.97
+ae-delhi-2015,AE,Delhi,2015,2015,official,36,Bijwasan,GEN,,117722,AAP,Col Devinder Sehrawat,65006,BJP,Sat Prakash Rana,45470,19536,16.6
+ae-delhi-2015,AE,Delhi,2015,2015,official,37,Palam,GEN,,147197,AAP,Bhavna Gaur,82637,BJP,Dharm Dev Solanki,51788,30849,20.96
+ae-delhi-2015,AE,Delhi,2015,2015,official,38,Delhi Cantt,GEN,,77118,AAP,Surender Singh,40133,BJP,Karan Singh Tanwar,28935,11198,14.52
+ae-delhi-2015,AE,Delhi,2015,2015,official,39,Rajinder Nagar,GEN,,114435,AAP,Vijender Garg Vijay,61354,BJP,R. P. Singh,41303,20051,17.52
+ae-delhi-2015,AE,Delhi,2015,2015,official,40,New Delhi,GEN,,88742,AAP,Arvind Kejriwal,57213,BJP,Nupur Sharma,25630,31583,35.59
+ae-delhi-2015,AE,Delhi,2015,2015,official,41,Jangpura,GEN,,90990,AAP,Praveen Kumar,43927,BJP,Maninder Singh Dhir,23477,20450,22.47
+ae-delhi-2015,AE,Delhi,2015,2015,official,42,Kasturba Nagar,GEN,,98047,AAP,Madan Lal,50766,BJP,Ravinder Choudhry,34870,15896,16.21
+ae-delhi-2015,AE,Delhi,2015,2015,official,43,Malviya Nagar,GEN,,92730,AAP,Somnath Bharti,51196,BJP,Dr. Nandani Sharma,35299,15897,17.14
+ae-delhi-2015,AE,Delhi,2015,2015,official,44,RK Puram,GEN,,95794,AAP,Parmila Tokas,54645,BJP,Anil Kumar Sharma,35577,19068,19.91
+ae-delhi-2015,AE,Delhi,2015,2015,official,45,Mehrauli,GEN,,113277,AAP,Naresh Yadav,58125,BJP,Sarita Chaudhary,41174,16951,14.96
+ae-delhi-2015,AE,Delhi,2015,2015,official,46,Chhatarpur,GEN,,124055,AAP,Kartar Singh Tanwar,67645,BJP,Brahm Singh Tanwar,45405,22240,17.93
+ae-delhi-2015,AE,Delhi,2015,2015,official,47,Deoli,GEN,,136201,AAP,Prakash,96530,BJP,Arvind Kumar,32593,63937,46.94
+ae-delhi-2015,AE,Delhi,2015,2015,official,48,Ambedkar Nagar,GEN,,96955,AAP,Ajay Dutt,66632,BJP,Ashok Kumar,24172,42460,43.79
+ae-delhi-2015,AE,Delhi,2015,2015,official,49,Sangam Vihar,GEN,,108891,AAP,Dinesh Mohaniya,72131,BJP,Shiv Charan Lal Gupta,28143,43988,40.4
+ae-delhi-2015,AE,Delhi,2015,2015,official,50,Greater Kailash,GEN,,107594,AAP,Saurabh Bharadwaj,57589,BJP,Rakesh Kumar Gullaiya,43006,14583,13.55
+ae-delhi-2015,AE,Delhi,2015,2015,official,51,Kalkaji,GEN,,106016,AAP,Avtar Singh Kalkaji,55104,BJP,Harmeet Singh Kalka,35335,19769,18.65
+ae-delhi-2015,AE,Delhi,2015,2015,official,52,Tughlakabad,GEN,,102674,AAP,Sahi Ram,64311,BJP,Vikram Bidhuri,30610,33701,32.82
+ae-delhi-2015,AE,Delhi,2015,2015,official,53,Badarpur,GEN,,169839,AAP,Narayan Dutt Sharma,94242,BJP,Ramvir Singh Bidhuri,46659,47583,28.02
+ae-delhi-2015,AE,Delhi,2015,2015,official,54,Okhla,GEN,,166139,AAP,Amanatullah Khan,104271,BJP,Braham Singh,39739,64532,38.84
+ae-delhi-2015,AE,Delhi,2015,2015,official,55,Trilokpuri,GEN,,127311,AAP,Raju Dhingan,74907,BJP,Kiran Vaidya,45153,29754,23.37
+ae-delhi-2015,AE,Delhi,2015,2015,official,56,Kondli,GEN,,124261,AAP,Manoj Kumar,63185,BJP,Hukam Singh,38426,24759,19.92
+ae-delhi-2015,AE,Delhi,2015,2015,official,57,Patparganj,GEN,,139737,AAP,Manish Sisodia,75243,BJP,Vinod Kumar Binny,46452,28791,20.6
+ae-delhi-2015,AE,Delhi,2015,2015,official,58,Laxmi Nagar,GEN,,136429,AAP,Nitin Tyagi,58229,BJP,B. B. Tyagi,53383,4846,3.55
+ae-delhi-2015,AE,Delhi,2015,2015,official,59,Vishwas Nagar,GEN,,128221,BJP,Om Prakash Sharma,58124,AAP,Dr. Atul Gupta,47966,10158,7.92
+ae-delhi-2015,AE,Delhi,2015,2015,official,60,Krishna Nagar,GEN,,137007,AAP,"S K Bagga, Advocate",65919,BJP,Kiran Bedi,63642,2277,1.66
+ae-delhi-2015,AE,Delhi,2015,2015,official,61,Gandhi Nagar,GEN,,112111,AAP,Anil Kumar Bajpai,50946,BJP,Jitender,43464,7482,6.67
+ae-delhi-2015,AE,Delhi,2015,2015,official,62,Shahdara,GEN,,117888,AAP,Ram Niwas Goel,58523,BJP,Jitender Singh Shunty,46792,11731,9.95
+ae-delhi-2015,AE,Delhi,2015,2015,official,63,Seemapuri,GEN,,126042,AAP,Rajendra Pal Gautam,79777,BJP,Karamvir,30956,48821,38.73
+ae-delhi-2015,AE,Delhi,2015,2015,official,64,Rohtas Nagar,GEN,,134945,AAP,Sarita Singh,62209,BJP,Jitender Mahajan,54335,7874,5.83
+ae-delhi-2015,AE,Delhi,2015,2015,official,65,Seelampur,GEN,,111468,AAP,Mohd. Ishraque,57302,BJP,Sanjay Jain,29415,27887,25.02
+ae-delhi-2015,AE,Delhi,2015,2015,official,66,Ghonda,GEN,,134974,AAP,Shri Dutt Sharma,60906,BJP,Sahab Singh Chauhan,52813,8093,6.0
+ae-delhi-2015,AE,Delhi,2015,2015,official,67,Babarpur,GEN,,128532,AAP,Gopal Rai,76179,BJP,Naresh Gaur,40908,35271,27.44
+ae-delhi-2015,AE,Delhi,2015,2015,official,68,Gokalpur,GEN,,145714,AAP,Fateh Singh,71240,BJP,Ranjeet Singh,39272,31968,21.94
+ae-delhi-2015,AE,Delhi,2015,2015,official,69,Mustafabad,GEN,,164682,BJP,Jagdish Pradhan,58388,INC,Hasan Ahmed,52357,6031,3.66
+ae-delhi-2015,AE,Delhi,2015,2015,official,70,Karawal Nagar,GEN,,169317,AAP,Kapil Mishra,101865,BJP,Mohan Singh Bisht,57434,44431,26.24

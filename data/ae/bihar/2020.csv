@@ -1,244 +1,244 @@
 election_id,kind,state,year,label,status,seat_no,seat_name,category,region,total_votes,winner_party,winner_name,winner_votes,runner_up_party,runner_up_name,runner_up_votes,margin,margin_pct
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,1,Valmiki Nagar,GEN,Pashchim Champaran,169541,JDU,Dhirendra Singh,64968,INC,Rajesh Singh,46251,18717,11.04
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,2,Ramnagar,SC,Pashchim Champaran,147784,BJP,Bhagirathi Devi,58478,INC,Rajesh Ram,46227,12251,8.29
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,3,Narkatiaganj,GEN,Pashchim Champaran,139555,BJP,Rashmi Varma,63986,INC,Vinay Varma,46081,17905,12.83
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,4,Bagaha,GEN,Pashchim Champaran,158031,BJP,Ram Singh,78241,INC,Jayesh M. Singh,52150,26091,16.51
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,5,Lauriya,GEN,Pashchim Champaran,135418,BJP,Vinay Bihari,67004,RJD,Shambhu Tiwari,42061,24943,18.42
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,6,Nautan,GEN,Pashchim Champaran,132268,BJP,Narayan Prasad,62126,INC,Sheikh Md. Kamran,41678,20448,15.46
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,7,Chanpatia,GEN,Pashchim Champaran,130908,BJP,Umakant Singh,62430,INC,Abhishek Ranjan,52402,10028,7.66
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,8,Bettiah,GEN,Pashchim Champaran,125254,BJP,Renu Devi,66172,INC,Madan Tiwari,52018,14154,11.3
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,9,Sikta,GEN,Pashchim Champaran,147419,CPIML,Birendra Gupta,42530,IND,Dilip Varma,40540,1990,1.35
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,10,Raxaul,GEN,Purba Champaran,133859,BJP,Pramod Sinha,61040,INC,Rambabu Yadav,33210,27830,20.79
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,11,Sugauli,GEN,Purba Champaran,133755,RJD,Shashi Singh,51175,VIP,Ramchandra Sahani,48473,2702,2.02
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,12,Narkatia,GEN,Purba Champaran,140480,RJD,Shamim Ahmad,65590,JDU,Shyam Bihari Prasad,44293,21297,15.16
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,13,Harsidhi,SC,Purba Champaran,121160,BJP,Krishnanandan Paswan,60229,RJD,Nagendra Kumar,49070,11159,9.21
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,14,Govindganj,GEN,Purba Champaran,114916,BJP,Sunil Tiwari,49575,INC,Brajesh Kumar,28614,20961,18.24
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,15,Kesaria,GEN,Purba Champaran,111471,JDU,Shalini Mishra,29640,RJD,Santosh Kushwha,22840,6800,6.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,16,Kalyanpur,GEN,Purba Champaran,114292,RJD,Manoj Yadav,51831,BJP,Sachindra Singh,50986,845,0.74
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,17,Pipra,GEN,Purba Champaran,144364,BJP,Shyambabu Yadav,63780,CPI(M),Rajmangal Prasad,57890,5890,4.08
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,18,Madhuban,GEN,Purba Champaran,121135,BJP,Rana Randhir,57769,RJD,Madan Prasad,53129,4640,3.83
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,19,Motihari,GEN,Purba Champaran,144057,BJP,Pramod Kumar,71222,RJD,Om Prakash Ch.,59971,11251,7.81
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,20,Chiraiya,GEN,Purba Champaran,132063,BJP,Lal Babu Prasad,49682,RJD,Achchhelal Prasad,36357,13325,10.09
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,21,Dhaka,GEN,Purba Champaran,149409,BJP,Pawan Jaiswal,71731,RJD,Faisal Rahman,64470,7261,4.86
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,22,Sheohar,GEN,Sheohar *,141508,RJD,Chetan Anand,60410,JDU,Sharfuddin,30113,30297,21.41
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,23,Riga,GEN,Sitamarhi,143966,BJP,Moti Lal Prasad,76403,INC,Amit Kumar,50331,26072,18.11
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,24,Bathnaha,SC,Sitamarhi,131815,BJP,Anil Kumar,71378,INC,Sanjay Ram,35313,36065,27.36
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,25,Parihar,GEN,Sitamarhi,136241,BJP,Gayatri Devi,57930,RJD,Ritu Jaiswal,56690,1240,0.91
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,26,Sursand,GEN,Sitamarhi,137422,JDU,Dilip Ray,53086,RJD,Syed Abu Dojana,46078,7008,5.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,27,Bajpatti,GEN,Sitamarhi,137001,RJD,Mukesh Yadav,55088,JDU,Ranju Geeta,53006,2082,1.52
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,28,Sitamarhi,GEN,Sitamarhi,139843,BJP,Mithilesh Kumar,69782,RJD,Sunil Kushwaha,60902,8880,6.35
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,29,Runnisaidpur,GEN,Sitamarhi,128571,JDU,Pankaj Mishra,61663,RJD,Mangita Devi,40924,20739,16.13
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,30,Belsand,GEN,Sitamarhi,115960,RJD,Sanjay Gupta,41537,JDU,Sunita Singh,29964,11573,9.98
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,31,Harlakhi,GEN,Madhubani,132477,JDU,Sudhanshu Shekhar,47824,CPI,Ram Naresh Pandey,33888,13936,10.52
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,32,Benipatti,GEN,Madhubani,115233,BJP,Vinod Jha,58342,INC,Bhawana Jha,34190,24152,20.96
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,33,Khajauli,GEN,Madhubani,146471,BJP,Arun Prasad,65194,RJD,Sitaram Yadav,47413,17781,12.14
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,34,Babubarhi,GEN,Madhubani,150727,JDU,Mina Kumari,60879,RJD,Umakant Yadav,51835,9044,6.0
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,35,Bisfi,GEN,Madhubani,135804,BJP,Haribhushan Thakur,65770,RJD,Faiyaz Ahmad,57989,7781,5.73
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,36,Madhubani,GEN,Madhubani,142854,RJD,Samir Kumar Mahaseth,54284,VIP,Suman Mahaseth,49099,5185,3.63
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,37,Rajnagar,SC,Madhubani,125955,BJP,Ram Prit,64766,RJD,Ramawatar Paswan,50924,13842,10.99
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,38,Jhanjharpur,GEN,Madhubani,138396,BJP,Nitish Mishra,72616,CPI,Ram Narayan Yadav,40633,31983,23.11
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,39,Phulparas,GEN,Madhubani,149573,JDU,Sheela Kumari,61714,INC,Kripanath Pathak,52710,9004,6.02
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,40,Laukaha,GEN,Madhubani,162097,RJD,Bharat Mandal,60900,JDU,Lakshmeshwar Ray,53087,7813,4.82
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,41,Nirmali,GEN,Supaul *,153918,JDU,Aniruddha Yadav,75928,RJD,Yadubansh Yadav,39849,36079,23.44
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,42,Pipra,GEN,Supaul *,147756,JDU,Rambilash Kamat,67007,RJD,Vishwa Mohan Kumar,51360,15647,10.59
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,43,Supaul,GEN,Supaul *,143165,JDU,Bijendra Yadav,71869,INC,Minnatullah Rahmani,48433,23436,16.37
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,44,Triveniganj,SC,Supaul *,153580,JDU,Veena Bharti,68865,RJD,Santosh Kumar,66239,2626,1.71
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,45,Chhatapur,GEN,Supaul *,161308,BJP,Neeraj Kumar Singh,74830,RJD,Vipin Kumar Singh,58361,16469,10.21
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,46,Narpatganj,GEN,Araria,175906,BJP,Jai Prakash Yadav,86299,RJD,Anil Kumar Yadav,61198,25101,14.27
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,47,Raniganj,SC,Araria,154783,JDU,Achmit Rishidev,68291,RJD,Avinash Manglam,66371,1920,1.24
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,48,Forbesganj,GEN,Araria,169856,BJP,Vidya Sagar Keshri,84130,INC,Zakir Hussain Khan,67908,16222,9.55
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,49,Araria,GEN,Araria,151672,INC,Abidur Rahman,83177,JDU,Shagufta Azim,44486,38691,25.51
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,50,Jokihat,GEN,Araria,147023,AIMIM,Shahnawaz,50311,RJD,Sarfaraz Alam,44077,6234,4.24
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,51,Sikti,GEN,Araria,159227,BJP,Vijay Kumar Mandal,74710,RJD,Shatrughan Suman,62624,12086,7.59
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,52,Bahadurganj,GEN,Kishanganj,132669,AIMIM,Md. Anzar Nayeemi,66029,VIP,Lakhan Lal Pandit,31257,34772,26.21
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,53,Thakurganj,GEN,Kishanganj,151641,RJD,Saud Alam,62901,IND,Gopal Kumar Agarwal,44097,18804,12.4
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,54,Kishanganj,GEN,Kishanganj,146152,INC,Ijaharul Husain,49984,BJP,Sweety Singh,48844,1140,0.78
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,55,Kochadhaman,GEN,Kishanganj,121565,AIMIM,Md. Izhar Asfi,60114,JDU,Mujahid Alam,32920,27194,22.37
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,56,Amour,GEN,Purnia,147122,AIMIM,Akhtarul Iman,75283,JDU,Saba Zafar,33426,41857,28.45
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,57,Baisi,GEN,Purnia,144653,AIMIM,Ruknuddin Ahmad,55359,BJP,Vinod Kumar,42108,13251,9.16
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,58,Kasba,GEN,Purnia,157982,INC,Md. Afaque Alam,64962,LJP,Pradeep Kumar Das,50459,14503,9.18
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,59,Banmankhi,SC,Purnia,149274,BJP,Krishna Kumar Rishi,77234,RJD,Upendra Sharma,54350,22884,15.33
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,60,Rupauli,GEN,Purnia,164180,JDU,Bima Bharti,56675,LJP,Shankar Singh,39650,17025,10.37
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,61,Dhamdaha,GEN,Purnia,172393,JDU,Leshi Singh,83610,RJD,Dilip Kumar Yadav,54666,28944,16.79
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,62,Purnia,GEN,Purnia,155558,BJP,Vijay Kumar Khemka,82104,INC,Indu Sinha,55099,27005,17.36
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,63,Katihar,GEN,Katihar,147815,BJP,Tarkishore Prasad,71646,RJD,Ram Mahto,62526,9120,6.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,64,Kadwa,GEN,Katihar,141535,INC,Shakeel Ahmad Khan,59445,LJP,Chandra B. Thakur,32412,27033,19.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,65,Balrampur,GEN,Katihar,173727,CPIML,Mahboob Alam,88792,VIP,Barun Kumar Jha,43241,45551,26.22
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,66,Pranpur,GEN,Katihar,163084,BJP,Nisha Singh,65185,INC,Tauquir Alam,62755,2430,1.49
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,67,Manihari,ST,Katihar,148823,INC,Manohar Prasad Singh,68176,JDU,Shambhu Suman,50764,17412,11.7
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,68,Barari,GEN,Katihar,161395,JDU,Bijay Singh,72160,RJD,Neeraj Kumar,62944,9216,5.71
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,69,Korha,SC,Katihar,151540,BJP,Kavita Devi,80787,INC,Punam Paswan,58434,22353,14.75
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,70,Alamnagar,GEN,Madhepura,181826,JDU,Narendra Yadav,87585,RJD,Nabin Kumar,63075,24510,13.48
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,71,Bihariganj,GEN,Madhepura,180067,JDU,Niranjan Mehta,78563,INC,Subhashini Bundela,60521,18042,10.02
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,72,Singheshwar,SC,Madhepura,171426,RJD,Chandrahas Chaupal,77365,JDU,Ramesh Rishidev,72359,5006,2.92
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,73,Madhepura,GEN,Madhepura,180831,RJD,Chandra Shekhar,71464,JDU,Nikhil Mandal,57323,14141,7.82
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,74,Sonbarsha,SC,Saharsa,141048,JDU,Ratnesh Sada,56701,INC,Tarni Rishideo,45417,11284,8.0
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,75,Saharsa,GEN,Saharsa,179069,BJP,Alok Ranjan,81637,RJD,Lovely Anand,66130,15507,8.66
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,76,Simri Bakhtiarpur,GEN,Saharsa,155227,RJD,Yusuf Salahuddin,59731,VIP,Mukesh Sahani,58334,1397,0.9
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,77,Mahishi,GEN,Saharsa,138382,JDU,Gunjeshwar Sah,52350,RJD,Gautam Krishna,51063,1287,0.93
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,78,Kusheshwar Asthan,SC,Darbhanga,106745,JDU,Shashibhushan Hajari,42218,INC,Dr. Ashok Kumar,36571,5647,5.29
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,79,Gaura Bauram,GEN,Darbhanga,106752,VIP,Swarna Singh,44046,RJD,Afzal Ali Khan,38655,5391,5.05
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,80,Benipur,GEN,Darbhanga,126450,JDU,Binay Choudhary,47520,INC,Mithilesh Choudhary,42424,5096,4.03
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,81,Alinagar,GEN,Darbhanga,120212,VIP,Mishri Lal Yadav,46426,RJD,Binod Mishra,44070,2356,1.96
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,82,Darbhanga Rural,GEN,Darbhanga,120043,RJD,Lalit Kumar Yadav,49530,JDU,Faraz Fatmi,47897,1633,1.36
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,83,Darbhanga,GEN,Darbhanga,139924,BJP,Sanjay Saraogi,69011,RJD,Amar Nath Gami,60279,8732,6.24
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,84,Hayaghat,GEN,Darbhanga,107285,BJP,Ram Chandra Prasad,50273,RJD,Bhola Yadav,42581,7692,7.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,85,Bahadurpur,GEN,Darbhanga,136288,JDU,Madan Sahni,52471,RJD,Ramesh Choudhary,50468,2003,1.47
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,86,Keoti,GEN,Darbhanga,128302,BJP,Murari Mohan Jha,59981,RJD,Abdul Bari Siddiqui,55953,4028,3.14
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,87,Jale,GEN,Darbhanga,127414,BJP,Jibesh Kumar,65822,INC,Maskoor Usmani,49411,16411,12.88
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,88,Gaighat,GEN,Muzaffarpur,153091,RJD,Niranjan Roy,50398,JDU,Maheshwar Yadav,44014,6384,4.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,89,Aurai,GEN,Muzaffarpur,137647,BJP,Ram Surat Kumar,72031,CPIML,Md. Aftab Alam,33930,38101,27.68
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,90,Minapur,GEN,Muzaffarpur,146457,RJD,Rajeev Kumar,49078,JDU,Manoj Kumar,36395,12683,8.66
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,91,Bochaha,SC,Muzaffarpur,144343,VIP,Musafir Paswan,61519,RJD,Ramai Ram,52613,8906,6.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,92,Sakra,SC,Muzaffarpur,136370,JDU,Ashok Kumar Chodhary,54889,INC,Umesh Kumar Ram,53634,1255,0.92
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,93,Kurhani,GEN,Muzaffarpur,153337,RJD,Anil Kumar Sahni,61688,BJP,Kedar Prasad Gupta,61121,567,0.37
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,94,Muzaffarpur,GEN,Muzaffarpur,143702,INC,Bijendra Chaudhary,69206,BJP,Suresh Sharma,63861,5345,3.72
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,95,Kanti,GEN,Muzaffarpur,147140,RJD,Md. Israil Mansuri,48394,IND,Ajit Kumar,40655,7739,5.26
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,96,Baruraj,GEN,Muzaffarpur,132896,BJP,Arun Kumar Singh,65744,RJD,Nand Kumar Rai,32905,32839,24.71
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,97,Paroo,GEN,Muzaffarpur,146476,BJP,Ashok Kumar Singh,59938,IND,Shankar Prasad,48557,11381,7.77
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,98,Sahebganj,GEN,Muzaffarpur,142771,VIP,Raju Kumar Singh,63176,RJD,Ramvichar Rai,51255,11921,8.35
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,99,Baikunthpur,GEN,Gopalganj,147873,RJD,Prem Shankar Ps.,54728,BJP,Mithilesh Tiwari,45767,8961,6.06
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,100,Barauli,GEN,Gopalganj,135521,BJP,Rampravesh Rai,63085,RJD,Reyazul Haque Raju,52189,10896,8.04
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,101,Gopalganj,GEN,Gopalganj,150245,BJP,Subash Singh,65342,BSP,Anirudh Prasad,34466,30876,20.55
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,102,Kuchaikote,GEN,Gopalganj,149415,JDU,Amrendra Pandey,61544,INC,Kali Prasad Pandey,44466,17078,11.43
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,103,Bhorey,SC,Gopalganj,141334,JDU,Sunil Kumar,57240,CPIML,Jitendra Paswan,56887,353,0.25
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,104,Hathua,GEN,Gopalganj,141114,RJD,Rajesh Kumar Singh,70331,JDU,Ramsewak Singh,45566,24765,17.55
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,105,Siwan,GEN,Siwan,137830,RJD,Awadh Bihari Chaudhary,62437,BJP,Om Prakash Yadav,60824,1613,1.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,106,Ziradei,GEN,Siwan,127473,CPIML,Amarjeet Kushwaha,61327,JDU,Kamala Singh,38803,22524,17.67
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,107,Darauli,SC,Siwan,138072,CPIML,Satyadeo Ram,69727,BJP,Ramayan Manjhi,59302,10425,7.55
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,108,Raghunathpur,GEN,Siwan,122105,RJD,Harishankar Yadav,52090,LJP,Manoj Kumar Singh,38280,13810,11.31
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,109,Daraundha,GEN,Siwan,130807,BJP,Karnjeet Singh,57673,CPIML,Amarnath Yadav,48595,9078,6.94
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,110,Barharia,GEN,Siwan,135824,RJD,Bachcha Pandey,56530,JDU,Shyambahadur Singh,53718,2812,2.07
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,111,Goriakothi,GEN,Siwan,147328,BJP,Devesh Kant Singh,67270,RJD,Nutan Devi,58121,9149,6.21
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,112,Maharajganj,GEN,Siwan,131050,INC,Vijay Shanker Dubey,39407,JDU,Hem Narayan Sah,37821,1586,1.21
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,113,Ekma,GEN,Saran,121492,RJD,Srikant Yadav,42583,JDU,Sita Devi,31576,11007,9.06
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,114,Manjhi,GEN,Saran,125913,CPI(M),Dr. Satyendra Yadav,47293,IND,Rana Pratap Singh,27059,20234,16.07
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,115,Baniapur,GEN,Saran,132362,RJD,Kedar Nath Singh,51277,VIP,Virendra Kumar Ojha,29424,21853,16.51
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,116,Taraiya,GEN,Saran,118106,BJP,Janak Singh,37971,RJD,Sipahi Lal Mahto,29940,8031,6.8
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,117,Marhaura,GEN,Saran,117234,RJD,Jitendra Kumar Ray,46237,JDU,Altaf Alam,37433,8804,7.51
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,118,Chapra,GEN,Saran,134981,BJP,Dr. C. N. Gupta,60701,RJD,Randhir Kumar Singh,55275,5426,4.02
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,119,Garkha,SC,Saran,122267,RJD,Surendra Ram,57722,BJP,Gyanchand Manjhi,50851,6871,5.62
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,120,Amnour,GEN,Saran,114002,BJP,Krishan Kumar Mantoo,48211,RJD,Sunil Kumar,45407,2804,2.46
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,121,Parsa,GEN,Saran,119339,RJD,Chhote Lal Ray,52938,JDU,Chandrika Roy,39537,13401,11.23
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,122,Sonepur,GEN,Vaishali,141954,RJD,Dr. Ramanuj Prasad,61196,BJP,Vinay Kumar Singh,55618,5578,3.93
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,123,Hajipur,GEN,Vaishali,157428,BJP,Awadhesh Singh,70134,RJD,Deo Kumar Chaurasia,67678,2456,1.56
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,124,Lalganj,GEN,Vaishali,168333,BJP,Sanjay Kumar Singh,62081,INC,Rakesh Kumar,39003,23078,13.71
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,125,Vaishali,GEN,Vaishali,159260,JDU,Siddharth Patel,57270,INC,Sanjeev Singh,51186,6084,3.82
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,126,Mahua,GEN,Vaishali,136478,RJD,Mukesh Raushan,49787,JDU,Ashma Parveen,38855,10932,8.01
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,127,Rajapakar,SC,Vaishali,121476,INC,Pratima Kumari,43330,JDU,Mahendra Ram,41897,1433,1.18
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,128,Raghopur,GEN,Vaishali,157675,RJD,Tejashwi Prasad Yadav,76851,BJP,Satish Kumar,46735,30116,19.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,129,Mahnar,GEN,Vaishali,140368,RJD,Bina Singh,52413,JDU,Umesh Kushwaha,45676,6737,4.8
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,130,Patepur,SC,Vaishali,135577,BJP,Lakhendra Raushan,70703,RJD,Shiv Chandra Ram,49581,21122,15.58
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,131,Kalyanpur,SC,Samastipur,152152,JDU,Maheshwar Hazari,58518,CPIML,Ranjeet Kumar Ram,50210,8308,5.46
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,132,Warisnagar,GEN,Samastipur,160666,JDU,Ashok Kumar,57792,CPIML,Phoolbabu Singh,46127,11665,7.26
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,133,Samastipur,GEN,Samastipur,137816,RJD,Akhtarul Islam Shahin,56794,JDU,Ashwamedh Devi,52880,3914,2.84
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,134,Ujiarpur,GEN,Samastipur,154323,RJD,Alok Kumar Mehta,75325,BJP,Sheel Kumar Roy,55973,19352,12.54
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,135,Morwa,GEN,Samastipur,123848,RJD,Ranvijay Sahu,45898,JDU,Vidya Sagar Nishad,37675,8223,6.64
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,136,Sarairanjan,GEN,Samastipur,140056,JDU,Vijay Kumar Choudhary,59496,RJD,Arbind Kumar Sahni,56527,2969,2.12
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,137,Mohiuddinnagar,GEN,Samastipur,124004,BJP,Rajesh Kumar Singh,58914,RJD,Ejya Yadav,46266,12648,10.2
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,138,Bibhutipur,GEN,Samastipur,143151,CPI(M),Ajay Kumar,64418,JDU,Ram Balak Singh,29074,35344,24.69
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,139,Rosera,SC,Samastipur,150913,BJP,Birendra Kumar,72332,INC,Nagendra Kumar Vikal,42663,29669,19.66
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,140,Hasanpur,GEN,Samastipur,137680,RJD,Tej Pratap Yadav,65081,JDU,Raj Kumar Ray,48091,16990,12.34
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,141,Cheria Bariarpur,GEN,Begusarai,134739,RJD,Raj Vanshi Mahto,60929,JDU,Km. Manju Varma,24617,36312,26.95
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,142,Bachhwara,GEN,Begusarai,153306,BJP,Surendra Mehata,46314,CPI,Abdhesh Kumar Rai,45900,414,0.27
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,143,Teghra,GEN,Begusarai,145518,CPI,Ram Ratan Singh,72468,JDU,Birendra Kumar,31679,40789,28.03
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,144,Matihani,GEN,Begusarai,176234,LJP,Raj Kumar Singh,52236,JDU,Narendra Singh,51954,282,0.16
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,145,Sahebpur Kamal,GEN,Begusarai,127417,RJD,Satanand Sambuddha,52814,JDU,Shashikant Kumar,41232,11582,9.09
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,146,Begusarai,GEN,Begusarai,152281,BJP,Kundan Kumar,60395,INC,Amita Bhushan,56695,3700,2.43
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,147,Bakhri,SC,Begusarai,139963,CPI,Suryakant Paswan,61780,BJP,Ramshankar Paswan,61122,658,0.47
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,148,Alauli,SC,Khagaria,127843,RJD,Ramvriksh Sada,41792,JDU,Sadhna Devi,39337,2455,1.92
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,149,Khagaria,GEN,Khagaria,134298,INC,Chhatrapati Yadav,41821,JDU,Poonam Devi Yadav,39148,2673,1.99
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,150,Beldaur,GEN,Khagaria,156855,JDU,Panna Lal Patel,50115,INC,Chandan Kumar,45582,4533,2.89
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,151,Parbatta,GEN,Khagaria,166550,JDU,Sanjeev Kumar,69301,RJD,Digambar Pd. Tiwary,68452,849,0.51
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,152,Bihpur,GEN,Bhagalpur,138024,BJP,Kumar Shailendra,66983,RJD,Shailesh Kumar,61352,5631,4.08
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,153,Gopalpur,GEN,Bhagalpur,135229,JDU,Narendra Niraj,62733,RJD,Shailesh Kumar,42421,20312,15.02
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,154,Pirpainti,SC,Bhagalpur,152303,BJP,Lalan Kumar,73928,RJD,Ram Vilash Paswan,53169,20759,13.63
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,155,Kahalgaon,GEN,Bhagalpur,156073,BJP,Pawan Kumar Yadav,87760,INC,Shubhanand Mukesh,55188,32572,20.87
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,156,Bhagalpur,GEN,Bhagalpur,138026,INC,Ajit Sharma,55928,BJP,Rohit Pandey,54976,952,0.69
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,157,Sultanganj,GEN,Bhagalpur,145772,JDU,Lalit Narayan Mandal,62070,INC,Lalan Kumar,52216,9854,6.76
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,158,Nathnagar,GEN,Bhagalpur,144236,RJD,Ali Ashraf Siddiqui,58286,JDU,Lakshmi Kant Mandal,52560,5726,3.97
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,159,Amarpur,GEN,Banka *,136851,JDU,Jayant Raj,45339,INC,Jitendra Singh,42739,2600,1.9
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,160,Dhauraiya,SC,Banka *,133036,RJD,Bhudeo Choudhary,58350,JDU,Manish Kumar,56101,2249,1.69
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,161,Banka,GEN,Banka *,125878,BJP,Ram Narayan Mandal,55135,RJD,Javed Iqbal Ansari,41842,13293,10.56
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,162,Katoria,ST,Banka *,100506,BJP,Dr. Nikki Hembrom,47248,RJD,Sweety Hembram,43198,4050,4.03
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,163,Belhar,GEN,Banka *,141987,JDU,Manoj Yadav,57022,RJD,Ramdeo Yadav,55106,1916,1.35
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,164,Tarapur,GEN,Munger,140558,JDU,Mewa Lal Choudhary,51908,RJD,Divya Prakash,46103,5805,4.13
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,165,Munger,GEN,Munger,152964,BJP,Pranav Kumar,69966,RJD,Avinash Kumar,68819,1147,0.75
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,166,Jamalpur,GEN,Munger,135383,INC,Ajay Kumar Singh,50972,JDU,Shailesh Kumar,47019,3953,2.92
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,167,Surajgarha,GEN,Lakhisarai *,151591,RJD,Prahlad Yadav,49752,JDU,Ramanand Mandal,42097,7655,5.05
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,168,Lakhisarai,GEN,Lakhisarai *,171439,BJP,Vijay Kumar Sinha,65490,INC,Amaresh Kumar,56232,9258,5.4
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,169,Sheikhpura,GEN,Sheikhpura *,121743,RJD,Vijay Kumar,47504,JDU,Randhir Kumar Soni,42342,5162,4.24
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,170,Barbigha,GEN,Sheikhpura *,109034,JDU,Sudarshan Kumar,36188,INC,Gajanand Shahi,36079,109,0.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,171,Asthawan,GEN,Nalanda,126217,JDU,Jitendra Kumar,45123,RJD,Anil Kumar,34962,10161,8.05
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,172,Biharsharif,GEN,Nalanda,177199,BJP,Dr. Sunil Kumar,78943,RJD,Sunil Kumar,64394,14549,8.21
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,173,Rajgir,SC,Nalanda,120111,JDU,Kaushal Kishore,51143,INC,Ravi Joyti Kumar,38928,12215,10.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,174,Islampur,GEN,Nalanda,134983,RJD,Rakesh Kumar Roushan,56220,JDU,Chandra Sen Prasad,53170,3050,2.26
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,175,Hilsa,GEN,Nalanda,148712,JDU,Krishnamurari Sharan,55544,RJD,Atri Muni,55529,15,0.01
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,176,Nalanda,GEN,Nalanda,142647,JDU,Shrawon Kumar,55590,OTH,Kaushlendra Kumar,42052,13538,9.49
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,177,Harnaut,GEN,Nalanda,141702,JDU,Hari Narayan Singh,58438,LJP,Mamta Devi,34094,24344,17.18
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,178,Mokama,GEN,Patna,138011,RJD,Anant Kumar Singh,73133,JDU,Rajeev Lochan Singh,39913,33220,24.07
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,179,Barh,GEN,Patna,133334,BJP,Gyanendra Kumar Singh,43921,INC,Satyendra Bahadur,34800,9121,6.84
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,180,Bakhtiarpur,GEN,Patna,133646,RJD,Aniruddh Kumar,69723,BJP,Ranvijay Singh,53618,16105,12.05
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,181,Digha,GEN,Patna,154529,BJP,Sanjiv Chaurasia,88220,CPIML,Shashi Yadav,46312,41908,27.12
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,182,Bankipur,GEN,Patna,128968,BJP,Nitin Nabin,76155,INC,Luv Sinha,40367,35788,27.75
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,183,Kumhrar,GEN,Patna,136629,BJP,Arun Kumar Sinha,73780,RJD,Dharamendra Kumar,49788,23992,17.56
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,184,Patna Sahib,GEN,Patna,158453,BJP,Nand Kishore Yadav,82253,INC,Pravin Singh,66852,15401,9.72
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,185,Fatuha,GEN,Patna,131875,RJD,Dr. Ramanand Yadav,67085,BJP,Satyendra Singh,51932,15153,11.49
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,186,Danapur,GEN,Patna,147539,RJD,Rit Lal Ray,71468,BJP,Asha Devi,58809,12659,8.58
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,187,Maner,GEN,Patna,156142,RJD,Bhai Virendra,74074,BJP,Nikhil Anand,48185,25889,16.58
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,188,Phulwari,SC,Patna,159816,CPIML,Gopal Ravidas,69632,JDU,Arun Manjhi,59052,10580,6.62
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,189,Masaurhi,SC,Patna,168303,RJD,Rekha Devi,84505,JDU,Nutan Paswan,56904,27601,16.4
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,190,Paliganj,GEN,Patna,136742,CPIML,Sandeep Saurav,59797,JDU,Jay Vardhan Yadav,32586,27211,19.9
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,191,Bikram,GEN,Patna,155472,INC,Siddharth Saurav,74175,IND,Anil Kumar,43656,30519,19.63
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,192,Sandesh,GEN,Bhojpur,133165,RJD,Kiran Devi,68633,JDU,Vijayendra Yadav,24995,43638,32.77
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,193,Barhara,GEN,Bhojpur,131021,BJP,Raghvendra Singh,60466,RJD,Saroj Yadav,56509,3957,3.02
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,194,Arrah,GEN,Bhojpur,133853,BJP,Amrendra Pratap Singh,60301,CPIML,Quyamuddin Ansari,57784,2517,1.88
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,195,Agiaon,SC,Bhojpur,108976,CPIML,Manoj Manzil,66900,JDU,Prabhunath Prasad,29282,37618,34.52
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,196,Tarari,GEN,Bhojpur,150767,CPIML,Sudama Prasad,65629,IND,Narendra Pandey,55859,9770,6.48
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,197,Jagdishpur,GEN,Bhojpur,153687,RJD,Ram Vishun Singh,60983,LJP,Bhagwan Kushwaha,40742,20241,13.17
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,198,Shahpur,GEN,Bhojpur,131191,RJD,Rahul Tiwary,53972,IND,Shobha Devi,34792,19180,14.62
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,199,Brahampur,GEN,Buxar *,148640,RJD,Shambhu Nath Yadav,72298,LJP,Hulas Pandey,31289,41009,27.59
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,200,Buxar,GEN,Buxar *,151140,INC,Sanjay Kr. Tiwari,54985,BJP,Parshuram Chaubey,51372,3613,2.39
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,201,Dumraon,GEN,Buxar *,147028,CPIML,Ajit Kumar Singh,59928,JDU,Anjum Ara,39418,20510,13.95
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,202,Rajpur,SC,Buxar *,162636,INC,Vishwanath Ram,59785,JDU,Santosh Kumar Nirala,41114,18671,11.48
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,203,Ramgarh,GEN,Kaimur (Bhabua) *,145377,RJD,Sudhakar Singh,47102,BSP,Ambika Singh,46957,145,0.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,204,Mohania,SC,Kaimur (Bhabua) *,131917,RJD,Sangita Kumari,49917,BJP,Niranjan Ram,40090,9827,7.45
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,205,Bhabua,GEN,Kaimur (Bhabua) *,140514,RJD,Bharat Bind,46342,BJP,Rinki Rani Pandey,38248,8094,5.76
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,206,Chainpur,GEN,Rohtas,167576,BSP,Mohd. Zama Khan,77487,BJP,Brij Kishor Bind,57730,19757,11.79
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,207,Chenari,SC,Rohtas,149599,INC,Murari Gautam,61710,JDU,Lalan Paswan,46211,15499,10.36
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,208,Sasaram,GEN,Rohtas,170501,RJD,Rajesh Kumar Gupta,79351,JDU,Ashok Kumar,54185,25166,14.76
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,209,Kargahar,GEN,Rohtas,176668,INC,Santosh Kumar Mishra,54343,JDU,Bashisth Singh,50633,3710,2.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,210,Dinara,GEN,Rohtas,141902,RJD,Vijay Kumar Mandal,49623,LJP,Rajendra Singh,42755,6868,4.84
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,211,Nokha,GEN,Rohtas,137692,RJD,Anita Devi,60791,JDU,Nagendra C.,44433,16358,11.88
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,212,Dehri,GEN,Rohtas,145883,RJD,Phate Bahadur Singh,60644,BJP,Satyanarayan Singh,60206,438,0.3
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,213,Karakat,GEN,Rohtas,150766,CPIML,Arun Singh,72654,BJP,Rajeshwar Raj,56673,15981,10.6
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,214,Arwal,GEN,Jehanabad,111803,CPIML,Maha Nand Singh,52748,BJP,Dipak Kumar Sharma,37342,15406,13.78
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,215,Kurtha,GEN,Jehanabad,108399,RJD,Bagi Kumar Verma,42861,JDU,Satyadeo Singh,20878,21983,20.28
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,216,Jehanabad,GEN,Jehanabad,130504,RJD,Kumar Krishna Mohan,61376,JDU,Krishna Verma,33644,27732,21.25
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,217,Ghosi,GEN,Jehanabad,122849,CPIML,Ram Bali Yadav,60282,JDU,Rahul Kumar,46289,13993,11.39
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,218,Makhdumpur,SC,Jehanabad,106405,RJD,Satish Kumar,55341,HAMS,Devendra Kumar,37901,17440,16.39
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,219,Goh,GEN,Aurangabad,141657,RJD,Bheem Kumar Yadav,62428,BJP,Manoj Kumar,35117,27311,19.28
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,220,Obra,GEN,Aurangabad,153675,RJD,Rishi Kumar,55691,LJP,Prakash Chandra,35868,19823,12.9
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,221,Nabinagar,GEN,Aurangabad,120125,RJD,Vijay Singh,48867,JDU,Virendra Kumar Singh,33719,15148,12.61
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,222,Kutumba,SC,Aurangabad,110267,INC,Rajesh Kumar,40369,HAMS,Sharwan Bhuiya,27137,13232,12.0
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,223,Aurangabad,GEN,Aurangabad,131346,INC,Anand Shankar Singh,54207,BJP,Ramadhar Singh,52473,1734,1.32
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,224,Rafiganj,GEN,Aurangabad,139204,RJD,Md. Nehaluddin,47636,IND,Pramod Kumar Singh,40536,7100,5.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,225,Gurua,GEN,Gaya,142374,RJD,Vinay Yadav,56309,BJP,Rajiv Nandan,51055,5254,3.69
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,226,Sherghati,GEN,Gaya,127064,RJD,Manju Agrawal,45413,JDU,Vinod Prasad Yadav,33151,12262,9.65
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,227,Imamganj,SC,Gaya,128707,HAMS,Jitan Ram Manjhi,58381,RJD,Uday Choudhary,46489,11892,9.24
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,228,Barachatti,SC,Gaya,135324,HAMS,Jyoti Devi,53061,RJD,Samta Devi,48432,4629,3.42
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,229,Bodh Gaya,SC,Gaya,143957,RJD,Kumar Sarvjeet,60231,BJP,Hari Manjhi,56719,3512,2.44
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,230,Gaya Town,GEN,Gaya,121704,BJP,Prem Kumar,60718,INC,Akhauri Onkar Nath,49923,10795,8.87
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,231,Tikari,GEN,Gaya,155634,HAMS,Anil Kumar,58658,INC,Sumant Kumar,56464,2194,1.41
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,232,Belaganj,GEN,Gaya,143708,RJD,Surendra Prasad Yadav,67413,JDU,Abhay Kushwaha,47151,20262,14.1
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,233,Atri,GEN,Gaya,138068,RJD,Ajay Yadav,50464,JDU,Manorama Devi,44085,6379,4.62
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,234,Wazirganj,GEN,Gaya,144027,BJP,Birendra Singh,57942,INC,Shashi Shekhar,39564,18378,12.76
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,235,Rajauli,SC,Nawada,127573,RJD,Prakash Veer,53223,BJP,Kanhaiya Kumar,43655,9568,7.5
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,236,Hisua,GEN,Nawada,146807,INC,Nitu Kumari,73125,BJP,Anil Singh,59956,13169,8.97
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,237,Nawada,GEN,Nawada,140422,RJD,Vibha Devi Yadav,56253,IND,Sharwan Kumar,35822,20431,14.55
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,238,Gobindpur,GEN,Nawada,118077,RJD,Md. Kamran,58105,JDU,Purnima Yadav,33947,24158,20.46
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,239,Warsaliganj,GEN,Jamui *,142598,BJP,Aruna Devi,52034,INC,Satish Kumar,44519,7515,5.27
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,240,Sikandra,SC,Jamui *,122497,HAMS,Prafull Kumar Manjhi,37570,INC,Sudhir Kumar,33184,4386,3.58
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,241,Jamui,GEN,Jamui *,143685,BJP,Shreyasi Singh,63063,RJD,Vijay Prakash,30547,32516,22.63
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,242,Jhajha,GEN,Jamui *,146431,JDU,Damodar Rawat,57913,RJD,Rajendra Prasad,56654,1259,0.86
-ae-bihar-2020,AE,Bihar,2020,2020,official_winners_only,243,Chakai,GEN,Jamui *,127728,IND,Sumit Singh,30680,RJD,Savitri Devi,30284,396,0.31
+ae-bihar-2020,AE,Bihar,2020,2020,official,1,Valmiki Nagar,GEN,Pashchim Champaran,187399,JDU,Dhirendra Singh,74906,INC,Rajesh Singh,53321,21585,11.52
+ae-bihar-2020,AE,Bihar,2020,2020,official,2,Ramnagar,SC,Pashchim Champaran,186157,BJP,Bhagirathi Devi,75423,INC,Rajesh Ram,59627,15796,8.49
+ae-bihar-2020,AE,Bihar,2020,2020,official,3,Narkatiaganj,GEN,Pashchim Champaran,162968,BJP,Rashmi Varma,75484,INC,Vinay Varma,54350,21134,12.97
+ae-bihar-2020,AE,Bihar,2020,2020,official,4,Bagaha,GEN,Pashchim Champaran,178343,BJP,Ram Singh,90013,INC,Jayesh M. Singh,59993,30020,16.83
+ae-bihar-2020,AE,Bihar,2020,2020,official,5,Lauriya,GEN,Pashchim Champaran,154127,BJP,Vinay Bihari,77927,RJD,Shambhu Tiwari,48923,29004,18.82
+ae-bihar-2020,AE,Bihar,2020,2020,official,6,Nautan,GEN,Pashchim Champaran,165638,BJP,Narayan Prasad,78657,INC,Sheikh Md. Kamran,52761,25896,15.63
+ae-bihar-2020,AE,Bihar,2020,2020,official,7,Chanpatia,GEN,Pashchim Champaran,172864,BJP,Umakant Singh,83828,INC,Abhishek Ranjan,70359,13469,7.79
+ae-bihar-2020,AE,Bihar,2020,2020,official,8,Bettiah,GEN,Pashchim Champaran,157915,BJP,Renu Devi,84496,INC,Madan Tiwari,66417,18079,11.45
+ae-bihar-2020,AE,Bihar,2020,2020,official,9,Sikta,GEN,Pashchim Champaran,168055,CPIML,Birendra Gupta,49075,IND,Dilip Varma,46773,2302,1.37
+ae-bihar-2020,AE,Bihar,2020,2020,official,10,Raxaul,GEN,Purba Champaran,174799,BJP,Pramod Sinha,80979,INC,Rambabu Yadav,44056,36923,21.12
+ae-bihar-2020,AE,Bihar,2020,2020,official,11,Sugauli,GEN,Purba Champaran,168390,RJD,Shashi Singh,65267,VIP,Ramchandra Sahani,61820,3447,2.05
+ae-bihar-2020,AE,Bihar,2020,2020,official,12,Narkatia,GEN,Purba Champaran,178315,RJD,Shamim Ahmad,85562,JDU,Shyam Bihari Prasad,57771,27791,15.59
+ae-bihar-2020,AE,Bihar,2020,2020,official,13,Harsidhi,SC,Purba Champaran,167267,BJP,Krishnanandan Paswan,84615,RJD,Nagendra Kumar,68930,15685,9.38
+ae-bihar-2020,AE,Bihar,2020,2020,official,14,Govindganj,GEN,Purba Champaran,149332,BJP,Sunil Tiwari,65716,INC,Brajesh Kumar,37936,27780,18.6
+ae-bihar-2020,AE,Bihar,2020,2020,official,15,Kesaria,GEN,Purba Champaran,149796,JDU,Shalini Mishra,40219,RJD,Santosh Kushwha,30992,9227,6.16
+ae-bihar-2020,AE,Bihar,2020,2020,official,16,Kalyanpur,GEN,Purba Champaran,157670,RJD,Manoj Yadav,72819,BJP,Sachindra Singh,71626,1193,0.76
+ae-bihar-2020,AE,Bihar,2020,2020,official,17,Pipra,GEN,Purba Champaran,194157,BJP,Shyambabu Yadav,88587,CPI(M),Rajmangal Prasad,80410,8177,4.21
+ae-bihar-2020,AE,Bihar,2020,2020,official,18,Madhuban,GEN,Purba Champaran,149716,BJP,Rana Randhir,73179,RJD,Madan Prasad,67301,5878,3.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,19,Motihari,GEN,Purba Champaran,184100,BJP,Pramod Kumar,92733,RJD,Om Prakash Ch.,78088,14645,7.95
+ae-bihar-2020,AE,Bihar,2020,2020,official,20,Chiraiya,GEN,Purba Champaran,165665,BJP,Lal Babu Prasad,62904,RJD,Achchhelal Prasad,46030,16874,10.19
+ae-bihar-2020,AE,Bihar,2020,2020,official,21,Dhaka,GEN,Purba Champaran,204875,BJP,Pawan Jaiswal,99792,RJD,Faisal Rahman,89678,10114,4.94
+ae-bihar-2020,AE,Bihar,2020,2020,official,22,Sheohar,GEN,Sheohar *,167615,RJD,Chetan Anand,73143,JDU,Sharfuddin,36457,36686,21.89
+ae-bihar-2020,AE,Bihar,2020,2020,official,23,Riga,GEN,Sitamarhi,178612,BJP,Moti Lal Prasad,95226,INC,Amit Kumar,62731,32495,18.19
+ae-bihar-2020,AE,Bihar,2020,2020,official,24,Bathnaha,SC,Sitamarhi,165853,BJP,Anil Kumar,92648,INC,Sanjay Ram,45830,46818,28.23
+ae-bihar-2020,AE,Bihar,2020,2020,official,25,Parihar,GEN,Sitamarhi,169073,BJP,Gayatri Devi,73420,RJD,Ritu Jaiswal,71851,1569,0.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,26,Sursand,GEN,Sitamarhi,172317,JDU,Dilip Ray,67193,RJD,Syed Abu Dojana,58317,8876,5.15
+ae-bihar-2020,AE,Bihar,2020,2020,official,27,Bajpatti,GEN,Sitamarhi,176336,RJD,Mukesh Yadav,71483,JDU,Ranju Geeta,68779,2704,1.53
+ae-bihar-2020,AE,Bihar,2020,2020,official,28,Sitamarhi,GEN,Sitamarhi,177863,BJP,Mithilesh Kumar,90236,RJD,Sunil Kushwaha,78761,11475,6.45
+ae-bihar-2020,AE,Bihar,2020,2020,official,29,Runnisaidpur,GEN,Sitamarhi,148314,JDU,Pankaj Mishra,73205,RJD,Mangita Devi,48576,24629,16.61
+ae-bihar-2020,AE,Bihar,2020,2020,official,30,Belsand,GEN,Sitamarhi,135358,RJD,Sanjay Gupta,50001,JDU,Sunita Singh,36070,13931,10.29
+ae-bihar-2020,AE,Bihar,2020,2020,official,31,Harlakhi,GEN,Madhubani,166058,JDU,Sudhanshu Shekhar,60393,CPI,Ram Naresh Pandey,42800,17593,10.59
+ae-bihar-2020,AE,Bihar,2020,2020,official,32,Benipatti,GEN,Madhubani,154122,BJP,Vinod Jha,78862,INC,Bhawana Jha,46210,32652,21.19
+ae-bihar-2020,AE,Bihar,2020,2020,official,33,Khajauli,GEN,Madhubani,185644,BJP,Arun Prasad,83161,RJD,Sitaram Yadav,60472,22689,12.22
+ae-bihar-2020,AE,Bihar,2020,2020,official,34,Babubarhi,GEN,Madhubani,186571,JDU,Mina Kumari,77367,RJD,Umakant Yadav,65879,11488,6.16
+ae-bihar-2020,AE,Bihar,2020,2020,official,35,Bisfi,GEN,Madhubani,176254,BJP,Haribhushan Thakur,86787,RJD,Faiyaz Ahmad,76505,10282,5.83
+ae-bihar-2020,AE,Bihar,2020,2020,official,36,Madhubani,GEN,Madhubani,183558,RJD,Samir Kumar Mahaseth,71332,VIP,Suman Mahaseth,64518,6814,3.71
+ae-bihar-2020,AE,Bihar,2020,2020,official,37,Rajnagar,SC,Madhubani,169674,BJP,Ram Prit,89459,RJD,Ramawatar Paswan,70338,19121,11.27
+ae-bihar-2020,AE,Bihar,2020,2020,official,38,Jhanjharpur,GEN,Madhubani,179266,BJP,Nitish Mishra,94854,CPI,Ram Narayan Yadav,53066,41788,23.31
+ae-bihar-2020,AE,Bihar,2020,2020,official,39,Phulparas,GEN,Madhubani,178161,JDU,Sheela Kumari,75116,INC,Kripanath Pathak,64150,10966,6.16
+ae-bihar-2020,AE,Bihar,2020,2020,official,40,Laukaha,GEN,Madhubani,204520,RJD,Bharat Mandal,78523,JDU,Lakshmeshwar Ray,68446,10077,4.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,41,Nirmali,GEN,Supaul *,182613,JDU,Aniruddha Yadav,92439,RJD,Yadubansh Yadav,48517,43922,24.05
+ae-bihar-2020,AE,Bihar,2020,2020,official,42,Pipra,GEN,Supaul *,179040,JDU,Rambilash Kamat,82388,RJD,Vishwa Mohan Kumar,63143,19245,10.75
+ae-bihar-2020,AE,Bihar,2020,2020,official,43,Supaul,GEN,Supaul *,167468,JDU,Bijendra Yadav,86174,INC,Minnatullah Rahmani,58075,28099,16.78
+ae-bihar-2020,AE,Bihar,2020,2020,official,44,Triveniganj,SC,Supaul *,173662,JDU,Veena Bharti,79458,RJD,Santosh Kumar,76427,3031,1.75
+ae-bihar-2020,AE,Bihar,2020,2020,official,45,Chhatapur,GEN,Supaul *,200869,BJP,Neeraj Kumar Singh,93755,RJD,Vipin Kumar Singh,73120,20635,10.27
+ae-bihar-2020,AE,Bihar,2020,2020,official,46,Narpatganj,GEN,Araria,199700,BJP,Jai Prakash Yadav,98397,RJD,Anil Kumar Yadav,69787,28610,14.33
+ae-bihar-2020,AE,Bihar,2020,2020,official,47,Raniganj,SC,Araria,180063,JDU,Achmit Rishidev,81901,RJD,Avinash Manglam,79597,2304,1.28
+ae-bihar-2020,AE,Bihar,2020,2020,official,48,Forbesganj,GEN,Araria,203021,BJP,Vidya Sagar Keshri,102212,INC,Zakir Hussain Khan,82510,19702,9.7
+ae-bihar-2020,AE,Bihar,2020,2020,official,49,Araria,GEN,Araria,183483,INC,Abidur Rahman,103054,JDU,Shagufta Azim,55118,47936,26.13
+ae-bihar-2020,AE,Bihar,2020,2020,official,50,Jokihat,GEN,Araria,171294,AIMIM,Shahnawaz,59596,RJD,Sarfaraz Alam,52213,7383,4.31
+ae-bihar-2020,AE,Bihar,2020,2020,official,51,Sikti,GEN,Araria,176973,BJP,Vijay Kumar Mandal,84128,RJD,Shatrughan Suman,70518,13610,7.69
+ae-bihar-2020,AE,Bihar,2020,2020,official,52,Bahadurganj,GEN,Kishanganj,167761,AIMIM,Md. Anzar Nayeemi,85855,VIP,Lakhan Lal Pandit,40640,45215,26.95
+ae-bihar-2020,AE,Bihar,2020,2020,official,53,Thakurganj,GEN,Kishanganj,189652,RJD,Saud Alam,79909,IND,Gopal Kumar Agarwal,56022,23887,12.6
+ae-bihar-2020,AE,Bihar,2020,2020,official,54,Kishanganj,GEN,Kishanganj,177573,INC,Ijaharul Husain,61078,BJP,Sweety Singh,59697,1381,0.78
+ae-bihar-2020,AE,Bihar,2020,2020,official,55,Kochadhaman,GEN,Kishanganj,158615,AIMIM,Md. Izhar Asfi,79893,JDU,Mujahid Alam,43750,36143,22.79
+ae-bihar-2020,AE,Bihar,2020,2020,official,56,Amour,GEN,Purnia,179648,AIMIM,Akhtarul Iman,94459,JDU,Saba Zafar,41944,52515,29.23
+ae-bihar-2020,AE,Bihar,2020,2020,official,57,Baisi,GEN,Purnia,175745,AIMIM,Ruknuddin Ahmad,68416,BJP,Vinod Kumar,52043,16373,9.32
+ae-bihar-2020,AE,Bihar,2020,2020,official,58,Kasba,GEN,Purnia,184235,INC,Md. Afaque Alam,77410,LJP,Pradeep Kumar Das,60132,17278,9.38
+ae-bihar-2020,AE,Bihar,2020,2020,official,59,Banmankhi,SC,Purnia,175495,BJP,Krishna Kumar Rishi,93594,RJD,Upendra Sharma,65851,27743,15.81
+ae-bihar-2020,AE,Bihar,2020,2020,official,60,Rupauli,GEN,Purnia,181650,JDU,Bima Bharti,64324,LJP,Shankar Singh,44994,19330,10.64
+ae-bihar-2020,AE,Bihar,2020,2020,official,61,Dhamdaha,GEN,Purnia,198740,JDU,Leshi Singh,97057,RJD,Dilip Kumar Yadav,63463,33594,16.9
+ae-bihar-2020,AE,Bihar,2020,2020,official,62,Purnia,GEN,Purnia,184250,BJP,Vijay Kumar Khemka,97757,INC,Indu Sinha,65603,32154,17.45
+ae-bihar-2020,AE,Bihar,2020,2020,official,63,Katihar,GEN,Katihar,169767,BJP,Tarkishore Prasad,82669,RJD,Ram Mahto,72150,10519,6.2
+ae-bihar-2020,AE,Bihar,2020,2020,official,64,Kadwa,GEN,Katihar,168275,INC,Shakeel Ahmad Khan,71267,LJP,Chandra B. Thakur,38865,32402,19.26
+ae-bihar-2020,AE,Bihar,2020,2020,official,65,Balrampur,GEN,Katihar,199273,CPIML,Mahboob Alam,104489,VIP,Barun Kumar Jha,50892,53597,26.9
+ae-bihar-2020,AE,Bihar,2020,2020,official,66,Pranpur,GEN,Katihar,196919,BJP,Nisha Singh,79974,INC,Tauquir Alam,77002,2972,1.51
+ae-bihar-2020,AE,Bihar,2020,2020,official,67,Manihari,ST,Katihar,177804,INC,Manohar Prasad Singh,83032,JDU,Shambhu Suman,61823,21209,11.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,68,Barari,GEN,Katihar,179199,JDU,Bijay Singh,81752,RJD,Neeraj Kumar,71314,10438,5.82
+ae-bihar-2020,AE,Bihar,2020,2020,official,69,Korha,SC,Katihar,192496,BJP,Kavita Devi,104625,INC,Punam Paswan,75682,28943,15.04
+ae-bihar-2020,AE,Bihar,2020,2020,official,70,Alamnagar,GEN,Madhepura,208234,JDU,Narendra Yadav,102517,RJD,Nabin Kumar,73837,28680,13.77
+ae-bihar-2020,AE,Bihar,2020,2020,official,71,Bihariganj,GEN,Madhepura,185293,JDU,Niranjan Mehta,81531,INC,Subhashini Bundela,62820,18711,10.1
+ae-bihar-2020,AE,Bihar,2020,2020,official,72,Singheshwar,SC,Madhepura,186952,RJD,Chandrahas Chaupal,86181,JDU,Ramesh Rishidev,80608,5573,2.98
+ae-bihar-2020,AE,Bihar,2020,2020,official,73,Madhepura,GEN,Madhepura,203898,RJD,Chandra Shekhar,81116,JDU,Nikhil Mandal,65070,16046,7.87
+ae-bihar-2020,AE,Bihar,2020,2020,official,74,Sonbarsha,SC,Saharsa,166655,JDU,Ratnesh Sada,67678,INC,Tarni Rishideo,54212,13466,8.08
+ae-bihar-2020,AE,Bihar,2020,2020,official,75,Saharsa,GEN,Saharsa,221799,BJP,Alok Ranjan,103538,RJD,Lovely Anand,83859,19679,8.87
+ae-bihar-2020,AE,Bihar,2020,2020,official,76,Simri Bakhtiarpur,GEN,Saharsa,195293,RJD,Yusuf Salahuddin,75684,VIP,Mukesh Sahani,73925,1759,0.9
+ae-bihar-2020,AE,Bihar,2020,2020,official,77,Mahishi,GEN,Saharsa,172299,JDU,Gunjeshwar Sah,66316,RJD,Gautam Krishna,64686,1630,0.95
+ae-bihar-2020,AE,Bihar,2020,2020,official,78,Kusheshwar Asthan,SC,Darbhanga,133339,JDU,Shashibhushan Hajari,53980,INC,Dr. Ashok Kumar,46758,7222,5.42
+ae-bihar-2020,AE,Bihar,2020,2020,official,79,Gaura Bauram,GEN,Darbhanga,143530,VIP,Swarna Singh,59538,RJD,Afzal Ali Khan,52258,7280,5.07
+ae-bihar-2020,AE,Bihar,2020,2020,official,80,Benipur,GEN,Darbhanga,158807,JDU,Binay Choudhary,61416,INC,Mithilesh Choudhary,54826,6590,4.15
+ae-bihar-2020,AE,Bihar,2020,2020,official,81,Alinagar,GEN,Darbhanga,155218,VIP,Mishri Lal Yadav,61082,RJD,Binod Mishra,57981,3101,2.0
+ae-bihar-2020,AE,Bihar,2020,2020,official,82,Darbhanga Rural,GEN,Darbhanga,153411,RJD,Lalit Kumar Yadav,64929,JDU,Faraz Fatmi,62788,2141,1.4
+ae-bihar-2020,AE,Bihar,2020,2020,official,83,Darbhanga,GEN,Darbhanga,169937,BJP,Sanjay Saraogi,84144,RJD,Amar Nath Gami,73505,10639,6.26
+ae-bihar-2020,AE,Bihar,2020,2020,official,84,Hayaghat,GEN,Darbhanga,139517,BJP,Ram Chandra Prasad,67030,RJD,Bhola Yadav,56778,10252,7.35
+ae-bihar-2020,AE,Bihar,2020,2020,official,85,Bahadurpur,GEN,Darbhanga,174138,JDU,Madan Sahni,68538,RJD,Ramesh Choudhary,65909,2629,1.51
+ae-bihar-2020,AE,Bihar,2020,2020,official,86,Keoti,GEN,Darbhanga,160393,BJP,Murari Mohan Jha,76372,RJD,Abdul Bari Siddiqui,71246,5126,3.2
+ae-bihar-2020,AE,Bihar,2020,2020,official,87,Jale,GEN,Darbhanga,165548,BJP,Jibesh Kumar,87376,INC,Maskoor Usmani,65580,21796,13.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,88,Gaighat,GEN,Muzaffarpur,179336,RJD,Niranjan Roy,59778,JDU,Maheshwar Yadav,52212,7566,4.22
+ae-bihar-2020,AE,Bihar,2020,2020,official,89,Aurai,GEN,Muzaffarpur,170654,BJP,Ram Surat Kumar,90479,CPIML,Md. Aftab Alam,42613,47866,28.05
+ae-bihar-2020,AE,Bihar,2020,2020,official,90,Minapur,GEN,Muzaffarpur,177908,RJD,Rajeev Kumar,60018,JDU,Manoj Kumar,44506,15512,8.72
+ae-bihar-2020,AE,Bihar,2020,2020,official,91,Bochaha,SC,Muzaffarpur,179110,VIP,Musafir Paswan,77837,RJD,Ramai Ram,66569,11268,6.29
+ae-bihar-2020,AE,Bihar,2020,2020,official,92,Sakra,SC,Muzaffarpur,162730,JDU,Ashok Kumar Chodhary,67265,INC,Umesh Kumar Ram,65728,1537,0.94
+ae-bihar-2020,AE,Bihar,2020,2020,official,93,Kurhani,GEN,Muzaffarpur,194116,RJD,Anil Kumar Sahni,78549,BJP,Kedar Prasad Gupta,77837,712,0.37
+ae-bihar-2020,AE,Bihar,2020,2020,official,94,Muzaffarpur,GEN,Muzaffarpur,168766,INC,Bijendra Chaudhary,81871,BJP,Suresh Sharma,75545,6326,3.75
+ae-bihar-2020,AE,Bihar,2020,2020,official,95,Kanti,GEN,Muzaffarpur,194455,RJD,Md. Israil Mansuri,64458,IND,Ajit Kumar,54144,10314,5.3
+ae-bihar-2020,AE,Bihar,2020,2020,official,96,Baruraj,GEN,Muzaffarpur,171516,BJP,Arun Kumar Singh,87407,RJD,Nand Kumar Rai,43753,43654,25.45
+ae-bihar-2020,AE,Bihar,2020,2020,official,97,Paroo,GEN,Muzaffarpur,187466,BJP,Ashok Kumar Singh,77392,IND,Shankar Prasad,62694,14698,7.84
+ae-bihar-2020,AE,Bihar,2020,2020,official,98,Sahebganj,GEN,Muzaffarpur,182396,VIP,Raju Kumar Singh,81203,RJD,Ramvichar Rai,65870,15333,8.41
+ae-bihar-2020,AE,Bihar,2020,2020,official,99,Baikunthpur,GEN,Gopalganj,179099,RJD,Prem Shankar Ps.,67807,BJP,Mithilesh Tiwari,56694,11113,6.2
+ae-bihar-2020,AE,Bihar,2020,2020,official,100,Barauli,GEN,Gopalganj,175390,BJP,Rampravesh Rai,81956,RJD,Reyazul Haque Raju,67801,14155,8.07
+ae-bihar-2020,AE,Bihar,2020,2020,official,101,Gopalganj,GEN,Gopalganj,177834,BJP,Subash Singh,77791,BSP,Anirudh Prasad,41039,36752,20.67
+ae-bihar-2020,AE,Bihar,2020,2020,official,102,Kuchaikote,GEN,Gopalganj,172874,JDU,Amrendra Pandey,74359,INC,Kali Prasad Pandey,53729,20630,11.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,103,Bhorey,SC,Gopalganj,174851,JDU,Sunil Kumar,74067,CPIML,Jitendra Paswan,73605,462,0.26
+ae-bihar-2020,AE,Bihar,2020,2020,official,104,Hathua,GEN,Gopalganj,169534,RJD,Rajesh Kumar Singh,86731,JDU,Ramsewak Singh,56204,30527,18.01
+ae-bihar-2020,AE,Bihar,2020,2020,official,105,Siwan,GEN,Siwan,168103,RJD,Awadh Bihari Chaudhary,76785,BJP,Om Prakash Yadav,74812,1973,1.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,106,Ziradei,GEN,Siwan,139606,CPIML,Amarjeet Kushwaha,69442,JDU,Kamala Singh,43932,25510,18.27
+ae-bihar-2020,AE,Bihar,2020,2020,official,107,Darauli,SC,Siwan,155676,CPIML,Satyadeo Ram,81067,BJP,Ramayan Manjhi,68948,12119,7.78
+ae-bihar-2020,AE,Bihar,2020,2020,official,108,Raghunathpur,GEN,Siwan,154185,RJD,Harishankar Yadav,67757,LJP,Manoj Kumar Singh,49792,17965,11.65
+ae-bihar-2020,AE,Bihar,2020,2020,official,109,Daraundha,GEN,Siwan,157705,BJP,Karnjeet Singh,71934,CPIML,Amarnath Yadav,60614,11320,7.18
+ae-bihar-2020,AE,Bihar,2020,2020,official,110,Barharia,GEN,Siwan,168277,RJD,Bachcha Pandey,71793,JDU,Shyambahadur Singh,68234,3559,2.11
+ae-bihar-2020,AE,Bihar,2020,2020,official,111,Goriakothi,GEN,Siwan,190220,BJP,Devesh Kant Singh,87368,RJD,Nutan Devi,75477,11891,6.25
+ae-bihar-2020,AE,Bihar,2020,2020,official,112,Maharajganj,GEN,Siwan,159880,INC,Vijay Shanker Dubey,48825,JDU,Hem Narayan Sah,46849,1976,1.24
+ae-bihar-2020,AE,Bihar,2020,2020,official,113,Ekma,GEN,Saran,149152,RJD,Srikant Yadav,53875,JDU,Sita Devi,39948,13927,9.34
+ae-bihar-2020,AE,Bihar,2020,2020,official,114,Manjhi,GEN,Saran,157024,CPI(M),Dr. Satyendra Yadav,59324,IND,Rana Pratap Singh,33938,25386,16.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,115,Baniapur,GEN,Saran,163640,RJD,Kedar Nath Singh,65194,VIP,Virendra Kumar Ojha,37405,27789,16.98
+ae-bihar-2020,AE,Bihar,2020,2020,official,116,Taraiya,GEN,Saran,164956,BJP,Janak Singh,53430,RJD,Sipahi Lal Mahto,42123,11307,6.85
+ae-bihar-2020,AE,Bihar,2020,2020,official,117,Marhaura,GEN,Saran,150139,RJD,Jitendra Kumar Ray,59812,JDU,Altaf Alam,48427,11385,7.58
+ae-bihar-2020,AE,Bihar,2020,2020,official,118,Chapra,GEN,Saran,166441,BJP,Dr. C. N. Gupta,75710,RJD,Randhir Kumar Singh,68939,6771,4.07
+ae-bihar-2020,AE,Bihar,2020,2020,official,119,Garkha,SC,Saran,172796,RJD,Surendra Ram,83412,BJP,Gyanchand Manjhi,73475,9937,5.75
+ae-bihar-2020,AE,Bihar,2020,2020,official,120,Amnour,GEN,Saran,146042,BJP,Krishan Kumar Mantoo,63316,RJD,Sunil Kumar,59635,3681,2.52
+ae-bihar-2020,AE,Bihar,2020,2020,official,121,Parsa,GEN,Saran,148815,RJD,Chhote Lal Ray,68316,JDU,Chandrika Roy,51023,17293,11.62
+ae-bihar-2020,AE,Bihar,2020,2020,official,122,Sonepur,GEN,Vaishali,168350,RJD,Dr. Ramanuj Prasad,73247,BJP,Vinay Kumar Singh,66561,6686,3.97
+ae-bihar-2020,AE,Bihar,2020,2020,official,123,Hajipur,GEN,Vaishali,190288,BJP,Awadhesh Singh,85552,RJD,Deo Kumar Chaurasia,82562,2990,1.57
+ae-bihar-2020,AE,Bihar,2020,2020,official,124,Lalganj,GEN,Vaishali,190532,BJP,Sanjay Kumar Singh,70750,INC,Rakesh Kumar,44451,26299,13.8
+ae-bihar-2020,AE,Bihar,2020,2020,official,125,Vaishali,GEN,Vaishali,188918,JDU,Siddharth Patel,69780,INC,Sanjeev Singh,62367,7413,3.92
+ae-bihar-2020,AE,Bihar,2020,2020,official,126,Mahua,GEN,Vaishali,170431,RJD,Mukesh Raushan,62747,JDU,Ashma Parveen,48977,13770,8.08
+ae-bihar-2020,AE,Bihar,2020,2020,official,127,Rajapakar,SC,Vaishali,148287,INC,Pratima Kumari,54299,JDU,Mahendra Ram,52503,1796,1.21
+ae-bihar-2020,AE,Bihar,2020,2020,official,128,Raghopur,GEN,Vaishali,195395,RJD,Tejashwi Prasad Yadav,97404,BJP,Satish Kumar,59230,38174,19.54
+ae-bihar-2020,AE,Bihar,2020,2020,official,129,Mahnar,GEN,Vaishali,160793,RJD,Bina Singh,61721,JDU,Umesh Kushwaha,53774,7947,4.94
+ae-bihar-2020,AE,Bihar,2020,2020,official,130,Patepur,SC,Vaishali,163347,BJP,Lakhendra Raushan,86509,RJD,Shiv Chandra Ram,60670,25839,15.82
+ae-bihar-2020,AE,Bihar,2020,2020,official,131,Kalyanpur,SC,Samastipur,181039,JDU,Maheshwar Hazari,72279,CPIML,Ranjeet Kumar Ram,62028,10251,5.66
+ae-bihar-2020,AE,Bihar,2020,2020,official,132,Warisnagar,GEN,Samastipur,187398,JDU,Ashok Kumar,68356,CPIML,Phoolbabu Singh,54555,13801,7.36
+ae-bihar-2020,AE,Bihar,2020,2020,official,133,Samastipur,GEN,Samastipur,164403,RJD,Akhtarul Islam Shahin,68507,JDU,Ashwamedh Devi,63793,4714,2.87
+ae-bihar-2020,AE,Bihar,2020,2020,official,134,Ujiarpur,GEN,Samastipur,184677,RJD,Alok Kumar Mehta,90601,BJP,Sheel Kumar Roy,67333,23268,12.6
+ae-bihar-2020,AE,Bihar,2020,2020,official,135,Morwa,GEN,Samastipur,158969,RJD,Ranvijay Sahu,59554,JDU,Vidya Sagar Nishad,48883,10671,6.71
+ae-bihar-2020,AE,Bihar,2020,2020,official,136,Sarairanjan,GEN,Samastipur,166850,JDU,Vijay Kumar Choudhary,72666,RJD,Arbind Kumar Sahni,69042,3624,2.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,137,Mohiuddinnagar,GEN,Samastipur,147609,BJP,Rajesh Kumar Singh,70385,RJD,Ejya Yadav,55271,15114,10.24
+ae-bihar-2020,AE,Bihar,2020,2020,official,138,Bibhutipur,GEN,Samastipur,158718,CPI(M),Ajay Kumar,73822,JDU,Ram Balak Singh,33326,40496,25.51
+ae-bihar-2020,AE,Bihar,2020,2020,official,139,Rosera,SC,Samastipur,176580,BJP,Birendra Kumar,87163,INC,Nagendra Kumar Vikal,51419,35744,20.24
+ae-bihar-2020,AE,Bihar,2020,2020,official,140,Hasanpur,GEN,Samastipur,166910,RJD,Tej Pratap Yadav,80991,JDU,Raj Kumar Ray,59852,21139,12.66
+ae-bihar-2020,AE,Bihar,2020,2020,official,141,Cheria Bariarpur,GEN,Begusarai,150456,RJD,Raj Vanshi Mahto,68635,JDU,Km. Manju Varma,27738,40897,27.18
+ae-bihar-2020,AE,Bihar,2020,2020,official,142,Bachhwara,GEN,Begusarai,180247,BJP,Surendra Mehata,54738,CPI,Abdhesh Kumar Rai,54254,484,0.27
+ae-bihar-2020,AE,Bihar,2020,2020,official,143,Teghra,GEN,Begusarai,167408,CPI,Ram Ratan Singh,85229,JDU,Birendra Kumar,37250,47979,28.66
+ae-bihar-2020,AE,Bihar,2020,2020,official,144,Matihani,GEN,Begusarai,200315,LJP,Raj Kumar Singh,61364,JDU,Narendra Singh,61031,333,0.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,145,Sahebpur Kamal,GEN,Begusarai,152891,RJD,Satanand Sambuddha,64888,JDU,Shashikant Kumar,50663,14225,9.3
+ae-bihar-2020,AE,Bihar,2020,2020,official,146,Begusarai,GEN,Begusarai,186205,BJP,Kundan Kumar,74217,INC,Amita Bhushan,69663,4554,2.45
+ae-bihar-2020,AE,Bihar,2020,2020,official,147,Bakhri,SC,Begusarai,161194,CPI,Suryakant Paswan,72177,BJP,Ramshankar Paswan,71400,777,0.48
+ae-bihar-2020,AE,Bihar,2020,2020,official,148,Alauli,SC,Khagaria,141583,RJD,Ramvriksh Sada,47183,JDU,Sadhna Devi,44410,2773,1.96
+ae-bihar-2020,AE,Bihar,2020,2020,official,149,Khagaria,GEN,Khagaria,150002,INC,Chhatrapati Yadav,46980,JDU,Poonam Devi Yadav,43980,3000,2.0
+ae-bihar-2020,AE,Bihar,2020,2020,official,150,Beldaur,GEN,Khagaria,174392,JDU,Panna Lal Patel,56541,INC,Chandan Kumar,51433,5108,2.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,151,Parbatta,GEN,Khagaria,183653,JDU,Sanjeev Kumar,77226,RJD,Digambar Pd. Tiwary,76275,951,0.52
+ae-bihar-2020,AE,Bihar,2020,2020,official,152,Bihpur,GEN,Bhagalpur,147573,BJP,Kumar Shailendra,72938,RJD,Shailesh Kumar,66809,6129,4.15
+ae-bihar-2020,AE,Bihar,2020,2020,official,153,Gopalpur,GEN,Bhagalpur,158935,JDU,Narendra Niraj,75533,RJD,Shailesh Kumar,51072,24461,15.39
+ae-bihar-2020,AE,Bihar,2020,2020,official,154,Pirpainti,SC,Bhagalpur,197256,BJP,Lalan Kumar,96229,RJD,Ram Vilash Paswan,69210,27019,13.7
+ae-bihar-2020,AE,Bihar,2020,2020,official,155,Kahalgaon,GEN,Bhagalpur,203271,BJP,Pawan Kumar Yadav,115538,INC,Shubhanand Mukesh,72645,42893,21.1
+ae-bihar-2020,AE,Bihar,2020,2020,official,156,Bhagalpur,GEN,Bhagalpur,160570,INC,Ajit Sharma,65502,BJP,Rohit Pandey,64389,1113,0.69
+ae-bihar-2020,AE,Bihar,2020,2020,official,157,Sultanganj,GEN,Bhagalpur,166318,JDU,Lalit Narayan Mandal,72823,INC,Lalan Kumar,61258,11565,6.95
+ae-bihar-2020,AE,Bihar,2020,2020,official,158,Nathnagar,GEN,Bhagalpur,193863,RJD,Ali Ashraf Siddiqui,78832,JDU,Lakshmi Kant Mandal,71076,7756,4.0
+ae-bihar-2020,AE,Bihar,2020,2020,official,159,Amarpur,GEN,Banka *,160399,JDU,Jayant Raj,54308,INC,Jitendra Singh,51194,3114,1.94
+ae-bihar-2020,AE,Bihar,2020,2020,official,160,Dhauraiya,SC,Banka *,177634,RJD,Bhudeo Choudhary,79324,JDU,Manish Kumar,76264,3060,1.72
+ae-bihar-2020,AE,Bihar,2020,2020,official,161,Banka,GEN,Banka *,158187,BJP,Ram Narayan Mandal,69762,RJD,Javed Iqbal Ansari,52934,16828,10.64
+ae-bihar-2020,AE,Bihar,2020,2020,official,162,Katoria,ST,Banka *,153797,BJP,Dr. Nikki Hembrom,74785,RJD,Sweety Hembram,68364,6421,4.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,163,Belhar,GEN,Banka *,179815,JDU,Manoj Yadav,73589,RJD,Ramdeo Yadav,71116,2473,1.38
+ae-bihar-2020,AE,Bihar,2020,2020,official,164,Tarapur,GEN,Munger,173013,JDU,Mewa Lal Choudhary,64468,RJD,Divya Prakash,57243,7225,4.18
+ae-bihar-2020,AE,Bihar,2020,2020,official,165,Munger,GEN,Munger,162140,BJP,Pranav Kumar,75573,RJD,Avinash Kumar,74329,1244,0.77
+ae-bihar-2020,AE,Bihar,2020,2020,official,166,Jamalpur,GEN,Munger,149838,INC,Ajay Kumar Singh,57196,JDU,Shailesh Kumar,52764,4432,2.96
+ae-bihar-2020,AE,Bihar,2020,2020,official,167,Surajgarha,GEN,Lakhisarai *,187668,RJD,Prahlad Yadav,62306,JDU,Ramanand Mandal,52717,9589,5.11
+ae-bihar-2020,AE,Bihar,2020,2020,official,168,Lakhisarai,GEN,Lakhisarai *,192231,BJP,Vijay Kumar Sinha,74212,INC,Amaresh Kumar,63729,10483,5.45
+ae-bihar-2020,AE,Bihar,2020,2020,official,169,Sheikhpura,GEN,Sheikhpura *,141485,RJD,Vijay Kumar,56365,JDU,Randhir Kumar Soni,50249,6116,4.32
+ae-bihar-2020,AE,Bihar,2020,2020,official,170,Barbigha,GEN,Sheikhpura *,116527,JDU,Sudarshan Kumar,39878,INC,Gajanand Shahi,39765,113,0.1
+ae-bihar-2020,AE,Bihar,2020,2020,official,171,Asthawan,GEN,Nalanda,143006,JDU,Jitendra Kumar,51525,RJD,Anil Kumar,39925,11600,8.11
+ae-bihar-2020,AE,Bihar,2020,2020,official,172,Biharsharif,GEN,Nalanda,182641,BJP,Dr. Sunil Kumar,81888,RJD,Sunil Kumar,66786,15102,8.27
+ae-bihar-2020,AE,Bihar,2020,2020,official,173,Rajgir,SC,Nalanda,156316,JDU,Kaushal Kishore,67191,INC,Ravi Joyti Kumar,51143,16048,10.27
+ae-bihar-2020,AE,Bihar,2020,2020,official,174,Islampur,GEN,Nalanda,162434,RJD,Rakesh Kumar Roushan,68088,JDU,Chandra Sen Prasad,64390,3698,2.28
+ae-bihar-2020,AE,Bihar,2020,2020,official,175,Hilsa,GEN,Nalanda,164558,JDU,Krishnamurari Sharan,61848,RJD,Atri Muni,61836,12,0.01
+ae-bihar-2020,AE,Bihar,2020,2020,official,176,Nalanda,GEN,Nalanda,168236,JDU,Shrawon Kumar,66066,JTVP,Kaushlendra Kumar,49989,16077,9.56
+ae-bihar-2020,AE,Bihar,2020,2020,official,177,Harnaut,GEN,Nalanda,157309,JDU,Hari Narayan Singh,65404,LJP,Mamta Devi,38163,27241,17.32
+ae-bihar-2020,AE,Bihar,2020,2020,official,178,Mokama,GEN,Patna,144021,RJD,Anant Kumar Singh,78721,JDU,Rajeev Lochan Singh,42964,35757,24.83
+ae-bihar-2020,AE,Bihar,2020,2020,official,179,Barh,GEN,Patna,148278,BJP,Gyanendra Kumar Singh,49327,INC,Satyendra Bahadur,39087,10240,6.91
+ae-bihar-2020,AE,Bihar,2020,2020,official,180,Bakhtiarpur,GEN,Patna,167771,RJD,Aniruddh Kumar,89483,BJP,Ranvijay Singh,68811,20672,12.32
+ae-bihar-2020,AE,Bihar,2020,2020,official,181,Digha,GEN,Patna,168338,BJP,Sanjiv Chaurasia,97318,CPIML,Shashi Yadav,51084,46234,27.46
+ae-bihar-2020,AE,Bihar,2020,2020,official,182,Bankipur,GEN,Patna,139470,BJP,Nitin Nabin,83068,INC,Luv Sinha,44032,39036,27.99
+ae-bihar-2020,AE,Bihar,2020,2020,official,183,Kumhrar,GEN,Patna,149186,BJP,Arun Kumar Sinha,81400,RJD,Dharamendra Kumar,54937,26463,17.74
+ae-bihar-2020,AE,Bihar,2020,2020,official,184,Patna Sahib,GEN,Patna,184955,BJP,Nand Kishore Yadav,97692,INC,Pravin Singh,79392,18300,9.89
+ae-bihar-2020,AE,Bihar,2020,2020,official,185,Fatuha,GEN,Patna,167838,RJD,Dr. Ramanand Yadav,85769,BJP,Satyendra Singh,66399,19370,11.54
+ae-bihar-2020,AE,Bihar,2020,2020,official,186,Danapur,GEN,Patna,183248,RJD,Rit Lal Ray,89895,BJP,Asha Devi,73971,15924,8.69
+ae-bihar-2020,AE,Bihar,2020,2020,official,187,Maner,GEN,Patna,197522,RJD,Bhai Virendra,94223,BJP,Nikhil Anand,61306,32917,16.66
+ae-bihar-2020,AE,Bihar,2020,2020,official,188,Phulwari,SC,Patna,205876,CPIML,Gopal Ravidas,91124,JDU,Arun Manjhi,77267,13857,6.73
+ae-bihar-2020,AE,Bihar,2020,2020,official,189,Masaurhi,SC,Patna,192987,RJD,Rekha Devi,98696,JDU,Nutan Paswan,66469,32227,16.7
+ae-bihar-2020,AE,Bihar,2020,2020,official,190,Paliganj,GEN,Patna,153415,CPIML,Sandeep Saurav,67917,JDU,Jay Vardhan Yadav,37002,30915,20.15
+ae-bihar-2020,AE,Bihar,2020,2020,official,191,Bikram,GEN,Patna,178826,INC,Siddharth Saurav,86177,IND,Anil Kumar,50717,35460,19.83
+ae-bihar-2020,AE,Bihar,2020,2020,official,192,Sandesh,GEN,Bhojpur,151006,RJD,Kiran Devi,79599,JDU,Vijayendra Yadav,28992,50607,33.51
+ae-bihar-2020,AE,Bihar,2020,2020,official,193,Barhara,GEN,Bhojpur,162303,BJP,Raghvendra Singh,76182,RJD,Saroj Yadav,71209,4973,3.06
+ae-bihar-2020,AE,Bihar,2020,2020,official,194,Arrah,GEN,Bhojpur,156521,BJP,Amrendra Pratap Singh,71781,CPIML,Quyamuddin Ansari,68779,3002,1.92
+ae-bihar-2020,AE,Bihar,2020,2020,official,195,Agiaon,SC,Bhojpur,136829,CPIML,Manoj Manzil,86327,JDU,Prabhunath Prasad,37777,48550,35.48
+ae-bihar-2020,AE,Bihar,2020,2020,official,196,Tarari,GEN,Bhojpur,167307,CPIML,Sudama Prasad,73945,IND,Narendra Pandey,62930,11015,6.58
+ae-bihar-2020,AE,Bihar,2020,2020,official,197,Jagdishpur,GEN,Bhojpur,167118,RJD,Ram Vishun Singh,66632,LJP,Bhagwan Kushwaha,44525,22107,13.23
+ae-bihar-2020,AE,Bihar,2020,2020,official,198,Shahpur,GEN,Bhojpur,155550,RJD,Rahul Tiwary,64393,IND,Shobha Devi,41510,22883,14.71
+ae-bihar-2020,AE,Bihar,2020,2020,official,199,Brahampur,GEN,Buxar *,183103,RJD,Shambhu Nath Yadav,90176,LJP,Hulas Pandey,39035,51141,27.93
+ae-bihar-2020,AE,Bihar,2020,2020,official,200,Buxar,GEN,Buxar *,159710,INC,Sanjay Kr. Tiwari,59417,BJP,Parshuram Chaubey,55525,3892,2.44
+ae-bihar-2020,AE,Bihar,2020,2020,official,201,Dumraon,GEN,Buxar *,173099,CPIML,Ajit Kumar Singh,71320,JDU,Anjum Ara,46905,24415,14.1
+ae-bihar-2020,AE,Bihar,2020,2020,official,202,Rajpur,SC,Buxar *,181775,INC,Vishwanath Ram,67871,JDU,Santosh Kumar Nirala,46667,21204,11.66
+ae-bihar-2020,AE,Bihar,2020,2020,official,203,Ramgarh,GEN,Kaimur (Bhabua) *,177247,RJD,Sudhakar Singh,58083,BSP,Ambika Singh,57894,189,0.11
+ae-bihar-2020,AE,Bihar,2020,2020,official,204,Mohania,SC,Kaimur (Bhabua) *,157965,RJD,Sangita Kumari,61235,BJP,Niranjan Ram,49181,12054,7.63
+ae-bihar-2020,AE,Bihar,2020,2020,official,205,Bhabua,GEN,Kaimur (Bhabua) *,170863,RJD,Bharat Bind,57561,BJP,Rinki Rani Pandey,47516,10045,5.88
+ae-bihar-2020,AE,Bihar,2020,2020,official,206,Chainpur,GEN,Rohtas,205371,BSP,Mohd. Zama Khan,95245,BJP,Brij Kishor Bind,70951,24294,11.83
+ae-bihar-2020,AE,Bihar,2020,2020,official,207,Chenari,SC,Rohtas,170373,INC,Murari Gautam,71701,JDU,Lalan Paswan,53698,18003,10.57
+ae-bihar-2020,AE,Bihar,2020,2020,official,208,Sasaram,GEN,Rohtas,177900,RJD,Rajesh Kumar Gupta,83303,JDU,Ashok Kumar,56880,26423,14.85
+ae-bihar-2020,AE,Bihar,2020,2020,official,209,Kargahar,GEN,Rohtas,193589,INC,Santosh Kumar Mishra,59763,JDU,Bashisth Singh,55680,4083,2.11
+ae-bihar-2020,AE,Bihar,2020,2020,official,210,Dinara,GEN,Rohtas,168753,RJD,Vijay Kumar Mandal,59541,LJP,Rajendra Singh,51313,8228,4.88
+ae-bihar-2020,AE,Bihar,2020,2020,official,211,Nokha,GEN,Rohtas,146989,RJD,Anita Devi,65690,JDU,Nagendra C.,48018,17672,12.02
+ae-bihar-2020,AE,Bihar,2020,2020,official,212,Dehri,GEN,Rohtas,153182,RJD,Phate Bahadur Singh,64567,BJP,Satyanarayan Singh,64103,464,0.3
+ae-bihar-2020,AE,Bihar,2020,2020,official,213,Karakat,GEN,Rohtas,168617,CPIML,Arun Singh,82700,BJP,Rajeshwar Raj,64511,18189,10.79
+ae-bihar-2020,AE,Bihar,2020,2020,official,214,Arwal,GEN,Jehanabad,142368,CPIML,Maha Nand Singh,68286,BJP,Dipak Kumar Sharma,48336,19950,14.01
+ae-bihar-2020,AE,Bihar,2020,2020,official,215,Kurtha,GEN,Jehanabad,135944,RJD,Bagi Kumar Verma,54227,JDU,Satyadeo Singh,26417,27810,20.46
+ae-bihar-2020,AE,Bihar,2020,2020,official,216,Jehanabad,GEN,Jehanabad,157160,RJD,Kumar Krishna Mohan,75030,JDU,Krishna Verma,41128,33902,21.57
+ae-bihar-2020,AE,Bihar,2020,2020,official,217,Ghosi,GEN,Jehanabad,148474,CPIML,Ram Bali Yadav,74712,JDU,Rahul Kumar,57379,17333,11.67
+ae-bihar-2020,AE,Bihar,2020,2020,official,218,Makhdumpur,SC,Jehanabad,135403,RJD,Satish Kumar,71571,HAMS,Devendra Kumar,49006,22565,16.67
+ae-bihar-2020,AE,Bihar,2020,2020,official,219,Goh,GEN,Aurangabad,183065,RJD,Bheem Kumar Yadav,81410,BJP,Manoj Kumar,45792,35618,19.46
+ae-bihar-2020,AE,Bihar,2020,2020,official,220,Obra,GEN,Aurangabad,171872,RJD,Rishi Kumar,63662,LJP,Prakash Chandra,40994,22668,13.19
+ae-bihar-2020,AE,Bihar,2020,2020,official,221,Nabinagar,GEN,Aurangabad,156289,RJD,Vijay Singh,64943,JDU,Virendra Kumar Singh,44822,20121,12.87
+ae-bihar-2020,AE,Bihar,2020,2020,official,222,Kutumba,SC,Aurangabad,136239,INC,Rajesh Kumar,50822,HAMS,Sharwan Bhuiya,34169,16653,12.22
+ae-bihar-2020,AE,Bihar,2020,2020,official,223,Aurangabad,GEN,Aurangabad,167170,INC,Anand Shankar Singh,70018,BJP,Ramadhar Singh,67775,2243,1.34
+ae-bihar-2020,AE,Bihar,2020,2020,official,224,Rafiganj,GEN,Aurangabad,181863,RJD,Md. Nehaluddin,63325,IND,Pramod Kumar Singh,53896,9429,5.18
+ae-bihar-2020,AE,Bihar,2020,2020,official,225,Gurua,GEN,Gaya,177960,RJD,Vinay Yadav,70761,BJP,Rajiv Nandan,64162,6599,3.71
+ae-bihar-2020,AE,Bihar,2020,2020,official,226,Sherghati,GEN,Gaya,167752,RJD,Manju Agrawal,61804,JDU,Vinod Prasad Yadav,45114,16690,9.95
+ae-bihar-2020,AE,Bihar,2020,2020,official,227,Imamganj,SC,Gaya,168940,HAMS,Jitan Ram Manjhi,78762,RJD,Uday Choudhary,62728,16034,9.49
+ae-bihar-2020,AE,Bihar,2020,2020,official,228,Barachatti,SC,Gaya,181135,HAMS,Jyoti Devi,72491,RJD,Samta Devi,66173,6318,3.49
+ae-bihar-2020,AE,Bihar,2020,2020,official,229,Bodh Gaya,SC,Gaya,190934,RJD,Kumar Sarvjeet,80926,BJP,Hari Manjhi,76218,4708,2.47
+ae-bihar-2020,AE,Bihar,2020,2020,official,230,Gaya Town,GEN,Gaya,132678,BJP,Prem Kumar,66932,INC,Akhauri Onkar Nath,55034,11898,8.97
+ae-bihar-2020,AE,Bihar,2020,2020,official,231,Tikari,GEN,Gaya,185496,HAMS,Anil Kumar,70359,INC,Sumant Kumar,67729,2630,1.42
+ae-bihar-2020,AE,Bihar,2020,2020,official,232,Belaganj,GEN,Gaya,166836,RJD,Surendra Prasad Yadav,79708,JDU,Abhay Kushwaha,55745,23963,14.36
+ae-bihar-2020,AE,Bihar,2020,2020,official,233,Atri,GEN,Gaya,166857,RJD,Ajay Yadav,62658,JDU,Manorama Devi,54727,7931,4.75
+ae-bihar-2020,AE,Bihar,2020,2020,official,234,Wazirganj,GEN,Gaya,174241,BJP,Birendra Singh,70713,INC,Shashi Shekhar,48283,22430,12.87
+ae-bihar-2020,AE,Bihar,2020,2020,official,235,Rajauli,SC,Nawada,166547,RJD,Prakash Veer,69984,BJP,Kanhaiya Kumar,57391,12593,7.56
+ae-bihar-2020,AE,Bihar,2020,2020,official,236,Hisua,GEN,Nawada,186278,INC,Nitu Kumari,94930,BJP,Anil Singh,77839,17091,9.17
+ae-bihar-2020,AE,Bihar,2020,2020,official,237,Nawada,GEN,Nawada,177901,RJD,Vibha Devi Yadav,72435,IND,Sharwan Kumar,46125,26310,14.79
+ae-bihar-2020,AE,Bihar,2020,2020,official,238,Gobindpur,GEN,Nawada,157025,RJD,Md. Kamran,79557,JDU,Purnima Yadav,46483,33074,21.06
+ae-bihar-2020,AE,Bihar,2020,2020,official,239,Warsaliganj,GEN,Jamui *,167116,BJP,Aruna Devi,62451,INC,Satish Kumar,53421,9030,5.4
+ae-bihar-2020,AE,Bihar,2020,2020,official,240,Sikandra,SC,Jamui *,150412,HAMS,Prafull Kumar Manjhi,47061,INC,Sudhir Kumar,41556,5505,3.66
+ae-bihar-2020,AE,Bihar,2020,2020,official,241,Jamui,GEN,Jamui *,178409,BJP,Shreyasi Singh,79603,RJD,Vijay Prakash,38554,41049,23.01
+ae-bihar-2020,AE,Bihar,2020,2020,official,242,Jhajha,GEN,Jamui *,188331,JDU,Damodar Rawat,76972,RJD,Rajendra Prasad,75293,1679,0.89
+ae-bihar-2020,AE,Bihar,2020,2020,official,243,Chakai,GEN,Jamui *,183124,IND,Sumit Singh,45548,RJD,Savitri Devi,44967,581,0.32

@@ -243,8 +243,8 @@ body.embed-tally #cardMap{display:none!important}
 .tag.warn{color:var(--warn);font-weight:600}
 .verdict{font-family:var(--display);font-size:19px;font-weight:600;margin:4px 0 12px}
 .verdict .lead{color:var(--ink);box-shadow:inset 0 -.42em 0 var(--violet-soft)}
-.chamber{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);gap:20px;align-items:start}
-@media (max-width:1100px){.chamber{grid-template-columns:minmax(0,1fr)}}
+.chamber{display:grid;grid-template-columns:minmax(300px,1fr) minmax(0,max-content);gap:20px;align-items:start}
+@media (max-width:1190px){.chamber{grid-template-columns:minmax(0,1fr)}}
 .hemi svg{width:100%;height:auto;display:block}
 table{border-collapse:collapse;width:100%;font-size:14px}
 th,td{padding:6px 6px;text-align:right;border-bottom:1px solid var(--line)}
@@ -553,7 +553,7 @@ pre.code{background:var(--sunk);border-radius:8px;padding:10px 12px;overflow:aut
     <h3 data-i18n="calTitle"></h3>
     <p class="lede" data-i18n="calLede"></p>
     <div class="scns" id="calGrid"></div>
-    <p class="small"><a href="#/calendar" style="color:var(--violet);font-weight:500" data-i18n="calAll"></a></p>
+    <p class="small"><a href="#/calendar" style="color:var(--violet);font-weight:500" data-i18n="calAll"></a> &nbsp; <a href="elections/" id="calPages" style="color:var(--violet);font-weight:500" data-i18n="calPages"></a></p>
   </section>
   <section class="sec" id="whatifSec">
     <h3 data-i18n="wiTitle"></h3>
@@ -652,7 +652,7 @@ pre.code{background:var(--sunk);border-radius:8px;padding:10px 12px;overflow:aut
 </div>
 <footer class="foot">
   <nav class="footgrid" id="footlinks" aria-label="More">
-    <div><h4 data-i18n="ftExplore"></h4><a href="#/analysis" data-i18n="footAna"></a><a href="#/how" data-i18n="footHow"></a><a href="#/glossary" data-i18n="footGlossary"></a><a href="#/calendar" data-i18n="footCal"></a><a href="#/tree" data-i18n="footTree"></a><a href="#/boundaries" data-i18n="footBounds"></a></div>
+    <div><h4 data-i18n="ftExplore"></h4><a href="#/analysis" data-i18n="footAna"></a><a href="#/how" data-i18n="footHow"></a><a href="#/accuracy" data-i18n="footAcc"></a><a href="#/glossary" data-i18n="footGlossary"></a><a href="#/calendar" data-i18n="footCal"></a><a href="elections/" data-i18n="calPages"></a><a href="lok-sabha/" data-i18n="footLSpages"></a><a href="assembly/" data-i18n="footAEpages"></a><a href="#/tree" data-i18n="footTree"></a><a href="#/boundaries" data-i18n="footBounds"></a></div>
     <div><h4 data-i18n="ftSim"></h4><a href="#/rajyasabha" data-i18n="footRS"></a><a href="#/delimitation" data-i18n="footDelim"></a><a href="#/onoe" data-i18n="footOnoe"></a></div>
     <div><h4 data-i18n="ftPlay"></h4><a href="#/predict" data-i18n="footPred"></a><a href="#/live" data-i18n="footLive"></a><a href="#/quiz" data-i18n="footQuiz"></a><a href="#/guess" data-i18n="footGuess"></a><a href="#/gallery" data-i18n="footGallery"></a></div>
     <div><h4 data-i18n="ftAbout"></h4><a href="#/data" data-i18n="footData"></a><a href="#/changelog" data-i18n="footChangelog"></a><a id="ftRepo" target="_blank" rel="noopener" data-i18n="ftRepo"></a><a id="ftIssue" target="_blank" rel="noopener" data-i18n="ftIssue"></a><button class="linkbtn" id="ftDisp" data-i18n="dispBtn"></button></div>
@@ -692,8 +692,8 @@ const S = {
   kind:'LS', state:null, eid:null, next:false,
   mode:'party', method:'prop', fixNational:true, transfer:100,
   T:{}, locks:{}, regional:{}, reserved:{SC:{}, ST:{}}, overrides:{},
-  allyEdit:{}, partyEdit: store.get('partyEdit', {}),
-  ahead:0, shade:'win', sel:null, tab:'easy', mc:null, mcSig:{nat:2, reg:2, seat:4, n:1000},
+  allyEdit:{}, partyEdit: safeParties(store.get('partyEdit', {})),
+  ahead:0, shade:'win', sel:null, tab:'easy', mc:null, mcSig:{nat:5, reg:3, seat:6, n:1000},
   swing:{a:null, b:null, pts:0}, inputMode:'votes', histMode:'seats',
 };
 let E = null, U = [], RES = null;
@@ -733,6 +733,7 @@ function renderResult(){
   let badges = '';
   if(S.next) badges += `<span class="tag">${esc(t('badgeProj', {y:ent.label}))}${S.ahead>1?', '+esc(t('badgeAhead',{n:S.ahead})):''}</span> `;
   if(ent.approx) badges += `<span class="tag warn" title="${esc(E.raw.note||'')}">${esc(t('badgeRecon'))}</span> `;
+  else if(ent.est) badges += `<span class="tag" title="${esc(t('estNote'))}">${esc(t(ent.est === 1 ? 'badgeEst1' : 'badgeEst', {n: ent.est}))}</span> `;
   else if(ent.partial) badges += `<span class="tag" title="${esc(t('partialNote'))}">${esc(t('badgePartial'))}</span> `;
   badges += `<span class="tag">${esc(t('badgeSeats', {n:E.N, m:maj}))}</span>`;
   $('#badges').innerHTML = badges;
@@ -1236,18 +1237,18 @@ function paneRegion(p){
 function paneOdds(p){
   const fresh = S.mc && S.mc.sig === JSON.stringify(sigOf()), maj = Math.floor(E.N/2)+1;
   p.innerHTML = `<div class="stack">
-    <div><h3>${esc(t('oddsTitle'))}</h3><p class="hint">${esc(t('oddsHint'))}</p></div>
-    <label>${esc(t('errNat'))} <b class="num">${S.mcSig.nat}</b> ${esc(t('ptsUnit'))}<input type="range" id="sNat" min="0" max="6" step="0.5" value="${S.mcSig.nat}" style="width:100%"></label>
+    <div><h3>${esc(t('oddsTitle'))}</h3><p class="hint">${esc(t('oddsHint'))} <a href="#/accuracy">${esc(t('accLink'))}</a></p></div>
+    <label>${esc(t('errNat'))} <b class="num">${S.mcSig.nat}</b> ${esc(t('ptsUnit'))}<input type="range" id="sNat" min="0" max="10" step="0.5" value="${S.mcSig.nat}" style="width:100%"></label>
     <label>${esc(t('errReg'))} <b class="num">${S.mcSig.reg}</b> ${esc(t('ptsUnit'))}<input type="range" id="sReg" min="0" max="6" step="0.5" value="${S.mcSig.reg}" style="width:100%"></label>
     <label>${esc(t('errSeat'))} <b class="num">${S.mcSig.seat}</b> ${esc(t('ptsUnit'))}<input type="range" id="sSeat" min="0" max="10" step="0.5" value="${S.mcSig.seat}" style="width:100%"></label>
     <label>${esc(t('runs'))} <select id="sN">${[200,500,1000,2000].map(n=>`<option ${n===S.mcSig.n?'selected':''}>${n}</option>`).join('')}</select></label>
     <button class="btn primary" id="goMC">${esc(t('runN',{n:S.mcSig.n}))}</button>
     <div id="mcOut">${S.mc ? mcHTML(fresh, maj) : ''}</div>
   </div>`;
-  const bind = (id, key) => { const el = $(id); el.oninput = () => { S.mcSig[key] = +el.value; el.parentElement.querySelector('b').textContent = el.value; }; };
+  const bind = (id, key) => { const el = $(id); el.oninput = () => { S.mcSig[key] = +el.value; el.parentElement.querySelector('b').textContent = el.value; }; el.onchange = () => { if(S.mc) $('#mcOut').innerHTML = mcHTML(S.mc.sig === JSON.stringify(sigOf()), maj); }; };
   bind('#sNat','nat'); bind('#sReg','reg'); bind('#sSeat','seat');
   $('#sN').onchange = e => { S.mcSig.n = +e.target.value; $('#goMC').textContent = t('runN',{n:S.mcSig.n}); };
-  $('#goMC').onclick = async () => { const b = $('#goMC'); b.disabled = true; await runMC(f => b.textContent = t('running',{n:Math.round(f*100)})); b.disabled = false; renderResult(); renderPane(); };
+  $('#goMC').onclick = async () => { const b = $('#goMC'); b.disabled = true; await runMC(f => { if(b.isConnected) b.textContent = t('running',{n:Math.round(f*100)}); }); b.disabled = false; renderResult(); renderPane(); };
 }
 function mcHTML(fresh, maj){
   const ks = U.map((g,k)=>k).filter(k=>S.mc.units[k] && S.mc.units[k].hi > 0).sort((a,b)=>S.mc.units[b].med - S.mc.units[a].med);
@@ -1305,8 +1306,9 @@ async function copy(text, msg){
   try{ await navigator.clipboard.writeText(text); toast(msg); }
   catch(e){ modal(`<h3>${esc(t('copyThis'))}</h3><p class="small">${esc(t('copyBlocked'))}</p><textarea style="min-height:200px">${esc(text)}</textarea><div class="row" style="margin-top:8px"><button class="btn" data-close>${esc(t('close'))}</button></div>`); const ta = document.querySelector('.modal textarea'); ta.focus(); ta.select(); }
 }
-async function applyScenario(s){
-  if(!s || !s.eid){ toast(t('badCode')); return; }
+async function applyScenario(raw){
+  const s = safeScenario(raw);   // links and codes can hold anything
+  if(!s){ toast(t('badCode')); return; }
   const ent = INDEX.elections.find(e=>e.id===s.eid); if(!ent){ toast(t('noElection')); return; }
   Object.assign(S, {kind:ent.kind, state:ent.state, eid:s.eid, next:!!s.next, ahead:s.ahead||(s.next?1:0), mode:s.mode||'party', method:s.method||'prop', allyEdit:s.allyEdit||{}, transfer:s.transfer||100, fixNational:s.fixNational!==false, lab:s.lab||null, wave:s.wave||'none', real:s.real||null});
   if(s.partyEdit){ S.partyEdit = s.partyEdit; store.set('partyEdit', S.partyEdit); }
@@ -1360,7 +1362,7 @@ async function choose(kind, state, value){
 }
 
 // ---------- views ----------
-function showHome(){ $('#seatview').hidden = true; $('#pageview').hidden = true; document.title = 'Janadesh'; if(location.hash.startsWith('#/seat/')) history.replaceState(null, '', location.pathname); $('#home').hidden = false; $('#app').hidden = true; $('#appPick').hidden = true; $('#homeBtn').hidden = true; $('#tabbar').hidden = true; closeSheet(); document.body.classList.remove('inapp'); window.scrollTo(0,0); }
+function showHome(){ $('#seatview').hidden = true; $('#pageview').hidden = true; document.title = 'Janadesh'; if(location.hash.startsWith('#/seat/')) window.history.replaceState(null, '', location.pathname); $('#home').hidden = false; $('#app').hidden = true; $('#appPick').hidden = true; $('#homeBtn').hidden = true; $('#tabbar').hidden = true; closeSheet(); document.body.classList.remove('inapp'); window.scrollTo(0,0); }
 function showApp(){ $('#seatview').hidden = true; $('#pageview').hidden = true; $('#home').hidden = true; $('#app').hidden = false; $('#appPick').hidden = false; $('#homeBtn').hidden = false; $('#tabbar').hidden = false; document.body.classList.add('inapp'); setPTab('result'); window.scrollTo(0,0); }
 async function openSim(kind, state, value, preferAlly){ showApp(); $('#title').innerHTML = `<span class="loading"><i></i>${esc(t('loading'))}</span>`; await choose(kind, state, value);
   if(preferAlly && S.mode !== 'alliance' && new Set(Object.values(E.raw.alliances||{})).size >= 2){ S.mode = 'alliance'; rebuild(); } }

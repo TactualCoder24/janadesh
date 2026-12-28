@@ -1,0 +1,33 @@
+/* Styles of the static pages written by make_pages.py (elections/, lok-sabha/, assembly/). Colours follow build/template.html. */
+:root{--bg:#fff;--sunk:#F2F3F5;--ink:#141414;--muted:#5D6068;--line:#E2E3E6;--link:#4A2577;--act:#1F4FA8;--warn:#9A5800;color-scheme:light}
+:root[data-theme="dark"]{--bg:#101216;--sunk:#1F232B;--ink:#ECEEF1;--muted:#A5AAB5;--line:#2D323B;--link:#B994EC;--act:#3E73D6;--warn:#E3A24A;color-scheme:dark}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#101216;--sunk:#1F232B;--ink:#ECEEF1;--muted:#A5AAB5;--line:#2D323B;--link:#B994EC;--act:#3E73D6;--warn:#E3A24A;color-scheme:dark}}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Hind","Segoe UI",system-ui,sans-serif}
+.w{max-width:960px;margin:0 auto;padding:0 16px 40px}
+h1,h2{font-family:"Anek Latin","Anek Devanagari","Segoe UI",system-ui,sans-serif;line-height:1.12;text-wrap:balance}
+h1{font-size:clamp(30px,5.4vw,46px);font-weight:800;margin:18px 0 10px}
+h2{font-size:23px;margin:34px 0 8px;padding-top:14px;border-top:3px solid var(--ink)}
+a{color:var(--link)}
+:focus-visible{outline:2px solid var(--link);outline-offset:2px}
+header{display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;padding:14px 0;border-bottom:1px solid var(--line)}
+header a{display:inline-block;padding:4px 0;color:var(--ink);text-decoration:none}
+header a:hover{text-decoration:underline}
+header .b{font:800 23px "Anek Latin","Anek Devanagari","Segoe UI",sans-serif;margin-right:auto}
+.crumb,.s{font-size:14px;color:var(--muted)}
+.crumb{margin:14px 0 0}
+.lede{font-size:18px;max-width:64ch;margin:0 0 16px}
+.sim{border-left:4px solid var(--warn);padding:2px 0 2px 12px;font-size:14px;color:var(--muted)}
+.go{display:inline-block;background:var(--act);color:#fff;text-decoration:none;font-weight:600;padding:11px 18px;border-radius:8px;margin:4px 10px 10px 0}
+.go.alt{background:none;color:var(--ink);box-shadow:inset 0 0 0 1px var(--muted)}
+.tw{overflow-x:auto}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{text-align:left;padding:8px 10px 8px 0;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:13.5px;color:var(--muted);font-weight:600}
+.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+i.p{display:inline-block;width:11px;height:11px;border-radius:3px;margin-right:7px}
+.bar{display:flex;height:16px;border-radius:4px;overflow:hidden;margin:12px 0 4px}
+.bar i{display:block}
+.cols{columns:210px;column-gap:24px;list-style:none;padding:0}
+.cols li{padding:4px 0;break-inside:avoid}
+footer{margin-top:40px;border-top:1px solid var(--line);padding-top:12px;font-size:14px;color:var(--muted)}

@@ -24,5 +24,5 @@ Party codes are explained by `parties` in each JSON file. Independents are one e
 
 ## Sources
 
-DataMeet india-election-data; gitcheckoutnikhil/india-elections-data; data-analytics.github.io; spfrantz/vidhan-sabha-2017-scraper and vidhan-sabha-2018; azadecon/assembly_elections_2023; Wikipedia election pages (official winners for 39 assembly elections, names).
+DataMeet india-election-data; gitcheckoutnikhil/india-elections-data; data-analytics.github.io; spfrantz/vidhan-sabha-2017-scraper and vidhan-sabha-2018; azadecon/assembly_elections_2023; sameerumralkar/india-lok-sabha-results (every candidate of 37 recent assembly elections, from Election Commission reports); Wikipedia election pages (names, and the winners of Gujarat 2012 and Arunachal Pradesh 2014).
 The compilation here (name matching, repairs, reconstructed seats) is free to use with credit to Janadesh.
