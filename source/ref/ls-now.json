@@ -1,11 +1,11 @@
 {
  "v": 1,
- "asof": "2026-10-12",
+ "asof": "2026-12-02",
  "source": "Wikipedia, Lok Sabha: Membership by party",
  "alliances": {
   "NDA": 319,
-  "INDIA": 184,
-  "Unaligned": 38
+  "INDIA": 183,
+  "Unaligned": 37
  },
  "groups": [
   [
@@ -14,30 +14,30 @@
   ],
   [
    "INDIA",
-   181
+   180
   ],
   [
    "IND",
-   4
+   6
   ],
   [
    "OTH",
-   37
+   34
   ],
   [
    "VAC",
-   2
+   4
   ]
  ],
  "vacant": {
-  "n": 2,
-  "seats": "Basirhat Shillong"
+  "n": 4,
+  "seats": "Basirhat Shillong Srinagar Tamluk"
  },
  "parties": [
   {
    "alliance": "NDA",
    "party": "BJP",
-   "n": 241,
+   "n": 240,
    "leader": "Narendra Modi ( Leader of the House )"
   },
   {
@@ -111,6 +111,12 @@
    "party": "HAM(S)",
    "n": 1,
    "leader": "Jitan Ram Manjhi"
+  },
+  {
+   "alliance": "NDA",
+   "party": "SAD",
+   "n": 1,
+   "leader": "Harsimrat Kaur Badal"
   },
   {
    "alliance": "NDA",
@@ -192,12 +198,6 @@
   },
   {
    "alliance": "INDIA",
-   "party": "JKNC",
-   "n": 2,
-   "leader": "Mian Altaf Ahmed"
-  },
-  {
-   "alliance": "INDIA",
    "party": "VCK",
    "n": 2,
    "leader": "Thol. Thirumavalavan"
@@ -207,6 +207,12 @@
    "party": "BAP",
    "n": 1,
    "leader": "Rajkumar Roat"
+  },
+  {
+   "alliance": "INDIA",
+   "party": "JKNC",
+   "n": 1,
+   "leader": "Mian Altaf Ahmed Larvi"
   },
   {
    "alliance": "INDIA",
@@ -253,14 +259,14 @@
   {
    "alliance": "Unaligned",
    "party": "AAP",
-   "n": 3,
+   "n": 2,
    "leader": "Gurmeet Singh Meet Hayer"
   },
   {
    "alliance": "Unaligned",
    "party": "AD (WPD)",
-   "n": 2,
-   "leader": "Sarabjeet Singh Khalsa"
+   "n": 1,
+   "leader": "Amritpal Singh"
   },
   {
    "alliance": "Unaligned",
@@ -282,12 +288,6 @@
   },
   {
    "alliance": "Unaligned",
-   "party": "SAD",
-   "n": 1,
-   "leader": "Harsimrat Kaur Badal"
-  },
-  {
-   "alliance": "Unaligned",
    "party": "UPPL",
    "n": 1,
    "leader": "Joyanta Basumatary"
@@ -301,8 +301,8 @@
   {
    "alliance": "Unaligned",
    "party": "IND",
-   "n": 1,
-   "leader": "Umeshbhai Patel"
+   "n": 3,
+   "leader": "Umeshbhai Patel Sarabjeet Singh Khalsa Malwinder Singh Kang"
   }
  ]
 }

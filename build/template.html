@@ -736,6 +736,7 @@ function renderResult(){
   else if(ent.est) badges += `<span class="tag" title="${esc(t('estNote'))}">${esc(t(ent.est === 1 ? 'badgeEst1' : 'badgeEst', {n: ent.est}))}</span> `;
   else if(ent.partial) badges += `<span class="tag" title="${esc(t('partialNote'))}">${esc(t('badgePartial'))}</span> `;
   badges += `<span class="tag">${esc(t('badgeSeats', {n:E.N, m:maj}))}</span>`;
+  if(S.mode === 'alliance' && allyNowOn()) badges += ` <span class="tag" title="${esc(allyNowText())}">${esc(t('badgeAllyNow', {d: allyNowDate()}))}</span>`;
   $('#badges').innerHTML = badges;
   const lc = RES.counts[lead], ld = lc - U[lead].baseSeats;
   const chg = ld ? `<span class="small">${esc(t('chg', {d:(ld>0?'+':'')+ld, b:U[lead].baseSeats}))}</span>` : '';
@@ -1263,7 +1264,7 @@ function mcHTML(fresh, maj){
 function paneParties(p){
   const codes = E.parties.filter(c=>c!=='OTH'), ally = alliancesOf(), names = [...new Set(Object.values(ally))];
   p.innerHTML = `<div class="stack">
-    <div><h3>${esc(t('partiesTitle'))}</h3><p class="hint">${esc(t('partiesHint'))}</p></div>
+    <div><h3>${esc(t('partiesTitle'))}</h3><p class="hint">${esc(t('partiesHint'))}</p>${allyNowBox()}</div>
     <div class="row"><input class="inp" id="newAlly" placeholder="${esc(t('newAlly'))}" aria-label="${esc(t('newAlly'))}"><button class="btn small" id="addAlly">${esc(t('add'))}</button></div>
     <datalist id="allyList">${names.map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
     <div class="tw"><table class="ptab"><thead><tr><th>${esc(t('thParty'))}</th><th>${esc(t('colour'))}</th><th>${esc(t('alliance'))}</th></tr></thead><tbody>
@@ -1277,7 +1278,8 @@ function paneParties(p){
   p.querySelectorAll('[data-col]').forEach(i => i.onchange = () => { const c = i.dataset.col; S.partyEdit[c] = Object.assign({}, S.partyEdit[c], {c: i.value}); store.set('partyEdit', S.partyEdit); rebuild(true); });
   p.querySelectorAll('[data-ally]').forEach(i => i.onchange = () => { S.allyEdit[i.dataset.ally] = i.value.trim(); if(S.mode==='alliance') S.T={}; rebuild(true); });
   $('#addAlly').onclick = () => { const v = $('#newAlly').value.trim(); if(!v) return; $('#allyList').insertAdjacentHTML('beforeend', `<option value="${esc(v)}">`); toast(t('allyAdded',{a:v})); $('#newAlly').value=''; };
-  $('#resetParties').onclick = () => { S.partyEdit = {}; S.allyEdit = {}; store.set('partyEdit', {}); rebuild(true); };
+  $('#resetParties').onclick = () => { S.partyEdit = {}; S.allyEdit = todayAllies(); store.set('partyEdit', {}); rebuild(true); };
+  const an = $('#allyNow'); if(an) an.onchange = () => { Object.keys(todayAllies()).forEach(k => delete S.allyEdit[k]); if(an.checked) Object.assign(S.allyEdit, todayAllies()); if(S.mode === 'alliance') S.T = {}; rebuild(S.mode !== 'alliance'); };
 }
 function scenario(){ return {v:1, eid:S.eid, next:S.next, ahead:S.ahead, mode:S.mode, method:S.method, T:S.T, locks:S.locks, regional:S.regional, reserved:S.reserved, overrides:S.overrides, allyEdit:S.allyEdit, partyEdit:S.partyEdit, transfer:S.transfer, fixNational:S.fixNational, pool:!!S.pool, swing:S.swing, lab:S.lab, wave:S.wave, real:S.real}; }
 function paneSave(p){
@@ -1339,7 +1341,8 @@ async function load(keepState){
   warmMap(entry());   // the map downloads while the election data does
   E = prepare((await bundle(entry().file)).find(e=>e.id===S.eid));
   E.prev = await loadPrev(E.raw);
-  if(!keepState){ S.pollScn = null; S.whatIf = null; S.lab = null; S.T = {}; S.locks = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.allyEdit = {}; S.pool = false; S.sel = null; S.mc = null; S.swing = {a:null,b:null,pts:0}; }
+  await allyToday();
+  if(!keepState){ S.pollScn = null; S.whatIf = null; S.lab = null; S.T = {}; S.locks = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.allyEdit = todayAllies(); S.pool = false; S.sel = null; S.mc = null; S.swing = {a:null,b:null,pts:0}; }
   mapCache = {key:null}; resetZoom();
   buildUnits(); E.names = null; setTimeout(loadNames, 1500);   // names only matter once a seat is opened: let the map and result come first
   $('#detail').hidden = true;

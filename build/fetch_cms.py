@@ -4,11 +4,11 @@ Reads the "List of chief ministers of <state>" pages on Wikipedia (cached in dl/
 
   python build/fetch_cms.py
 """
-import os, re, sys, json, time, urllib.request, urllib.parse, urllib.error
+import os, re, sys, json, datetime
 from bs4 import BeautifulSoup
+import wiki
 HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
-CACHE = os.path.join(ROOT, 'dl', 'wiki'); os.makedirs(CACHE, exist_ok=True)
 D = os.path.join(ROOT, 'source', 'data')
 TITLE = {'Jammu & Kashmir': 'Jammu and Kashmir', 'Punjab': 'Punjab, India', 'Dadra & Nagar Haveli and Daman & Diu': None}
 FULL = {'Punjab': 'Chief Minister of Punjab, India', 'Andhra Pradesh': 'Chief Minister of Andhra Pradesh'}
@@ -18,22 +18,7 @@ DATE = re.compile(r'^(\d{1,2}) ([A-Z][a-z]+) (\d{4})$')
 def slug(s): return re.sub(r'[^a-z0-9]+', '-', s.lower()).strip('-')
 
 def fetch(state):
-    f = os.path.join(CACHE, 'cm-' + slug(state) + '.json')
-    if not os.path.exists(f):
-        title = FULL.get(state) or 'List of chief ministers of ' + TITLE.get(state, state)
-        url = 'https://en.wikipedia.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&redirects=1&page=' + urllib.parse.quote(title.replace(' ', '_'))
-        req = urllib.request.Request(url, headers={'User-Agent': 'janadesh-build/1.0 (https://github.com/TactualCoder24/janadesh)'})
-        for attempt in range(6):
-            try:
-                data = urllib.request.urlopen(req, timeout=90).read(); break
-            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
-                if getattr(e, 'code', 0) not in (0, 429, 500, 502, 503): raise
-                time.sleep(10 * (attempt + 1))
-        else:
-            raise RuntimeError('rate limited')
-        open(f, 'wb').write(data); time.sleep(2.5)
-    j = json.load(open(f, encoding='utf-8'))
-    return j['parse']['text'] if 'parse' in j else ''
+    return wiki.page(FULL.get(state) or 'List of chief ministers of ' + TITLE.get(state, state), 'cm-' + slug(state))
 
 def txt(c):
     for sup in c.find_all(['sup', 'style']): sup.decompose()
@@ -107,13 +92,13 @@ def main():
         try:
             terms = parse(fetch(st))
         except Exception as e:
-            print('FAIL', st, e); continue
+            sys.exit(f'{st} failed: {e}')
         for c in terms:   # typo on the source page
             if st == 'Punjab' and c['name'].startswith('Gurmukh Singh Musafir') and c['from'].startswith('1866'): c['from'] = '1966' + c['from'][4:]
         terms.sort(key=lambda x: x['from'])
         res[st] = terms
         print(f"{st}: {len(terms)} terms; first {terms[0]['name'] if terms else '-'} {terms[0]['from'] if terms else ''}; last {terms[-1]['name'] if terms else '-'} {terms[-1]['from'] if terms else ''} {terms[-1]['party'] if terms else ''}")
-    json.dump({'v': 1, 'source': 'Wikipedia, List of chief ministers of each state', 'states': res}, open(os.path.join(ROOT, 'source', 'ref', 'cms.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
+    json.dump({'v': 1, 'source': 'Wikipedia, List of chief ministers of each state', 'states': res}, open(os.path.join(wiki.REF, 'cms.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
     print('cms.json:', len(res), 'states')
 
 if __name__ == '__main__':

@@ -20,7 +20,7 @@ FEATURED = '2027'
 DIRS = ['elections', 'assembly', 'lok-sabha', 'hi']
 rd = lambda p: json.load(open(os.path.join(SRC, p), encoding='utf-8'))
 
-INDEX = rd('data/index.json'); META = INDEX['parties']; CAL = rd('ref/calendar.json')
+INDEX = rd('data/index.json'); META = INDEX['parties']; CAL = rd('ref/calendar.json'); NOW = rd('ref/alliances-now.json')
 EL = sorted(INDEX['elections'], key=lambda e: (e['year'], e['label']))
 i18n = open(os.path.join(HERE, 'i18n.js'), encoding='utf-8').read()
 def js_map(name):
@@ -150,10 +150,10 @@ def near_links(order, s, paths, k):
 
 HI = {'t': '{s} विधानसभा चुनाव {y}', 'exp': 'संभावित समय: <b>{w}</b>। तारीख़ का ऐलान निर्वाचन आयोग करता है; {d} तक घोषित नहीं हुई थी।', 'date': 'मतदान: <b>{w}</b>।', 'seats': 'सदन में {n} सीटें हैं और बहुमत के लिए {m} चाहिए।',
       'last': '{y} में {p} ने {n} सीटें जीतीं।', 'go': '{y} का सिम्युलेशन करें', 'prev': '{y} का नतीजा', 'party': 'दल', 'won': 'सीटें', 'votes': 'वोट', 'share': 'वोट %', 'close': '{y} की सबसे कांटे की सीटें',
-      'closes': 'इन {n} सीटों पर जीत का अंतर सबसे कम था। कुल {k} सीटें 5% से कम अंतर से तय हुईं।', 'seat': 'सीट', 'win': 'विजेता', 'ru': 'दूसरे स्थान पर', 'mar': 'अंतर (वोट)', 'hist': 'पिछले चुनाव', 'yr': 'साल', 'big': 'सबसे बड़ा दल', 'all': 'सभी सीटें', 'q': 'सीट के पन्ने पर पूरा नतीजा (अंग्रेज़ी में)', 'up': 'आने वाले चुनाव'}
+      'ally': 'आज के गठबंधन', 'closes': 'इन {n} सीटों पर जीत का अंतर सबसे कम था। कुल {k} सीटें 5% से कम अंतर से तय हुईं।', 'seat': 'सीट', 'win': 'विजेता', 'ru': 'दूसरे स्थान पर', 'mar': 'अंतर (वोट)', 'hist': 'पिछले चुनाव', 'yr': 'साल', 'big': 'सबसे बड़ा दल', 'all': 'सभी सीटें', 'q': 'सीट के पन्ने पर पूरा नतीजा (अंग्रेज़ी में)', 'up': 'आने वाले चुनाव'}
 EN = {'t': '{s} assembly election {y}', 'exp': 'Expected <b>{w}</b>. The Election Commission sets the date and had not announced it as of {d}.', 'date': 'Polling: <b>{w}</b>.', 'seats': 'The house has {n} seats, so a majority needs {m}.',
       'last': 'In {y} the largest party was the {p} with {n} seats.', 'go': 'Simulate {y}', 'prev': '{y} result', 'party': 'Party', 'won': 'Seats', 'votes': 'Votes', 'share': 'Vote share', 'close': 'Closest seats in {y}',
-      'closes': 'The {n} seats won by the smallest margins. In all, {k} seats were decided by less than 5% of the votes.', 'seat': 'Seat', 'win': 'Winner', 'ru': 'Runner-up', 'mar': 'Margin (votes)', 'hist': 'Past elections', 'yr': 'Year', 'big': 'Largest party', 'all': 'All seats', 'q': 'Each seat has its own page with the full result.', 'up': 'Upcoming elections'}
+      'ally': 'Alliances today', 'closes': 'The {n} seats won by the smallest margins. In all, {k} seats were decided by less than 5% of the votes.', 'seat': 'Seat', 'win': 'Winner', 'ru': 'Runner-up', 'mar': 'Margin (votes)', 'hist': 'Past elections', 'yr': 'Year', 'big': 'Largest party', 'all': 'All seats', 'q': 'Each seat has its own page with the full result.', 'up': 'Upcoming elections'}
 def asof(lang):
     y, m, d = CAL['asof'].split('-'); return f'{int(d)} {MONTHS[lang][int(m) - 1]} {y}'
 
@@ -170,8 +170,9 @@ def election_page(it, lang):
     hist = ''
     for e2, s2 in reversed(past[-6:]):
         c2, _, _ = tally(s2, e2); hist += f'<tr><td>{esc(e2["label"])}</td><td>{party(c2.most_common(1)[0][0], lang)}</td><td class="n">{c2.most_common(1)[0][1]} / {len(s2)}</td></tr>'
+    al = NOW['elections'].get(e['id'])
     body = f'''<p class="lede">{when} {X['seats'].format(n=n, m=n // 2 + 1)} {esc(X['last'].format(y=e['label'], p=pn(top[0]), n=top[1]))}</p>
-<p><a class="go" href="~/#/sim/{f}">{X['go'].format(y=year)}</a><a class="go alt" href="~/assembly/{slug(st)}/">{X['all']}</a></p>
+<p><a class="go" href="~/#/sim/{f}">{X['go'].format(y=year)}</a><a class="go alt" href="~/assembly/{slug(st)}/">{X['all']}</a></p>{f"<h2>{X['ally']}</h2><p>{esc(al[lang])}</p>" if al else ''}
 <h2>{X['prev'].format(y=esc(e['label']))}</h2>{bar(c, n)}<div class="tw"><table><thead><tr><th>{X['party']}</th><th class="n">{X['won']}</th><th class="n">{X['votes']}</th><th class="n">{X['share']}</th></tr></thead><tbody>{rows}</tbody></table></div>
 <h2>{X['close'].format(y=esc(e['label']))}</h2><p>{X['closes'].format(n=m, k=k5)}</p><div class="tw"><table><thead><tr><th>{X['seat']}</th><th>{X['win']}</th><th>{X['ru']}</th><th class="n">{X['mar']}</th></tr></thead><tbody>{cl}</tbody></table></div>
 <h2>{X['hist']}</h2><div class="tw"><table><thead><tr><th>{X['yr']}</th><th>{X['big']}</th><th class="n">{X['won']}</th></tr></thead><tbody>{hist}</tbody></table></div>

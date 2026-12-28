@@ -5,12 +5,12 @@ Reads the Wikipedia tables "By-elections to the 18th Lok Sabha" and the by-elect
 
   python build/fetch_bypolls.py
 """
-import os, re, sys, json, time, urllib.request, urllib.parse, urllib.error
+import os, re, sys, json, datetime
 from bs4 import BeautifulSoup
+import wiki
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
 import parties as P
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
-CACHE = os.path.join(ROOT, 'dl', 'wiki'); os.makedirs(CACHE, exist_ok=True)
 SINCE = '2024-06-04'   # the 18th Lok Sabha result
 FROM = '2014-05-16'    # the 16th Lok Sabha result: how far back the history goes
 TERMS = [('2014-05-16', 16), ('2019-05-23', 17), ('2024-06-04', 18)]
@@ -19,20 +19,7 @@ STATE = {'Jammu & Kashmir': 'Jammu & Kashmir', 'Jammu and Kashmir': 'Jammu & Kas
 REASON = re.compile(r'^(Died|Death|Resign|Disqualif|Elected|Vacat|Expel|Convict|Appoint|Join|Cancel|Nominat|Contested|Unseated|Seat vacated|Unknown|Removed|Withdrew|Sentenced)', re.I)
 
 def fetch(title):
-    f = os.path.join(CACHE, 'bp-' + re.sub(r'[^a-z0-9]+', '-', title.lower()) + '.json')
-    if not os.path.exists(f):
-        url = 'https://en.wikipedia.org/w/api.php?action=parse&prop=text&format=json&formatversion=2&redirects=1&page=' + urllib.parse.quote(title.replace(' ', '_'))
-        req = urllib.request.Request(url, headers={'User-Agent': 'janadesh-build/1.0 (https://github.com/TactualCoder24/janadesh)'})
-        for attempt in range(6):
-            try:
-                data = urllib.request.urlopen(req, timeout=120).read(); break
-            except (urllib.error.HTTPError, urllib.error.URLError, TimeoutError) as e:
-                if getattr(e, 'code', 0) not in (0, 429, 500, 502, 503): raise
-                time.sleep(10 * (attempt + 1))
-        else:
-            raise RuntimeError('rate limited')
-        open(f, 'wb').write(data); time.sleep(2.5)
-    return json.load(open(f, encoding='utf-8'))['parse']['text']
+    return wiki.page(title, 'bp-' + re.sub(r'[^a-z0-9]+', '-', title.lower()))
 
 def txt(c):
     for sup in c.find_all(['sup', 'style']): sup.decompose()
@@ -157,13 +144,13 @@ def parse_old(html):
 def main():
     items = []
     try: items += parse_ls(fetch('By-elections to the 18th Lok Sabha'))
-    except Exception as e: print('LS failed', e)
-    for y in range(2014, 2027):
+    except Exception as e: sys.exit(f'LS failed: {e}')
+    for y in range(datetime.date.today().year - 1 if os.environ.get('JANADESH_RECENT') else 2014, datetime.date.today().year + 1):
         try:
             h = fetch(f'{y} elections in India')
             items += parse_assembly(h, y) if y >= 2024 else []
             items += parse_old(h)
-        except Exception as e: print(y, 'failed', e)
+        except Exception as e: sys.exit(f'{y} failed: {e}')   # a half-read list would drop by-elections
     items = [i for i in items if i['date'] >= FROM]
     seen = set(); uniq = []
     for i in sorted(items, key=lambda x: (x['date'], x['state'], x['seat'])):
@@ -173,8 +160,8 @@ def main():
     for i in uniq:
         i['term'] = term(i['date'])
         i['changed'] = bool(i['prevParty'] and i['winParty'] and i['prevParty'] != i['winParty'])
-    json.dump({'v': 2, 'since': SINCE, 'from': FROM, 'source': 'Wikipedia, By-elections to the 18th Lok Sabha and the by-election tables of the 2014 to 2026 elections in India', 'items': uniq},
-              open(os.path.join(ROOT, 'source', 'ref', 'bypolls.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
+    json.dump({'v': 2, 'since': SINCE, 'from': FROM, 'source': 'Wikipedia, By-elections to the 18th Lok Sabha and the by-election tables of the 2014 to %d elections in India' % datetime.date.today().year, 'items': uniq},
+              open(os.path.join(wiki.REF, 'bypolls.json'), 'w', encoding='utf-8'), separators=(',', ':'), ensure_ascii=False)
     print('by-elections:', len(uniq), '; LS', sum(1 for i in uniq if i['kind'] == 'LS'), '; changed hands', sum(1 for i in uniq if i['changed']))
     for i in uniq[:6] + uniq[-4:]: print(' ', i['date'], i['kind'], i['state'], '|', i['seat'], '|', i['prevParty'], '->', i['winParty'], '|', i['winner'])
 

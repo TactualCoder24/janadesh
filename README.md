@@ -90,6 +90,16 @@ The tests run the page's own engine in Node (`build/engine-node.mjs`). Run the b
 
 Data fixes go into `build/seat_overrides/` and are checked against official party tallies before release.
 
+## Daily data update
+
+`.github/workflows/update-data.yml` runs `build/update_data.py` every morning. It compares the sitting Lok Sabha, the Rajya Sabha, by-elections and chief ministers with Wikipedia.
+
+- A small change that was already on the page 24 hours earlier is built, tested and pushed to `main`. History is never rewritten.
+- A large change, a page it cannot read, a party that switched alliance and an election date that seems to be announced each open an issue. To accept a large change, run the workflow by hand and choose it under "Accept a large change".
+- `source/ref/alliances-now.json` (who is with whom today) and `source/ref/calendar.json` (election dates) are only edited by hand.
+
+Try it locally with `pip install beautifulsoup4 lxml` and `python build/update_data.py --out dl/update`; it writes to `source/ref/`.
+
 ## Logo
 
 The `logo/` folder has the mark (a horseshoe of seats with the violet indelible-ink stroke at its centre) as SVG and PNG: `janadesh-icon` for avatars, `janadesh-favicon` for small sizes, `janadesh-logo` and `janadesh-logo-dark` for headers, and `janadesh-social.png` (1280 x 640) for the GitHub social preview. Text in the SVGs is converted to outlines, so no fonts are needed. Fonts used: Anek Latin and Anek Devanagari (SIL Open Font License).

@@ -24,7 +24,7 @@
 <link rel="apple-touch-icon" href="logo/janadesh-icon.png">
 <script>try{var th=JSON.parse(localStorage.getItem('janadesh:theme'));if(th==='dark'||th==='light')document.documentElement.setAttribute('data-theme',th);if(JSON.parse(localStorage.getItem('janadesh:cvd')))document.documentElement.setAttribute('data-cvd','1')}catch(e){}</script>
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A//www.w3.org/2000/svg%22%20viewBox%3D%220%200%20512%20512%22%20width%3D%22512%22%20height%3D%22512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22116%22%20fill%3D%22%23141414%22/%3E%3Ccircle%20cx%3D%22149.60%22%20cy%3D%22360.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22180.76%22%20cy%3D%22284.76%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22331.24%22%20cy%3D%22284.76%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22362.40%22%20cy%3D%22360.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22107.80%22%20cy%3D%22360.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22127.66%22%20cy%3D%22285.90%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22181.90%22%20cy%3D%22231.66%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22256.00%22%20cy%3D%22211.80%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22330.10%22%20cy%3D%22231.66%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22384.34%22%20cy%3D%22285.90%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22404.20%22%20cy%3D%22360.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2266.00%22%20cy%3D%22360.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%2280.46%22%20cy%3D%22287.29%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22121.65%22%20cy%3D%22225.65%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22183.29%22%20cy%3D%22184.46%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22256.00%22%20cy%3D%22170.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22328.71%22%20cy%3D%22184.46%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22390.35%22%20cy%3D%22225.65%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22431.54%22%20cy%3D%22287.29%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Ccircle%20cx%3D%22446.00%22%20cy%3D%22360.00%22%20r%3D%2216.15%22%20fill%3D%22%23fff%22/%3E%3Crect%20x%3D%22237.95%22%20y%3D%22265.00%22%20width%3D%2236.10%22%20height%3D%22111.15%22%20rx%3D%2218.05%22%20fill%3D%22%238E5BD0%22/%3E%3C/svg%3E">
-<link rel="preload" href="source/data/index.json?v=20261229005311" as="fetch" crossorigin>
+<link rel="preload" href="source/data/index.json?v=20261229012714" as="fetch" crossorigin>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anek+Latin:wdth,wght@75..125,400..800&family=Hind:wght@400;500;600&family=Anek+Devanagari:wght@500;700;800&display=swap">
@@ -955,7 +955,7 @@ function fromEmbedded(u){
   return JSON.parse(pako.ungzip(a, {to:'string'}));
 }
 const BASE = 'source/';
-const BUILD = '20261229005311', JSON_INFLIGHT = new Map();
+const BUILD = '20261229012714', JSON_INFLIGHT = new Map();
 // one request per file however many parts of the page ask for it, and a build number in the address so files can be cached for a long time
 function getJSON(u){ const e = fromEmbedded(u); if(e) return Promise.resolve(e); if(JSON_INFLIGHT.has(u)) return JSON_INFLIGHT.get(u);
   const p = fetch(BASE + u + (BUILD ? '?v=' + BUILD : '')).then(r => { if(!r.ok) throw new Error(u + ' ' + r.status); return r.json(); }); JSON_INFLIGHT.set(u, p); p.catch(() => JSON_INFLIGHT.delete(u)); return p; }
@@ -1369,6 +1369,7 @@ function renderResult(){
   else if(ent.est) badges += `<span class="tag" title="${esc(t('estNote'))}">${esc(t(ent.est === 1 ? 'badgeEst1' : 'badgeEst', {n: ent.est}))}</span> `;
   else if(ent.partial) badges += `<span class="tag" title="${esc(t('partialNote'))}">${esc(t('badgePartial'))}</span> `;
   badges += `<span class="tag">${esc(t('badgeSeats', {n:E.N, m:maj}))}</span>`;
+  if(S.mode === 'alliance' && allyNowOn()) badges += ` <span class="tag" title="${esc(allyNowText())}">${esc(t('badgeAllyNow', {d: allyNowDate()}))}</span>`;
   $('#badges').innerHTML = badges;
   const lc = RES.counts[lead], ld = lc - U[lead].baseSeats;
   const chg = ld ? `<span class="small">${esc(t('chg', {d:(ld>0?'+':'')+ld, b:U[lead].baseSeats}))}</span>` : '';
@@ -1896,7 +1897,7 @@ function mcHTML(fresh, maj){
 function paneParties(p){
   const codes = E.parties.filter(c=>c!=='OTH'), ally = alliancesOf(), names = [...new Set(Object.values(ally))];
   p.innerHTML = `<div class="stack">
-    <div><h3>${esc(t('partiesTitle'))}</h3><p class="hint">${esc(t('partiesHint'))}</p></div>
+    <div><h3>${esc(t('partiesTitle'))}</h3><p class="hint">${esc(t('partiesHint'))}</p>${allyNowBox()}</div>
     <div class="row"><input class="inp" id="newAlly" placeholder="${esc(t('newAlly'))}" aria-label="${esc(t('newAlly'))}"><button class="btn small" id="addAlly">${esc(t('add'))}</button></div>
     <datalist id="allyList">${names.map(n=>`<option value="${esc(n)}">`).join('')}</datalist>
     <div class="tw"><table class="ptab"><thead><tr><th>${esc(t('thParty'))}</th><th>${esc(t('colour'))}</th><th>${esc(t('alliance'))}</th></tr></thead><tbody>
@@ -1910,7 +1911,8 @@ function paneParties(p){
   p.querySelectorAll('[data-col]').forEach(i => i.onchange = () => { const c = i.dataset.col; S.partyEdit[c] = Object.assign({}, S.partyEdit[c], {c: i.value}); store.set('partyEdit', S.partyEdit); rebuild(true); });
   p.querySelectorAll('[data-ally]').forEach(i => i.onchange = () => { S.allyEdit[i.dataset.ally] = i.value.trim(); if(S.mode==='alliance') S.T={}; rebuild(true); });
   $('#addAlly').onclick = () => { const v = $('#newAlly').value.trim(); if(!v) return; $('#allyList').insertAdjacentHTML('beforeend', `<option value="${esc(v)}">`); toast(t('allyAdded',{a:v})); $('#newAlly').value=''; };
-  $('#resetParties').onclick = () => { S.partyEdit = {}; S.allyEdit = {}; store.set('partyEdit', {}); rebuild(true); };
+  $('#resetParties').onclick = () => { S.partyEdit = {}; S.allyEdit = todayAllies(); store.set('partyEdit', {}); rebuild(true); };
+  const an = $('#allyNow'); if(an) an.onchange = () => { Object.keys(todayAllies()).forEach(k => delete S.allyEdit[k]); if(an.checked) Object.assign(S.allyEdit, todayAllies()); if(S.mode === 'alliance') S.T = {}; rebuild(S.mode !== 'alliance'); };
 }
 function scenario(){ return {v:1, eid:S.eid, next:S.next, ahead:S.ahead, mode:S.mode, method:S.method, T:S.T, locks:S.locks, regional:S.regional, reserved:S.reserved, overrides:S.overrides, allyEdit:S.allyEdit, partyEdit:S.partyEdit, transfer:S.transfer, fixNational:S.fixNational, pool:!!S.pool, swing:S.swing, lab:S.lab, wave:S.wave, real:S.real}; }
 function paneSave(p){
@@ -1972,7 +1974,8 @@ async function load(keepState){
   warmMap(entry());   // the map downloads while the election data does
   E = prepare((await bundle(entry().file)).find(e=>e.id===S.eid));
   E.prev = await loadPrev(E.raw);
-  if(!keepState){ S.pollScn = null; S.whatIf = null; S.lab = null; S.T = {}; S.locks = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.allyEdit = {}; S.pool = false; S.sel = null; S.mc = null; S.swing = {a:null,b:null,pts:0}; }
+  await allyToday();
+  if(!keepState){ S.pollScn = null; S.whatIf = null; S.lab = null; S.T = {}; S.locks = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.allyEdit = todayAllies(); S.pool = false; S.sel = null; S.mc = null; S.swing = {a:null,b:null,pts:0}; }
   mapCache = {key:null}; resetZoom();
   buildUnits(); E.names = null; setTimeout(loadNames, 1500);   // names only matter once a seat is opened: let the map and result come first
   $('#detail').hidden = true;
@@ -2212,6 +2215,23 @@ function zoomToSeat(i){
   z.addEventListener('pointerup', up); z.addEventListener('pointercancel', up);
   z.addEventListener('click', e => { if(moved){ e.stopPropagation(); e.preventDefault(); } }, true);
 })();
+
+
+// ======== feature: 015-allies-now.js ========
+// Alliances as they stand today (source/ref/alliances-now.json). They apply when the next election is simulated and on the pages about today;
+// past elections keep the alliances people voted on.
+addI18n('en', {badgeAllyNow: 'Alliances as of {d}', allyNowOn: 'Use today\'s alliances ({d})'});
+addI18n('hi', {badgeAllyNow: 'गठबंधन {d} के अनुसार', allyNowOn: 'आज के गठबंधन इस्तेमाल करें ({d})'});
+let ALLYNOW = null;
+async function allyToday(){ if(!ALLYNOW){ try{ ALLYNOW = await getJSON('ref/alliances-now.json'); }catch(e){ return {elections: {}}; } } return ALLYNOW; }   // not kept when it fails, so the next load tries again
+const allyNowEntry = () => (S.next && ALLYNOW && ALLYNOW.elections[S.eid]) || null;
+function todayAllies(){ const e = allyNowEntry(); return e ? Object.assign({}, e.ally) : {}; }
+function allyNowOn(){ const e = allyNowEntry(); return !!e && Object.keys(e.ally).every(k => S.allyEdit[k] === e.ally[k]); }
+function allyNowText(){ const e = allyNowEntry(); return e ? L2(e.en, e.hi) : ''; }
+function allyNowDate(){ return new Date(ALLYNOW.asof + 'T00:00:00').toLocaleDateString(LANG === 'hi' ? 'hi-IN' : 'en-IN', {day: 'numeric', month: 'long', year: 'numeric'}); }
+function allyNowBox(){ return allyNowEntry() ? `<label class="row"><input type="checkbox" id="allyNow" ${allyNowOn() ? 'checked' : ''}> <b>${esc(t('allyNowOn', {d: allyNowDate()}))}</b></label><p class="hint" style="margin:0">${esc(allyNowText())}</p>` : ''; }
+// alliances of an election with today's changes
+async function alliesTodayOf(raw){ const n = (await allyToday()).elections[raw.id], a = Object.assign({}, raw.alliances, n && n.ally); for(const k in a) if(!a[k]) delete a[k]; return a; }
 
 
 // ======== feature: 020-report.js ========
@@ -3212,6 +3232,8 @@ PAGES.set('glossary', async box => {
 
 // ---------- Changelog (#58) ----------
 const CHANGES = [
+  ['2026-12-29', 'data', 'Alliances as they stand today', 'आज के गठबंधन', 'The next elections now start from today\'s alliances: the Akali Dal with the BJP in Punjab, the RLD and SBSP with the BJP in Uttar Pradesh, and the DMK and AAP outside the INDIA bloc. Past elections keep the alliances of their time, and the Parties tab can switch back.', 'अगले चुनाव अब आज के गठबंधनों से शुरू होते हैं: पंजाब में अकाली दल भाजपा के साथ, उत्तर प्रदेश में रालोद और सुभासपा भाजपा के साथ, और डीएमके व आप इंडिया गठबंधन से बाहर। पिछले चुनावों में उस समय के गठबंधन ही रहते हैं, और दल टैब से पुराने गठबंधन वापस लाए जा सकते हैं।'],
+  ['2026-12-29', 'feature', 'Daily data check', 'डेटा की रोज़ जाँच', 'Members of the Lok Sabha and Rajya Sabha, by-elections and chief ministers are compared with Wikipedia every day. Small changes that have stood for a day are published by themselves; anything large waits for a person.', 'लोकसभा और राज्यसभा के सदस्य, उपचुनाव और मुख्यमंत्री रोज़ विकिपीडिया से मिलाए जाते हैं। एक दिन से टिके छोटे बदलाव अपने आप प्रकाशित होते हैं; बड़े बदलाव किसी व्यक्ति की जाँच का इंतज़ार करते हैं।'],
   ['2026-12-29', 'fix', 'Alliance seat totals match the real result', 'गठबंधन की सीटें असली नतीजे के बराबर', 'Where partners stood against each other, their votes were added as if they had one candidate, so Lok Sabha 2024 opened with 286 NDA seats instead of 293. Such partners now stay apart, and a new switch in the Vote share tab unites them.', 'जहाँ सहयोगी एक-दूसरे के खिलाफ़ लड़े थे वहाँ उनके वोट ऐसे जोड़े जाते थे जैसे उनका एक ही उम्मीदवार हो, इसलिए लोकसभा 2024 में एनडीए की 293 की जगह 286 सीटें दिखती थीं। अब ऐसे सहयोगी अलग रहते हैं, और वोट हिस्सा टैब में उन्हें एक करने का नया विकल्प है।'],
   ['2026-12-29', 'data', 'Every party\'s official votes in 37 more elections', '37 और चुनावों में हर दल के आधिकारिक वोट', 'Recent assembly elections such as Maharashtra 2024, Bihar 2025 and West Bengal 2026 had estimated votes for smaller parties. They now use every candidate from the Election Commission reports. Only Gujarat 2012 and Arunachal Pradesh 2014 are still estimated, plus a few seats that are missing from the reports.', 'महाराष्ट्र 2024, बिहार 2025 और पश्चिम बंगाल 2026 जैसे हालिया चुनावों में छोटे दलों के वोट अनुमानित थे। अब उनमें निर्वाचन आयोग की रिपोर्टों से हर उम्मीदवार के वोट हैं। सिर्फ़ गुजरात 2012, अरुणाचल प्रदेश 2014 और रिपोर्टों में न मिली कुछ सीटें अब भी अनुमानित हैं।'],
   ['2026-12-29', 'feature', 'Pages for the 2027 elections and for seats', '2027 के चुनावों और सीटों के पन्ने', 'Seven states due to vote in 2027 have their own page in English and Hindi, and every Lok Sabha seat, every assembly and the seats of those seven states have pages that can be found from a search engine.', '2027 में चुनाव वाले सात राज्यों के अपने पन्ने हैं, अंग्रेज़ी और हिंदी में। हर लोकसभा सीट, हर विधानसभा और इन सात राज्यों की सीटों के भी पन्ने हैं जो खोज इंजन से मिल सकते हैं।'],
@@ -4135,11 +4157,11 @@ registerTool({id: 'votesys', label: 'toolVS', sub: 'vsSub', live: true, key: () 
 // ======== feature: 230-onoe.js ========
 // One Nation One Election (#29): one national swing between two sides applied to the Lok Sabha and every assembly at once (page #/onoe).
 addI18n('en', {
-  footOnoe: 'One Nation One Election', onoeTitle: 'One Nation One Election', onoeSub: 'Imagine the Lok Sabha and every assembly voting on the same day, with the whole country swinging the same way. Move votes from one side to the other and see who would rule where. Each state starts from its latest assembly result.', onoeNote: 'The sides come from the 2024 Lok Sabha alliances: a party that was in neither is counted as "others". The same number of points is moved in every state, which real voters would not do: it is a thought experiment, not a forecast.',
+  footOnoe: 'One Nation One Election', onoeTitle: 'One Nation One Election', onoeSub: 'Imagine the Lok Sabha and every assembly voting on the same day, with the whole country swinging the same way. Move votes from one side to the other and see who would rule where. Each state starts from its latest assembly result.', onoeNote: 'The sides are the 2024 Lok Sabha alliances with the changes since then: a party that was in neither is counted as "others". The same number of points is moved in every state, which real voters would not do: it is a thought experiment, not a forecast.',
   onoeSideA: 'Side that gains', onoeSideB: 'Side that loses', onoeSwing: 'Swing: {v} points', onoeRun: 'Counting…', onoeLS: 'Lok Sabha', onoeRules: '{s} would rule {n} of {m} states and territories', onoeNowRules: 'today: {n}', onoeTable: 'State by state', onoeNow: 'Largest party today', onoeThen: 'With the swing', onoeHung: 'No majority', onoeSeats: 'Seats', onoeLSres: 'Lok Sabha with this swing', onoeOthers: 'Others', onoeMapT: 'Who would rule where', onoeMajOf: '{a} / {b} / {o}',
 });
 addI18n('hi', {
-  footOnoe: 'एक देश एक चुनाव', onoeTitle: 'एक देश एक चुनाव', onoeSub: 'सोचिए लोकसभा और हर विधानसभा एक ही दिन वोट डालें, और पूरा देश एक ही तरफ़ खिसके। वोट एक पक्ष से दूसरे को खिसकाइए और देखिए कहाँ कौन राज करता। हर राज्य अपने सबसे ताज़ा विधानसभा नतीजे से शुरू होता है।', onoeNote: 'पक्ष 2024 की लोकसभा के गठबंधनों से लिए गए हैं: जो दल दोनों में नहीं था वह "अन्य" गिना गया। हर राज्य में बराबर अंक खिसकाए गए हैं, जो असली मतदाता नहीं करेंगे: यह सोच-प्रयोग है, पूर्वानुमान नहीं।',
+  footOnoe: 'एक देश एक चुनाव', onoeTitle: 'एक देश एक चुनाव', onoeSub: 'सोचिए लोकसभा और हर विधानसभा एक ही दिन वोट डालें, और पूरा देश एक ही तरफ़ खिसके। वोट एक पक्ष से दूसरे को खिसकाइए और देखिए कहाँ कौन राज करता। हर राज्य अपने सबसे ताज़ा विधानसभा नतीजे से शुरू होता है।', onoeNote: 'पक्ष 2024 की लोकसभा के गठबंधन हैं, तब से हुए बदलावों के साथ: जो दल दोनों में नहीं था वह "अन्य" गिना गया। हर राज्य में बराबर अंक खिसकाए गए हैं, जो असली मतदाता नहीं करेंगे: यह सोच-प्रयोग है, पूर्वानुमान नहीं।',
   onoeSideA: 'जो पक्ष बढ़ता है', onoeSideB: 'जो पक्ष घटता है', onoeSwing: 'स्विंग: {v} अंक', onoeRun: 'गिनती हो रही है…', onoeLS: 'लोकसभा', onoeRules: '{m} राज्यों और केंद्रशासित प्रदेशों में से {n} में {s} का राज होता', onoeNowRules: 'आज: {n}', onoeTable: 'राज्य दर राज्य', onoeNow: 'आज सबसे बड़ा दल', onoeThen: 'स्विंग के साथ', onoeHung: 'बहुमत नहीं', onoeSeats: 'सीटें', onoeLSres: 'इस स्विंग के साथ लोकसभा', onoeOthers: 'अन्य', onoeMapT: 'कहाँ कौन राज करता', onoeMajOf: '{a} / {b} / {o}',
 });
 // run one election through the engine without touching what is on screen
@@ -4163,7 +4185,7 @@ PAGES.set('onoe', async box => {
   const latest = new Map(); ix.filter(e => e.kind === 'AE').forEach(e => { const l = latest.get(e.state); if(!l || e.year > l.year || (e.year === l.year && e.label > l.label)) latest.set(e.state, e); });
   const lsEnt = ix.filter(e => e.kind === 'LS').sort((a, b) => b.year - a.year)[0];
   box.innerHTML = `<article class="page" style="max-width:1100px"><h2>${esc(t('onoeTitle'))}</h2><p class="lede">${esc(t('onoeSub'))}</p><p class="small">${esc(t('onoeNote'))}</p><div id="onoeBody"><span class="loading"><i></i>${esc(t('onoeRun'))}</span></div></article>`;
-  const ls = await bundle('ls'), lsRaw = ls.find(e => e.id === lsEnt.id), alli = lsRaw.alliances || {};
+  const ls = await bundle('ls'), lsRaw = ls.find(e => e.id === lsEnt.id), alli = await alliesTodayOf(lsRaw);
   const raws = []; for(const [st, ent] of latest){ const b = await bundle(ent.file); raws.push({st, ent, raw: b.find(e => e.id === ent.id)}); }
   const sides = [...new Set(Object.values(alli))].filter(a => lsRaw.seats.some(s => s[4].length && alli[lsRaw.parties[s[4][0]]] === a)).sort((a, b) => lsRaw.seats.filter(s => s[4].length && alli[lsRaw.parties[s[4][0]]] === b).length - lsRaw.seats.filter(s => s[4].length && alli[lsRaw.parties[s[4][0]]] === a).length).slice(0, 2);
   const state = {A: sides[0] || 'NDA', B: sides[1] || 'INDIA', pts: S.onoePts != null ? S.onoePts : 3};
@@ -4260,12 +4282,12 @@ PAGES.set('delimitation', async box => {
 // Electoral college: elected MPs (Lok Sabha and Rajya Sabha) and MLAs, with the 1971-census vote value per MLA.
 addI18n('en', {
   footRS: 'Rajya Sabha and President', rsTitle: 'Rajya Sabha and the Presidency', rsSub: 'The Rajya Sabha is elected by the state assemblies, a third of it every two years. This page refills every seat whose term ends by the year you pick, using each state\'s latest assembly result, and then counts the votes of the electoral college that elects the President.',
-  rsNote: 'Simplified. A batch of seats goes to the sides in proportion to their MLAs (Droop quota, parties voting as blocs). Sides follow the Wikipedia Rajya Sabha party table; parties outside it follow the 2024 Lok Sabha alliances. Nine small states with one seat each, and any seat shown as vacant, are not tracked by term. A swing moves the same points in every assembly and in the Lok Sabha.',
+  rsNote: 'Simplified. A batch of seats goes to the sides in proportion to their MLAs (Droop quota, parties voting as blocs). Sides follow the Wikipedia Rajya Sabha party table; parties outside it follow the 2024 Lok Sabha alliances, with the changes since then. Nine small states with one seat each, and any seat shown as vacant, are not tracked by term. A swing moves the same points in every assembly and in the Lok Sabha.',
   rsSwing: 'Swing {a} to {b}: {v} points', rsYear: 'Seats ending by', rsNom: 'Nominated members side with', rsNomGov: 'the NDA (the government)', rsNomNone: 'nobody (leave out)', rsNow: 'Rajya Sabha now', rsProj: 'Rajya Sabha after the batches ending by {y}', rsMaj: 'Majority of {n}: {m}', rsElectoral: 'The electoral college for President', rsVotes: '{s}: {v} votes, {p}% of {t}', rsNeed: 'Majority needs {m}. {s} {r} {n} {w}.', rsShort: 'is short by', rsAhead: 'is ahead by', rsMP: 'MP vote value: {v}', rsLS: 'Lok Sabha', rsRS: 'Rajya Sabha', rsMLA: 'MLAs', rsByState: 'Rajya Sabha seats and MLAs by state', rsSeatsNow: 'RS now', rsSeatsThen: 'RS projected', rsMLAs: 'MLAs', rsVal: 'Vote value', rsOthers: 'Others', rsLine: 'NDA {a} · INDIA {b} · others {c}', rsWiki: 'As listed on Wikipedia: NDA {a} · INDIA {b} · others {c}. This page tracks 221 of the 233 elected seats by term and counts the 12 nominated members as you choose, so its totals differ a little.',
 });
 addI18n('hi', {
   footRS: 'राज्यसभा और राष्ट्रपति', rsTitle: 'राज्यसभा और राष्ट्रपति पद', rsSub: 'राज्यसभा को राज्यों की विधानसभाएँ चुनती हैं, हर दो साल में एक तिहाई। यह पन्ना चुने हुए साल तक जिन सीटों का कार्यकाल ख़त्म होता है उन्हें हर राज्य के ताज़ा विधानसभा नतीजे से भरता है, और फिर राष्ट्रपति को चुनने वाले निर्वाचक-मंडल के वोट गिनता है।',
-  rsNote: 'सरलीकृत। सीटों का एक जत्था पक्षों को उनके विधायकों के अनुपात में मिलता है (ड्रूप कोटा, दल गुट की तरह वोट करते हैं)। पक्ष विकिपीडिया की राज्यसभा दल-तालिका से लिए गए हैं; उससे बाहर के दल 2024 की लोकसभा के गठबंधनों के साथ हैं। एक-एक सीट वाले नौ छोटे राज्य, और ख़ाली दिखाई गई सीटें, कार्यकाल के हिसाब से नहीं गिनी गईं। स्विंग हर विधानसभा और लोकसभा में बराबर अंक खिसकाता है।',
+  rsNote: 'सरलीकृत। सीटों का एक जत्था पक्षों को उनके विधायकों के अनुपात में मिलता है (ड्रूप कोटा, दल गुट की तरह वोट करते हैं)। पक्ष विकिपीडिया की राज्यसभा दल-तालिका से लिए गए हैं; उससे बाहर के दल 2024 की लोकसभा के गठबंधनों के साथ हैं, तब से हुए बदलावों समेत। एक-एक सीट वाले नौ छोटे राज्य, और ख़ाली दिखाई गई सीटें, कार्यकाल के हिसाब से नहीं गिनी गईं। स्विंग हर विधानसभा और लोकसभा में बराबर अंक खिसकाता है।',
   rsSwing: '{a} से {b} की ओर स्विंग: {v} अंक', rsYear: 'इस साल तक ख़त्म होने वाली सीटें', rsNom: 'मनोनीत सदस्य किसके साथ', rsNomGov: 'एनडीए (सरकार)', rsNomNone: 'किसी के नहीं (छोड़ दें)', rsNow: 'अभी राज्यसभा', rsProj: '{y} तक के जत्थों के बाद राज्यसभा', rsMaj: '{n} में बहुमत: {m}', rsElectoral: 'राष्ट्रपति का निर्वाचक-मंडल', rsVotes: '{s}: {v} वोट, {t} में से {p}%', rsNeed: 'बहुमत के लिए {m} चाहिए। {s} {n} {r} {w}।', rsShort: 'से पीछे है', rsAhead: 'से आगे है', rsMP: 'सांसद के वोट का मूल्य: {v}', rsLS: 'लोकसभा', rsRS: 'राज्यसभा', rsMLA: 'विधायक', rsByState: 'राज्यवार राज्यसभा सीटें और विधायक', rsSeatsNow: 'राज्यसभा अभी', rsSeatsThen: 'राज्यसभा अनुमानित', rsMLAs: 'विधायक', rsVal: 'वोट मूल्य', rsOthers: 'अन्य', rsLine: 'एनडीए {a} · इंडिया {b} · अन्य {c}', rsWiki: 'विकिपीडिया की सूची के अनुसार: एनडीए {a} · इंडिया {b} · अन्य {c}। यह पन्ना 233 निर्वाचित सीटों में से 221 को कार्यकाल के हिसाब से गिनता है और 12 मनोनीत सदस्यों को आपके चुनाव के अनुसार, इसलिए योग थोड़े अलग हैं।',
 });
 // value of one MLA's vote (1971-census formula); the 2022 totals add up to the official 543,231. Jammu and Kashmir: 87-seat value rescaled to 90 seats.
@@ -4280,7 +4302,7 @@ function droop(n, v){ // seats for a batch of n, by side votes v = {side: MLAs}
 }
 PAGES.set('rajyasabha', async box => {
   box.innerHTML = `<article class="page" style="max-width:1100px"><h2>${esc(t('rsTitle'))}</h2><p class="lede">${esc(t('rsSub'))}</p><p class="small">${esc(t('rsNote'))}</p><div id="rsBody"><span class="loading"><i></i>${esc(t('onoeRun'))}</span></div></article>`;
-  const RS = await getJSON('ref/rajyasabha.json'), ix = INDEX.elections, ls = await bundle('ls'), lsEnt = ix.filter(e => e.kind === 'LS').sort((a, b) => b.year - a.year)[0], lsRaw = ls.find(e => e.id === lsEnt.id), alli = lsRaw.alliances || {};
+  const RS = await getJSON('ref/rajyasabha.json'), ix = INDEX.elections, ls = await bundle('ls'), lsEnt = ix.filter(e => e.kind === 'LS').sort((a, b) => b.year - a.year)[0], lsRaw = ls.find(e => e.id === lsEnt.id), alli = await alliesTodayOf(lsRaw);
   const latest = new Map(); ix.filter(e => e.kind === 'AE').forEach(e => { const l = latest.get(e.state); if(!l || e.year > l.year || (e.year === l.year && e.label > l.label)) latest.set(e.state, e); });
   const raws = []; for(const [st, ent] of latest){ const b = await bundle(ent.file); raws.push({st, ent, raw: b.find(e => e.id === ent.id)}); }
   const sideCode = c => RS.sideOf[c] || (alli[c] === 'NDA' ? 'NDA' : alli[c] === 'INDIA' ? 'INDIA' : 'OTH');

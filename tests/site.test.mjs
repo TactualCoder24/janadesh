@@ -49,3 +49,11 @@ test('the service worker leaves the static pages alone', () => { assert.match(re
 test('the page does not reach for the browser history through its own history() function', () => {
   for(const f of ['build/template.html', ...walk('build/features')]) assert.ok(!/(^|[^.a-zA-Z])history\.(back|length|replaceState|pushState)/m.test(read(f)), f + ': use window.history');
 });
+test('today\'s alliances name real parties of the latest elections', () => {
+  const now = json('source/ref/alliances-now.json').elections; assert.equal(now['ls-2024'].ally.SAD, 'NDA'); assert.equal(now['ae-punjab-2022'].ally.SAD, now['ae-punjab-2022'].ally.BJP);
+  for(const [id, n] of Object.entries(now)){ const ent = INDEX.elections.find(e => e.id === id), e = bundle(ent.file).find(x => x.id === id);
+    assert.ok(n.en && n.hi, id); for(const p in n.ally) assert.ok(e.parties.includes(p), `${id}: ${p}`); }
+});
+test('the sitting Lok Sabha adds up', () => {
+  const d = json('source/ref/ls-now.json'); assert.equal(d.groups.reduce((a, g) => a + g[1], 0), 543); assert.equal(d.parties.reduce((a, p) => a + p.n, 0) + d.vacant.n, 543);
+});

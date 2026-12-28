@@ -1,0 +1,39 @@
+{
+ "v": 1,
+ "asof": "2026-12-29",
+ "about": "Who is with whom today, where that differs from the latest election. Used only when the next election is simulated, on the pages about today, and never for past results. Keyed by the latest election: an entry stops applying once a newer result is added. '' means in no alliance.",
+ "source": [
+  "https://en.wikipedia.org/wiki/Lok_Sabha (membership by party, as of 2 December 2026)",
+  "https://theopenpress.in/article/akali-dal-bjp-reunite-punjab-2027-assembly-elections-nda",
+  "https://www.theweek.in/news/india/2026/06/09/dmk-explores-national-front-after-india-bloc-exit.amp.html",
+  "https://www.theweek.in/magazine/theweek/statescan/2026/11/06/from-rld-to-sbsp-how-uttar-pradeshs-smaller-parties-could-decide-the-next-government.amp.html"
+ ],
+ "elections": {
+  "ls-2024": {
+   "ally": {
+    "SAD": "NDA",
+    "DMK": "",
+    "AAP": ""
+   },
+   "en": "The Akali Dal is back in the NDA (November 2026). The DMK and AAP have left the INDIA bloc.",
+   "hi": "अकाली दल एनडीए में लौट आया है (नवंबर 2026)। डीएमके और आप इंडिया गठबंधन छोड़ चुके हैं।"
+  },
+  "ae-punjab-2022": {
+   "ally": {
+    "SAD": "NDA",
+    "BJP": "NDA",
+    "BSP": ""
+   },
+   "en": "The Akali Dal and the BJP are allies again (November 2026). In 2022 the Akali Dal stood with the BSP.",
+   "hi": "अकाली दल और भाजपा फिर साथ हैं (नवंबर 2026)। 2022 में अकाली दल बसपा के साथ था।"
+  },
+  "ae-uttar-pradesh-2022": {
+   "ally": {
+    "RLD": "NDA",
+    "SBSP": "NDA"
+   },
+   "en": "The RLD and the SBSP are now with the BJP. In 2022 they stood with the SP.",
+   "hi": "रालोद और सुभासपा अब भाजपा के साथ हैं। 2022 में वे सपा के साथ थे।"
+  }
+ }
+}
