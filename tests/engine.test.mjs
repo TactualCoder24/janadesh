@@ -12,12 +12,20 @@ test('with no swing, every election gives back its real winners', async () => {
       if(p !== 'OTH' && !tie && !small) assert.ok(u.members.some(k => raw.parties[k] === p), `${e.id} ${s[1]}: ${u.key} instead of ${p}`); });
   }
 });
+test('alliance view starts from the real result, also where partners stood against each other', async () => {
+  const seats = () => Object.fromEntries(X.U.map(g => [g.key, g.baseSeats]));
+  await X.open('ls-2024', {mode: 'alliance'}); assert.equal(seats()['A:NDA'], 293); assert.equal(seats()['A:INDIA'], 234); const share = X.U.find(g => g.key === 'A:INDIA').base;
+  await X.open('ls-2024', {mode: 'alliance', pool: true}); assert.ok(seats()['A:INDIA'] > 234); assert.equal(X.U.find(g => g.key === 'A:INDIA').base, share);
+  for(const e of INDEX.elections){ const raw = bundle(e.file).find(x => x.id === e.id); if(!Object.keys(raw.alliances || {}).length) continue;
+    await X.open(e.id, {mode: 'alliance'}); const w = X.winners(X.simulate(X.targets()), {}).win;
+    raw.seats.forEach((s, i) => { const p = raw.parties[s[4][0]], a = raw.alliances[p] ? 'A:' + raw.alliances[p] : p, u = X.U[w[i]].key; if(u !== 'OTH' && s[4][1] !== s[4][3]) assert.equal(u, a, `${e.id} ${s[1]}`); }); }
+});
 test('the fast odds engine agrees with the standard one when there is no error', async () => {
-  for(const id of ['ls-2024', 'ls-1951', 'ae-uttar-pradesh-2022', 'ae-maharashtra-2024']) for(const method of ['prop', 'unif', 'core']) for(const wave of ['none', 'strong']){
-    await X.open(id, {method, wave, mcSig: {nat: 0, reg: 0, seat: 0, n: 1, tol: .02}}); const b = X.targets();
+  for(const id of ['ls-2024', 'ls-1951', 'ae-uttar-pradesh-2022', 'ae-maharashtra-2024']) for(const method of ['prop', 'unif', 'core']) for(const wave of ['none', 'strong']) for(const mode of ['party', 'alliance']){
+    await X.open(id, {mode, method, wave, mcSig: {nat: 0, reg: 0, seat: 0, n: 1, tol: .02}}); const b = X.targets();
     X.S.T = {[X.U[0].key]: b[0] - 4, [X.U[1].key]: b[1] + 4}; if(X.E.regions.length) X.S.regional = {[X.E.regions[0]]: {[X.U[0].key]: 6}}; X.S.reserved = {SC: {[X.U[1].key]: 3}, ST: {}}; X.S.overrides = {[X.E.seats[3].no]: X.U[1].key};
     const w = X.winners(X.simulate(X.targets()), X.S.overrides), r = X.mcKernel(X.mcInput(), seeded(1));
-    assert.deepEqual(r.counts.map(c => c[0]), [...w.counts], `${id} ${method} ${wave}`);
+    assert.deepEqual(r.counts.map(c => c[0]), [...w.counts], `${id} ${method} ${wave} ${mode}`);
   }
 });
 test('odds go stale after any setting that changes the result', async () => {
@@ -42,7 +50,7 @@ test('scenarios from links cannot carry markup, bad colours or odd types', () =>
 });
 test('a normal scenario survives the check unchanged', () => {
   const sc = {v: 1, eid: 'ls-2024', next: true, ahead: 1, mode: 'alliance', method: 'core', wave: 'mild', T: {'A:NDA': 44.5, 'A:INDIA': 40}, locks: {'A:NDA': true}, regional: {'Uttar Pradesh': {'A:NDA': 2}}, reserved: {SC: {'A:NDA': 1}, ST: {}},
-    overrides: {12: 'A:NDA'}, allyEdit: {TDP: 'INDIA', JDU: ''}, transfer: 80, fixNational: false, swing: {a: 'A:NDA', b: 'A:INDIA', pts: 3}, lab: null, real: {on: true, months: 24}, partyEdit: {BJP: {n: "People's & Co", c: '#ff0000'}}};
+    overrides: {12: 'A:NDA'}, allyEdit: {TDP: 'INDIA', JDU: ''}, transfer: 80, fixNational: false, pool: true, swing: {a: 'A:NDA', b: 'A:INDIA', pts: 3}, lab: null, real: {on: true, months: 24}, partyEdit: {BJP: {n: "People's & Co", c: '#ff0000'}}};
   assert.deepEqual(plain(X.safeScenario(sc)), sc);
 });
 test('accuracy on past elections has not slipped', async () => {

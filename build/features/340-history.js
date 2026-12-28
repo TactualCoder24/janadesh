@@ -19,7 +19,7 @@ function undoNote(){ if(HIST.busy || !E) return; clearTimeout(HIST.timer); HIST.
 function histApply(snap){
   const s = JSON.parse(snap); HIST.busy = true;
   try{
-    Object.assign(S, {mode: s.mode || 'party', method: s.method || 'prop', allyEdit: s.allyEdit || {}, transfer: s.transfer || 100, fixNational: s.fixNational !== false, lab: s.lab || null, wave: s.wave || 'none', real: s.real || null});
+    Object.assign(S, {mode: s.mode || 'party', method: s.method || 'prop', allyEdit: s.allyEdit || {}, transfer: s.transfer || 100, fixNational: s.fixNational !== false, pool: !!s.pool, lab: s.lab || null, wave: s.wave || 'none', real: s.real || null});
     buildUnits();
     Object.assign(S, {T: s.T || {}, locks: s.locks || {}, regional: s.regional || {}, reserved: s.reserved || {SC: {}, ST: {}}, overrides: s.overrides || {}, swing: s.swing || {a: null, b: null, pts: 0}});
     S.mc = null; mapCache = {key: null}; S.pollScn = null; S.whatIf = null;

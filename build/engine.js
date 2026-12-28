@@ -19,6 +19,24 @@ function alliancesOf(){
   return a;
 }
 
+// Partners in an alliance sometimes stand against each other in a seat (Trinamool and Congress in West Bengal in 2024). Their votes count for
+// the alliance's share, but only the strongest of them can win the seat. For such seats this gives, per unit, the part of its vote that the
+// strongest one has; null elsewhere. Parties the user has put into an alliance are taken to stand down for each other, and S.pool unites everyone.
+function splitOf(s){
+  if(S.mode !== 'alliance' || S.pool) return null;
+  let out = null;
+  U.forEach((g, u) => { if(!g.key.startsWith('A:') || g.members.length < 2) return;
+    let own = 0, top = 0, moved = 0;
+    g.members.forEach(k => { const c = E.parties[k]; if('A:' + E.raw.alliances[c] === g.key && S.allyEdit[c] == null){ own += s.v[k]; if(s.v[k] > top) top = s.v[k]; } else moved += s.v[k]; });
+    if(own > top){ out = out || new Float64Array(U.length).fill(1); out[u] = (top + moved) / (own + moved); } });
+  return out;
+}
+// seat shares as the voters saw them: the weaker partners' votes go to "Others"
+function apart(s, x){
+  if(!s.split) return x; const y = x.slice(), o = y.length - 1;
+  for(let u = 0; u < o; u++) if(s.split[u] < 1){ const v = y[u] * (1 - s.split[u]); y[u] -= v; y[o] += v; }
+  return y;
+}
 function buildUnits(){
   const P = E.P, codes = E.parties;
   const totAll = E.seats.reduce((a,s)=>a+s.tot,0);
@@ -66,7 +84,8 @@ function buildUnits(){
       u[ui] = g.key==='OTH' || !g.key.startsWith('A:') ? sum : mx + tr*(sum-mx); });
     let t=0; for(let k=0;k<u.length;k++) t+=u[k];
     s.u = u; s.ut = t || 1;
-    s.base = u.map(x => x/(t||1));
+    s.full = u.map(x => x/(t||1));
+    s.split = splitOf(s); s.base = apart(s, s.full);
   });
   // the real result (before any what-if from the lab): base seats and base winners always describe this
   E.hist = histShares();
@@ -102,7 +121,7 @@ const MOM_W = [0.5, 0.25, 0.15, 0.10];
 function coreShares(){
   const H = E.hist || [], n = U.length;
   return E.seats.map((s, i) => { const c = new Float64Array(n), hs = (H[i] || []).filter(Boolean);
-    for(let u = 0; u < n; u++){ let m = s.base[u]; hs.forEach(h => { if(h[u] < m) m = h[u]; }); c[u] = (hs.length ? 0.85 : 0.5) * m; }
+    for(let u = 0; u < n; u++){ let m = s.full[u]; hs.forEach(h => { if(h[u] < m) m = h[u]; }); c[u] = (hs.length ? 0.85 : 0.5) * m; }
     return c; });
 }
 
@@ -127,7 +146,7 @@ function labApply(origWin){
   const n = U.length, idx = k => U.findIndex(g => g.key === k), seats = E.seats, info = {};
   // 0. momentum baseline: a weighted average of the last elections instead of only the latest
   if(L.mom && L.mom.on && E.hist){
-    seats.forEach((s, i) => { const hs = E.hist[i] || [], w = [MOM_W[0]], parts = [s.base]; hs.forEach((h, k) => { if(h){ w.push(MOM_W[k + 1]); parts.push(h); } });
+    seats.forEach((s, i) => { const hs = E.hist[i] || [], w = [MOM_W[0]], parts = [s.full]; hs.forEach((h, k) => { if(h){ w.push(MOM_W[k + 1]); parts.push(h); } });
       const ws = w.reduce((a, b) => a + b, 0), tot = s.u.reduce((a, b) => a + b, 0); if(parts.length < 2 || !(tot > 0)) return;
       for(let u = 0; u < n; u++){ let v = 0; parts.forEach((pt, k) => v += w[k] * pt[u]); s.u[u] = v / ws * tot; } });
     info.mom = true;
@@ -165,7 +184,7 @@ function labApply(origWin){
       const cut = Math.min(s.u[w0], L.pen.pts / 100 * tot), rest = tot - s.u[w0]; if(rest <= 0) return;
       s.u[w0] -= cut; for(let k = 0; k < n; k++) if(k !== w0) s.u[k] += cut * s.u[k] / rest; });
   }
-  seats.forEach(s => { let t0 = 0; for(let k = 0; k < n; k++) t0 += s.u[k]; s.ut = t0 || 1; s.base = s.u.map(x => x / s.ut); });
+  seats.forEach(s => { let t0 = 0; for(let k = 0; k < n; k++) t0 += s.u[k]; s.ut = t0 || 1; s.full = s.u.map(x => x / s.ut); s.base = apart(s, s.full); });
   S.labInfo = info;
 }
 
@@ -220,7 +239,7 @@ function simulate(T){
       const x = new Float64Array(n);
       let sum = 0;
       for(let ui=0; ui<n; ui++){
-        const b = s.base[ui];
+        const b = s.full[ui];
         let y;
         if(method === 'prop') y = b * f[ui];
         else if(core){ const c0 = core[i][ui]; y = c0 * fc[ui] + (b - c0) * fs[ui]; }
@@ -249,7 +268,7 @@ function simulate(T){
     }
     if(err < 0.02) break;
   }
-  return out;
+  return out.map((x, i) => apart(E.seats[i], x));
 }
 
 function targets(){ return U.map(g => S.T[g.key] != null ? S.T[g.key] : g.base); }
@@ -268,15 +287,15 @@ function run(){
 // Everything a run needs as plain arrays, so the loop can live in a web worker. Only the parties present in a seat are listed for it.
 function mcInput(){
   const n = U.length, m = E.seats.length, core = S.method === 'core' ? (E.core || (E.core = coreShares())) : null, base = U.map(g => g.base), T0 = realisticClamp(targets());
-  const start = new Int32Array(m + 1), unit = [], b = [], add = [], c = [];
+  const start = new Int32Array(m + 1), unit = [], b = [], add = [], c = [], sp = [];
   const Cn = new Float64Array(n), ut = new Float64Array(m), reg = new Int32Array(m), over = new Int32Array(m), mem = new Int32Array(m), othTop = new Float64Array(m), sec = new Int32Array(m), secR = new Float64Array(m);
   const delta = (o, k) => o && o[k] ? o[k] / 100 : 0;
   let tw = 0;
   E.seats.forEach((s, i) => {
     for(let u = 0; u < n; u++){
-      const k = U[u].key, fresh = base[u] === 0 && T0[u] > 0, x = s.base[u];
+      const k = U[u].key, fresh = base[u] === 0 && T0[u] > 0, x = s.full[u];
       if(!(x > 0 || fresh)) continue;
-      unit.push(u); b.push(x); c.push(core ? core[i][u] : 0); if(core) Cn[u] += core[i][u] * s.ut;
+      unit.push(u); b.push(x); sp.push(s.split ? s.split[u] : 1); c.push(core ? core[i][u] : 0); if(core) Cn[u] += core[i][u] * s.ut;
       add.push(x > 0 ? (s.r >= 0 ? delta(S.regional[E.regions[s.r]], k) : 0) + (s.cat === 'SC' ? delta(S.reserved.SC, k) : s.cat === 'ST' ? delta(S.reserved.ST, k) : 0) : 0);
     }
     start[i + 1] = unit.length; ut[i] = s.ut; tw += s.ut; reg[i] = Math.max(0, s.r); mem[i] = s.m;
@@ -285,7 +304,7 @@ function mcInput(){
     sec[i] = s.m2 ? E.unitOf[s.m2[0]] : -1; secR[i] = s.m2 ? s.m2[1] / (s.v[s.m2[0]] || 1) : 0;
   });
   if(core) for(let u = 0; u < n; u++) Cn[u] = 100 * Cn[u] / tw;
-  return {n, m, N: E.N, R: Math.max(1, E.regions.length), method: S.method, wv: {none: 0, mild: .4, strong: 1}[S.wave || 'none'], base, T0, Cn, tw, start, unit: Int32Array.from(unit), b: Float64Array.from(b), c: Float64Array.from(c), add: Float64Array.from(add),
+  return {n, m, N: E.N, R: Math.max(1, E.regions.length), method: S.method, wv: {none: 0, mild: .4, strong: 1}[S.wave || 'none'], base, T0, Cn, tw, start, unit: Int32Array.from(unit), b: Float64Array.from(b), c: Float64Array.from(c), add: Float64Array.from(add), sp: Float64Array.from(sp),
     ut, reg, over, mem, othTop, sec, secR, sig: Object.assign({}, S.mcSig)};
 }
 // Self-contained on purpose: the worker gets this function as text. The same swing as simulate() + winners(), with one national error per run,
@@ -324,6 +343,7 @@ function mcKernel(D, rand, progress){
     cnt.fill(0);
     for(let i = 0; i < m; i++){
       let p = -1, q = -1, r = -1; const a = start[i], z = start[i + 1];   // the three best placed
+      let rest = 0; for(let j = a; j < z; j++) if(D.sp[j] < 1){ const v = x[j] * (1 - D.sp[j]); x[j] -= v; rest += v; } if(rest && unit[z - 1] === n - 1) x[z - 1] += rest;
       for(let j = a; j < z; j++){ if(p < 0 || x[j] > x[p]){ r = q; q = p; p = j; } else if(q < 0 || x[j] > x[q]){ r = q; q = j; } else if(r < 0 || x[j] > x[r]) r = j; }
       if(p < 0) continue;
       if(unit[p] === n - 1 && q >= 0 && x[q] > 0 && D.othTop[i] < x[q]){ p = q; q = r; }
@@ -360,6 +380,6 @@ async function runMC(progress){
   if(E !== e0 || U !== u0) return false;
   S.mc = Object.assign(mcSummary(D, r), {sig}); return true;
 }
-function sigOf(){ return [S.eid, S.mode, S.method, targets().map(x=>+x.toFixed(2)), S.regional, S.reserved, S.overrides, S.transfer, S.allyEdit, S.wave || 'none', S.real && S.real.on ? S.real : null, S.fixNational, labActive() ? S.lab : null, S.ahead, [S.mcSig.nat, S.mcSig.reg, S.mcSig.seat]]; }
+function sigOf(){ return [S.eid, S.mode, S.method, targets().map(x=>+x.toFixed(2)), S.regional, S.reserved, S.overrides, S.transfer, S.allyEdit, S.wave || 'none', S.real && S.real.on ? S.real : null, S.fixNational, !!S.pool, labActive() ? S.lab : null, S.ahead, [S.mcSig.nat, S.mcSig.reg, S.mcSig.seat]]; }
 
 // ---------- rendering ----------

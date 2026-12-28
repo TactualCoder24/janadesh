@@ -1144,6 +1144,7 @@ function paneVotes(p){
         <button class="btn small" id="repeat">${esc(t('pRepeat'))}</button>
         <button class="btn small" id="clearOv">${esc(t('clearOv',{n:Object.keys(S.overrides).length}))}</button>
       </div>
+      ${S.mode==='alliance' && (S.pool || E.seats.some(x => x.split))?`<label class="row"><input type="checkbox" id="poolOn" ${S.pool?'checked':''}> <b>${esc(t('poolOn'))}</b></label><p class="hint" style="margin:0">${esc(t('poolHint'))}</p>`:''}
       ${S.mode==='alliance'?`<label class="stack" style="gap:2px"><span>${esc(t('transfer'))} <b class="num" id="trv">${S.transfer}%</b></span><input type="range" id="tr" min="40" max="100" step="5" value="${S.transfer}"><span class="hint">${esc(t('transferHint'))}</span></label>`:''}
       <label class="row"><input type="checkbox" id="fixN" ${S.fixNational?'checked':''}> ${esc(t('fixNat'))}</label>
     </div>`;
@@ -1160,6 +1161,7 @@ function paneVotes(p){
   $('#reset').onclick = () => { S.T = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.swing.pts = 0; run(); renderPane(); };
   $('#repeat').onclick = repeatSwing;
   $('#clearOv').onclick = () => { S.overrides = {}; run(); renderPane(); };
+  const po = $('#poolOn'); if(po) po.onchange = () => { S.pool = po.checked; rebuild(true); };
   const tr = $('#tr'); if(tr) tr.oninput = () => { S.transfer = +tr.value; $('#trv').textContent = S.transfer+'%'; const T = targets(); buildUnits(); U.forEach((g,k)=>{ if(S.T[g.key]==null) S.T[g.key]=T[k]; }); run(); };
   $('#fixN').onchange = e => { S.fixNational = e.target.checked; run(); };
 }
@@ -1213,7 +1215,7 @@ function paneRegion(p){
   if(regs.length){
     const ri = regs.indexOf(cur), ids = E.seats.map((s,i)=>i).filter(i => E.seats[i].r === ri);
     const tot = ids.reduce((a,i)=>a+E.seats[i].ut,0) || 1;
-    st = {ids, share: k => 100*ids.reduce((a,i)=>a+RES.shares[i][k]*E.seats[i].ut,0)/tot, base: k => 100*ids.reduce((a,i)=>a+E.seats[i].base[k]*E.seats[i].ut,0)/tot, seats: k => ids.reduce((a,i)=>a+(RES.win[i]===k?E.seats[i].m:0),0)};
+    st = {ids, share: k => 100*ids.reduce((a,i)=>a+RES.shares[i][k]/(E.seats[i].split ? E.seats[i].split[k] : 1)*E.seats[i].ut,0)/tot, base: k => 100*ids.reduce((a,i)=>a+E.seats[i].full[k]*E.seats[i].ut,0)/tot, seats: k => ids.reduce((a,i)=>a+(RES.win[i]===k?E.seats[i].m:0),0)};
   }
   const adjusted = Object.keys(S.regional).filter(r=>Object.values(S.regional[r]).some(v=>v)).length;
   p.innerHTML = `<div class="stack">
@@ -1277,7 +1279,7 @@ function paneParties(p){
   $('#addAlly').onclick = () => { const v = $('#newAlly').value.trim(); if(!v) return; $('#allyList').insertAdjacentHTML('beforeend', `<option value="${esc(v)}">`); toast(t('allyAdded',{a:v})); $('#newAlly').value=''; };
   $('#resetParties').onclick = () => { S.partyEdit = {}; S.allyEdit = {}; store.set('partyEdit', {}); rebuild(true); };
 }
-function scenario(){ return {v:1, eid:S.eid, next:S.next, ahead:S.ahead, mode:S.mode, method:S.method, T:S.T, locks:S.locks, regional:S.regional, reserved:S.reserved, overrides:S.overrides, allyEdit:S.allyEdit, partyEdit:S.partyEdit, transfer:S.transfer, fixNational:S.fixNational, swing:S.swing, lab:S.lab, wave:S.wave, real:S.real}; }
+function scenario(){ return {v:1, eid:S.eid, next:S.next, ahead:S.ahead, mode:S.mode, method:S.method, T:S.T, locks:S.locks, regional:S.regional, reserved:S.reserved, overrides:S.overrides, allyEdit:S.allyEdit, partyEdit:S.partyEdit, transfer:S.transfer, fixNational:S.fixNational, pool:!!S.pool, swing:S.swing, lab:S.lab, wave:S.wave, real:S.real}; }
 function paneSave(p){
   const saved = store.get('scenarios', []);
   p.innerHTML = `<div class="stack">
@@ -1310,7 +1312,7 @@ async function applyScenario(raw){
   const s = safeScenario(raw);   // links and codes can hold anything
   if(!s){ toast(t('badCode')); return; }
   const ent = INDEX.elections.find(e=>e.id===s.eid); if(!ent){ toast(t('noElection')); return; }
-  Object.assign(S, {kind:ent.kind, state:ent.state, eid:s.eid, next:!!s.next, ahead:s.ahead||(s.next?1:0), mode:s.mode||'party', method:s.method||'prop', allyEdit:s.allyEdit||{}, transfer:s.transfer||100, fixNational:s.fixNational!==false, lab:s.lab||null, wave:s.wave||'none', real:s.real||null});
+  Object.assign(S, {kind:ent.kind, state:ent.state, eid:s.eid, next:!!s.next, ahead:s.ahead||(s.next?1:0), mode:s.mode||'party', method:s.method||'prop', allyEdit:s.allyEdit||{}, transfer:s.transfer||100, fixNational:s.fixNational!==false, pool:!!s.pool, lab:s.lab||null, wave:s.wave||'none', real:s.real||null});
   if(s.partyEdit){ S.partyEdit = s.partyEdit; store.set('partyEdit', S.partyEdit); }
   showApp(); await load(true);
   Object.assign(S, {T:s.T||{}, locks:s.locks||{}, regional:s.regional||{}, reserved:s.reserved||{SC:{},ST:{}}, overrides:s.overrides||{}, swing:s.swing||{a:null,b:null,pts:0}});
@@ -1337,7 +1339,7 @@ async function load(keepState){
   warmMap(entry());   // the map downloads while the election data does
   E = prepare((await bundle(entry().file)).find(e=>e.id===S.eid));
   E.prev = await loadPrev(E.raw);
-  if(!keepState){ S.pollScn = null; S.whatIf = null; S.lab = null; S.T = {}; S.locks = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.allyEdit = {}; S.sel = null; S.mc = null; S.swing = {a:null,b:null,pts:0}; }
+  if(!keepState){ S.pollScn = null; S.whatIf = null; S.lab = null; S.T = {}; S.locks = {}; S.regional = {}; S.reserved = {SC:{},ST:{}}; S.overrides = {}; S.allyEdit = {}; S.pool = false; S.sel = null; S.mc = null; S.swing = {a:null,b:null,pts:0}; }
   mapCache = {key:null}; resetZoom();
   buildUnits(); E.names = null; setTimeout(loadNames, 1500);   // names only matter once a seat is opened: let the map and result come first
   $('#detail').hidden = true;

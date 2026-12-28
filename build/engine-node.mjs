@@ -24,7 +24,7 @@ export function makeEngine(){
   ${line('build/features/060-mapmodes.js', 'function seatKey')}
   ${read('build/engine.js')}
   ${read('build/features/005-safe.js')}
-  const reset = o => Object.assign(S, {eid: null, mode: 'party', method: 'prop', fixNational: true, transfer: 100, T: {}, locks: {}, regional: {}, reserved: {SC: {}, ST: {}}, overrides: {}, allyEdit: {}, partyEdit: {}, lab: null, wave: 'none', real: null, ahead: 0, mc: null, mcSig: {nat: 2, reg: 2, seat: 4, n: 200}}, o);
+  const reset = o => Object.assign(S, {eid: null, mode: 'party', method: 'prop', fixNational: true, transfer: 100, pool: false, T: {}, locks: {}, regional: {}, reserved: {SC: {}, ST: {}}, overrides: {}, allyEdit: {}, partyEdit: {}, lab: null, wave: 'none', real: null, ahead: 0, mc: null, mcSig: {nat: 2, reg: 2, seat: 4, n: 200}}, o);
   async function open(id, o){ reset(Object.assign({eid: id}, o)); E = prepare((await bundle(entry().file)).find(e => e.id === id)); E.prev = await loadPrev(E.raw); buildUnits(); }
   ({S, open, buildUnits, simulate, winners, targets, coreShares, mcInput, mcKernel, mcSummary, sigOf, safeScenario, safeParties, safeData, setClamp: f => clamp = f, get E(){ return E; }, get U(){ return U; }})`;
   return vm.runInNewContext(src, {INDEX, load: bundle, console, Math, Float64Array, Int32Array, Uint8Array, Map, Set, Object, Array, JSON, isFinite});

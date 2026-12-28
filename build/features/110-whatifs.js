@@ -37,7 +37,7 @@ async function applyWhatIf(w){
   if(codes.some(c => !E.parties.includes(c))){ toast(t('wiMissing')); }
   const actualCount = new Map(); E.raw.seats.forEach(r => { if(!r[4].length) return; const p = E.raw.parties[r[4][0]], k = (E.raw.alliances || {})[p] || p; actualCount.set(k, (actualCount.get(k) || 0) + (r[6] || 1)); });
   const actualTxt = [...actualCount.entries()].sort((x, y) => y[1] - x[1]).slice(0, 3).map(([k, n]) => `${allyName(k) === k ? (LANG === 'hi' && HI_PARTY[k] ? HI_PARTY[k] : k) : allyName(k)} ${n}`).join(', ');
-  S.T = {}; S.locks = {}; S.overrides = {}; S.regional = {}; S.swing = {a: null, b: null, pts: 0}; S.transfer = 100;
+  S.T = {}; S.locks = {}; S.overrides = {}; S.regional = {}; S.swing = {a: null, b: null, pts: 0}; S.transfer = 100; S.pool = false;
   if(w.ally){ S.mode = 'alliance'; S.allyEdit = Object.assign({}, w.ally); rebuild(); }
   else { S.mode = 'party'; S.allyEdit = {}; rebuild(); }
   if(w.share){ const ui = U.findIndex(g => g.key === w.share.party); if(ui >= 0){ const share = await partyShareIn(w.share.from, w.share.party); setAll(computeTargets(ui, share, baseT())); } }

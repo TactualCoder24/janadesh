@@ -26,7 +26,7 @@ function safeScenario(raw){
   const text = v => typeof v === 'string' ? v : '', texts = o => { const r = {}; o = obj(o); for(const k in o) if(typeof o[k] === 'string' || o[k] === null) r[k] = o[k]; return r; };
   const out = {v: 1, eid: s.eid, next: !!s.next, ahead: Math.round(num(s.ahead, 0, 10, 0)), mode: one(s.mode, ['party', 'alliance']), method: one(s.method, ['prop', 'unif', 'core']), wave: one(s.wave, ['none', 'mild', 'strong']),
     T: nums(s.T, 0, 100), locks: {}, regional: {}, reserved: {SC: nums(obj(s.reserved).SC, -100, 100), ST: nums(obj(s.reserved).ST, -100, 100)}, overrides: texts(s.overrides), allyEdit: texts(s.allyEdit),
-    transfer: num(s.transfer, 0, 100, 100) || 100, fixNational: s.fixNational !== false, swing: {a: text(obj(s.swing).a) || null, b: text(obj(s.swing).b) || null, pts: num(obj(s.swing).pts, -100, 100, 0)}, lab: null, real: null};
+    transfer: num(s.transfer, 0, 100, 100) || 100, fixNational: s.fixNational !== false, pool: !!s.pool, swing: {a: text(obj(s.swing).a) || null, b: text(obj(s.swing).b) || null, pts: num(obj(s.swing).pts, -100, 100, 0)}, lab: null, real: null};
   for(const k in obj(s.locks)) out.locks[k] = !!s.locks[k];
   for(const r in obj(s.regional)) out.regional[r] = nums(s.regional[r], -100, 100);
   if(s.partyEdit) out.partyEdit = safeParties(s.partyEdit);
