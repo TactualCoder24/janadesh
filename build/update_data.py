@@ -1,4 +1,4 @@
-"""Daily check of the facts that change between elections (run by .github/workflows/update-data.yml).
+"""Monthly check of the facts that change between elections (run by .github/workflows/update-data.yml).
 
   python build/update_data.py --out DIR [--approve ls-now,cms]     compare with Wikipedia, write what may be published to source/ref/
   python build/update_data.py --issues DIR                         open a GitHub issue for everything that needs a person (uses gh)
@@ -170,8 +170,8 @@ def issues(report):
     for title, lines, name in report['issues']:
         mark = 'data-check:' + hashlib.sha1(json.dumps([title, lines]).encode()).hexdigest()[:12]
         if any(mark in (i['body'] or '') for i in have): continue   # already reported, open or closed
-        how = f'If this is right: Actions, "Daily data update", Run workflow, and choose `{name}` under "Accept a large change". If it is wrong, close this issue; the site keeps the old data.' if name else ''
-        body = 'The daily data check found something it will not publish by itself.\n\n```text\n' + '\n'.join(lines[:80]).replace('```', '') + f'\n```\n\n{how}\n\n<!-- {mark} -->'
+        how = f'If this is right: Actions, "Monthly data update", Run workflow, and choose `{name}` under "Accept a large change". If it is wrong, close this issue; the site keeps the old data.' if name else ''
+        body = 'The monthly data check found something it will not publish by itself.\n\n```text\n' + '\n'.join(lines[:80]).replace('```', '') + f'\n```\n\n{how}\n\n<!-- {mark} -->'
         subprocess.run(['gh', 'issue', 'create', '--title', title, '--body-file', '-'], input=body, text=True, check=True, encoding='utf-8')
 
 if __name__ == '__main__':

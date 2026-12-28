@@ -1,4 +1,4 @@
-"""The rules that decide what the daily data update may publish by itself: python -m unittest discover -s tests"""
+"""The rules that decide what the monthly data update may publish by itself: python -m unittest discover -s tests"""
 import copy, os, sys, unittest
 from importlib.util import find_spec
 sys.path.insert(0, os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), 'build'))

@@ -1,9 +1,9 @@
-name: Daily data update
+name: Monthly data update
 # Compares the data that changes between elections with Wikipedia (build/update_data.py). Small settled changes are tested and pushed to main;
 # large ones, and announced election dates, become issues.
 on:
   schedule:
-    - cron: '17 1 * * *'   # 06:47 in India
+    - cron: '17 1 10 * *'   # the 10th of every month, 06:47 in India
   workflow_dispatch:
     inputs:
       approve:

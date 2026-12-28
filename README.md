@@ -90,9 +90,9 @@ The tests run the page's own engine in Node (`build/engine-node.mjs`). Run the b
 
 Data fixes go into `build/seat_overrides/` and are checked against official party tallies before release.
 
-## Daily data update
+## Monthly data update
 
-`.github/workflows/update-data.yml` runs `build/update_data.py` every morning. It compares the sitting Lok Sabha, the Rajya Sabha, by-elections and chief ministers with Wikipedia.
+`.github/workflows/update-data.yml` runs `build/update_data.py` on the 10th of every month, and whenever it is started by hand (Actions, Run workflow). It compares the sitting Lok Sabha, the Rajya Sabha, by-elections and chief ministers with Wikipedia.
 
 - A small change that was already on the page 24 hours earlier is built, tested and pushed to `main`. History is never rewritten.
 - A large change, a page it cannot read, a party that switched alliance and an election date that seems to be announced each open an issue. To accept a large change, run the workflow by hand and choose it under "Accept a large change".
